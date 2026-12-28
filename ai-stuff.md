@@ -37,10 +37,13 @@ Updated: 2026-12-28
 - The three-level instruction file architecture is implemented: machine level in
   `standing-instructions.md`, repository level in each `AGENTS.md`, and a thin
   Claude Code layer in each `CLAUDE.md`.  `AGENTS.md` wins on conflict.
-- `standing-instructions.md` carries 14 sections, ordered by the cost of getting
-  the rule wrong.  It is at commit 3b67df2, deployed and verified by hash.
-- `kgm-project-state` was created on 28 December 2026.  It holds the ground rules
-  for state, the shared glossary, one file per project, and the activity files.
+- `standing-instructions.md` carries 15 sections, ordered by the cost of getting
+  the rule wrong.  It is at commit a3e8884, deployed and verified by hash, and it
+  carries a Project state section pointing at `kgm-project-state`.
+- `kgm-project-state` was created, committed, and pushed on 28 December 2026.  It
+  holds the ground rules for state, the shared glossary, six project files, the
+  index generator, the freshness check, and the activity files.  Five of the six
+  project files are stubs awaiting their own projects.
 - Local AI is not being pursued.  Only 18 of the 134 kept entries are genuinely
   local-viable.
 - No evaluation gate has ever run, because the synthetic test material it needs
