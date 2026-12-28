@@ -139,6 +139,7 @@ Renaming an effort is one `git mv`.
 
 - `ai-stuff.md`, `hover-energy.md`, `aevit.md`, `northern-lights.md`,
   `3d-printing.md`, `home-lab.md` - the six project files.
+- `KICKOFF.md` - what a project reads before filling in its own file.
 - `GLOSSARY.md` - terms that cross projects, defined once.  A term used in only
   one project stays in that project's file.
 - `INDEX.md` - generated.  One line per project file: name, description, keywords,
