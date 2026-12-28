@@ -18,8 +18,9 @@ on where a project stands.
   project makes the change.
 - A project file points at a repository rather than summarizing its `AGENTS.md`.
   A summary is a second copy of content that changes.
-- Project files are updated at milestones, or when Garrett asks for an update.
-  Not continuously, and not at the end of every session.
+- Project files are updated at the milestones listed under "When a project file is
+  updated", or whenever Garrett says so.  Not continuously, and not at the end of
+  every session.
 - Two hundred lines in a project file is a review trigger, not a cap.  Crossing it
   means reading the file for logged progress.  It does not mean deleting something
   that is still true.  The test applied to every line is whether another project
@@ -107,6 +108,25 @@ that a project has no repository.
 
 One fact per line.  Explicit beats implied: "no decision has been made on X" is
 information, and silence is not.
+
+### When a project file is updated
+
+Any of these is a milestone.  The first five arise from the work itself.  The sixth
+needs no other reason.
+
+1. A decision is made that another project would need to know.
+2. An open question closes, or a new one opens.
+3. The `repositories` list changes: a repository is created, retired, or moves from
+   one project to another.
+4. The project's purpose or scope changes.
+5. A work effort finishes.  Whatever is durable in that effort's activity file is
+   lifted into the project file, and the activity file stays as the record of how
+   it happened.
+6. Garrett says so, at any point and for any reason.
+
+An update is almost never a rewrite.  Change the lines that changed, move that
+section's `Updated:` line, and regenerate the index.  That is why the date sits on
+each section rather than on the file.
 
 ## Activity files
 

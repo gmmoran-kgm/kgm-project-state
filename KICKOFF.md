@@ -67,8 +67,10 @@ When to use which:
   tried and not kept, and where it stands.  Newest first.  Never edit another
   chat's section.
 - **Reaching a milestone.**  That is when the project file changes, and not before.
-  A chat that moves a project without updating the project file ends by producing
-  the delta in the project file's own section format, a few lines, ready to apply.
+  `AGENTS.md` lists the six milestones under "When a project file is updated"; the
+  one most often missed is that finishing a work effort is itself a milestone.  A
+  chat that moves a project without updating the project file ends by producing the
+  delta in the project file's own section format, a few lines, ready to apply.
 
 `activity/ai-stuff/escalation-protocol.md` is the worked example.
 
