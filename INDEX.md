@@ -5,7 +5,7 @@ front matter and section dates.  Never edited by hand.
 
 | Project | File | Description | Keywords | Updated |
 |---|---|---|---|---|
-| 3D Printing | `3d-printing.md` | Stub, awaiting the 3D Printing project.  No repositories. |  | 2026-12-28 |
+| 3D Printing | `3d-printing.md` | Garrett Moran's 3D printing: the Bambu Lab X2D and the Creality Ender V2 NEO, the commissioning sequence, the material rules, the measured fit numbers, and the print queue. | 3D printing, Bambu Lab X2D, AMS 2 Pro, PETG, PLA, Gridfinity, openGrid, print queue, Ender V2 NEO | 2026-12-28 |
 | Aevit | `aevit.md` | Stub, awaiting the Aevit project.  No repositories. |  | 2026-12-28 |
 | AI Stuff | `ai-stuff.md` | How AI is used across Garrett Moran's work, the use case catalog and its classification, and the machine-wide agent rules and cross-project state. | AI use cases, agent rules, standing instructions, project state, local AI, Claude Code, Codex | 2026-12-28 |
 | Home Lab | `home-lab.md` | Stub, awaiting the Home Lab project.  Owns homelab-mail-automation. | Proxmox, Synology, Ollama, local AI, mail automation | 2026-12-28 |
