@@ -111,8 +111,8 @@ information, and silence is not.
 ## Activity files
 
 An activity file records what is being worked on now.  It is a different artifact
-from a project file and has the opposite properties: many writers, a short life,
-and no curation.
+from a project file and has the opposite properties: many writers, no curation,
+and a record that grows rather than being revised.
 
 One file per work effort, never one per chat, because a fresh chat is started for
 each work session and one effort spans many chats.
@@ -131,6 +131,37 @@ spaces, letters digits and hyphens only, no date, no version, no chat title, thr
 or four words.  Garrett names the effort at the start of a session, or the session
 reads `INDEX.md`, proposes a slug, and waits for confirmation.  Where the slug
 already exists, that file is opened rather than a second one created.
+
+### What goes in the body
+
+One section per chat, newest first, directly under the front matter.  A chat adds
+its own section and never edits another chat's.  Each section is headed with its
+date and its chat, and answers three things:
+
+    ## 2026-12-28, Chat 1
+
+    **Done.**
+
+    - What this chat actually completed.
+
+    **Tried and not kept.**
+
+    - What was attempted and set aside, and why.  This is the part that stops a
+      later chat from repeating an approach already rejected.
+
+    **Where it stands.**
+
+    - The state of the effort at the end of this chat.
+
+The newest section is by definition the current state, so a chat picking an effort
+up reads the top of the file and can stop there.
+
+Add the chat to the `chats:` list in the front matter and move `updated:` to the
+date of the new section.
+
+Activity files do not roll off.  Nothing deletes them and the directory grows.
+That is deliberate as of 28 December 2026, to be revisited once the repository has
+enough history to judge it.
 
 Renaming a chat requires nothing here, because no filename depends on a chat name.
 Renaming an effort is one `git mv`.

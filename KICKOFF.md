@@ -36,7 +36,43 @@ deliberate and is not to be collapsed.
 - **Updated at milestones**, or when Garrett asks.  Not continuously, and not at
   the end of every session.
 
-## 3.  What you may read, and what you may write
+## 3.  Project files and activity files
+
+Two different artifacts with opposite properties.  Both live here, and confusing
+them is the easiest mistake to make.
+
+| | Project file | Activity file |
+|---|---|---|
+| Answers | Where this project stands | What is being worked on right now |
+| Updated | At milestones, or when Garrett asks | At the end of a session |
+| Writers | Few | Every chat in that effort |
+| Lifetime | Long | Grows; nothing is deleted |
+| Curation | Reviewed, with a review trigger at 200 lines | None |
+| Path | `<project>.md` at the root | `activity/<project-slug>/<effort-slug>.md` |
+
+A project file answers "what would another project need to know."  An activity file
+answers "what happened in this chat."  A dated progress entry never belongs in a
+project file, and a durable decision never belongs only in an activity file.
+
+When to use which:
+
+- **Starting a new effort.**  Name the effort, derive its slug by the rule in
+  `AGENTS.md`, and create the activity file.  Where that slug already exists, open
+  that file rather than creating a second one.
+- **Picking up an effort in a fresh chat.**  This is the main use, because a fresh
+  chat is started for each work session.  Read the top section of the effort's
+  activity file and you have the current state, including what has already been
+  tried and rejected.
+- **Ending a chat.**  Add a section to the activity file: what was done, what was
+  tried and not kept, and where it stands.  Newest first.  Never edit another
+  chat's section.
+- **Reaching a milestone.**  That is when the project file changes, and not before.
+  A chat that moves a project without updating the project file ends by producing
+  the delta in the project file's own section format, a few lines, ready to apply.
+
+`activity/ai-stuff/escalation-protocol.md` is the worked example.
+
+## 4.  What you may read, and what you may write
 
 **Read:** every file in this repository.  That is the point of it.
 
@@ -55,7 +91,7 @@ Claude project it belongs to.  Two things hold it instead:
 
 A Claude Code session belongs to no project, so it never writes here at all.
 
-## 4.  What was built on 28 December 2026
+## 5.  What was built on 28 December 2026
 
 In one chat in the AI Stuff project:
 
@@ -63,7 +99,7 @@ In one chat in the AI Stuff project:
   index generator, and the freshness check.
 - `ai-stuff.md` was written in full from that project's own documents and memory.
 - The five other project files were created as stubs, under a one-time exception,
-  because the rule in section 3 cannot be satisfied before the repository exists.
+  because the read-and-write rule cannot be satisfied before the repository exists.
 - `standing-instructions.md` in `kgm-agent-rules` gained a Project state section
   pointing here, so a Claude Code session in any repository knows this exists.  No
   rule file imports a state file with `@`; that would put state into the
@@ -71,7 +107,7 @@ In one chat in the AI Stuff project:
 
 `ai-stuff.md` is the worked example.  Read it before writing yours.
 
-## 5.  What your project is being asked to do
+## 6.  What your project is being asked to do
 
 Your project's file is a stub: correct front matter, the seven headings, and a line
 in each section saying nothing is recorded.  Fill it in.
@@ -93,13 +129,13 @@ invent content, and do not guess at a decision Garrett has not stated.  Ask him.
    X project."  It is used verbatim in `INDEX.md`.  Correct the `keywords` and the
    `repositories` list at the same time.
 7. Set every section's `Updated:` line to the date you wrote it.
-8. Run the checks in section 6 below.
+8. Run the checks under "Before you commit".
 9. Commit your project file and `INDEX.md` together, naming both files.  Never
    `git add -A`.
 10. Tell Garrett it is ready.  He pushes; this repository never pushes from a
     session.
 
-## 6.  Before you commit
+## 7.  Before you commit
 
 Two checks.  The first is mandatory and always possible.
 
@@ -111,7 +147,7 @@ To confirm without writing:
 
     python tools/make_index.py --check
 
-## 7.  The freshness check
+## 8.  The freshness check
 
     python tools/check_freshness.py
 
@@ -125,7 +161,7 @@ moved on twenty commits is probably behind.  The check cannot tell you whether a
 file is true, only whether the work has moved since the file was written.
 
 **It will not run from your session.**  Your session has only
-`C:\github\kgm-project-state` attached, by the rule in section 5, so the
+`C:\github\kgm-project-state` attached, by the rule under "What your project is being asked to do", so the
 repositories it needs to read are out of reach.  Every path will report as "path
 not found from here."  That is correct behavior, not a fault.
 
@@ -142,7 +178,7 @@ So run it anyway, as the last step, and report the result:
 A project with no repositories has nothing to check, and the section dates are the
 only signal.  The check says so rather than staying silent.
 
-## 8.  When you are unsure
+## 9.  When you are unsure
 
 Explicit beats implied.  "No decision has been made on X" is information; silence
 is not.  A section with nothing in it says "Nothing recorded," and that is a
