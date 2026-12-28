@@ -1,0 +1,209 @@
+# kgm-project-state
+
+The current state of each Claude project, one file per project, plus the glossary
+of terms that cross projects.  This repository holds state.  It holds no rules.
+
+Rules live in `kgm-agent-rules` and in each repository's own `AGENTS.md`.  That
+separation is the reason this repository exists.  A rule file is read at session
+start and treated as authoritative, so state placed in one continues to be obeyed
+after it has gone stale.  A state file is read deliberately, when the work turns
+on where a project stands.
+
+## Ground rules
+
+- **A project file is read by any project and written only by the project it
+  describes.**  This is absolute.  A session working in one project does not write
+  another project's file for any reason, including a correction it is certain of.
+  Where another project's file is wrong, the finding is reported and the owning
+  project makes the change.
+- A project file points at a repository rather than summarizing its `AGENTS.md`.
+  A summary is a second copy of content that changes.
+- Project files are updated at milestones, or when Garrett asks for an update.
+  Not continuously, and not at the end of every session.
+- Two hundred lines in a project file is a review trigger, not a cap.  Crossing it
+  means reading the file for logged progress.  It does not mean deleting something
+  that is still true.  The test applied to every line is whether another project
+  would need to know it.
+- Dated progress entries do not belong in a project file.  They belong in an
+  activity file, or nowhere.
+- `INDEX.md` is generated.  It is never edited by hand.
+
+## How the writing rule is held
+
+Text alone does not hold a rule that must hold absolutely.  Three things back the
+rule above, and only the first is mechanical.
+
+- A session that is not the owning project attaches this folder read only.  Folder
+  access carries a read-only mode, so a reading session is made unable to write
+  rather than merely instructed not to.  The mode is chosen when the folder is
+  attached, and it is the strongest control available here.
+- One commit touches one project's files.  Staging two projects together buries a
+  cross-project write inside a mixed commit, where history no longer shows it
+  plainly.
+- Git history records every write with its author and date.  No script can do
+  better: nothing in a shell identifies which Claude project a session belongs to,
+  so a correct writer cannot be told from an incorrect one before the fact.  Two
+  sessions writing one file overwrite rather than conflict, because both write the
+  same folder on one disk.  History is what catches that afterward.
+
+## What belongs here, and what belongs in project memory
+
+| Content | Where |
+|---|---|
+| Purpose of a project | State file |
+| Where the work stands, and what is open | State file |
+| Decisions and their dates | State file |
+| Repository paths, SharePoint paths, which artifact is the document of truth | State file |
+| Terms, whether shared or local to one project | State file |
+| How Garrett wants Claude to behave in a project | Project memory |
+| Garrett's role, and the project roster | Project memory |
+| Scope boundaries between projects | Project memory |
+
+The test: if Claude Code would get the work wrong without it, it belongs in a
+state file.  If only a chat in one project needs it, and it describes how to work
+rather than what the work is, it belongs in project memory.
+
+One home per fact.  Where project memory holds work state, the fact moves here and
+memory keeps at most a line saying where it went.
+
+## The project file format
+
+Front matter carries five fields and no date:
+
+    ---
+    project: Hover Energy
+    aliases: [Hover, HE4.5 program]
+    keywords: [VAWT, MMS, microgrid, BESS, AEP]
+    description: One sentence, used verbatim as the INDEX.md line.
+    repositories:
+      - C:\github\hover-vawt-aero
+    ---
+
+`repositories` is the only machine-readable list of paths, and the only one
+`tools/check_freshness.py` reads.  A project with no repository carries an empty
+list.
+
+Seven sections follow, byte-identical in every project file, in this order:
+
+    ## Purpose
+    ## Current state
+    ## Decisions made and their dates
+    ## Open questions
+    ## Where the work lives
+    ## What other projects need to know about this one
+    ## Terms used only in this project
+
+The first line of every section is its own date, written exactly:
+
+    Updated: 2026-12-28
+
+A whole-file date hides which parts are current, which is why the front matter
+carries none.  `tools/make_index.py` computes the newest section date from the
+sections themselves.
+
+"Where the work lives" carries what a path list cannot: SharePoint folders, which
+artifact is the document of truth, where results go, and the explicit statement
+that a project has no repository.
+
+One fact per line.  Explicit beats implied: "no decision has been made on X" is
+information, and silence is not.
+
+## Activity files
+
+An activity file records what is being worked on now.  It is a different artifact
+from a project file and has the opposite properties: many writers, a short life,
+and no curation.
+
+One file per work effort, never one per chat, because a fresh chat is started for
+each work session and one effort spans many chats.
+
+    activity/<project-slug>/<effort-slug>.md
+
+    ---
+    project: AI Stuff
+    effort: Escalation protocol and cross-project state
+    chats: [Chat 1 - escalation protocol and cross-project state]
+    updated: 2026-12-28
+    ---
+
+The slug rule, which every session derives the same way: lower case, hyphens for
+spaces, letters digits and hyphens only, no date, no version, no chat title, three
+or four words.  Garrett names the effort at the start of a session, or the session
+reads `INDEX.md`, proposes a slug, and waits for confirmation.  Where the slug
+already exists, that file is opened rather than a second one created.
+
+Renaming a chat requires nothing here, because no filename depends on a chat name.
+Renaming an effort is one `git mv`.
+
+## Structure
+
+- `ai-stuff.md`, `hover-energy.md`, `aevit.md`, `northern-lights.md`,
+  `3d-printing.md`, `home-lab.md` - the six project files.
+- `GLOSSARY.md` - terms that cross projects, defined once.  A term used in only
+  one project stays in that project's file.
+- `INDEX.md` - generated.  One line per project file: name, description, keywords,
+  and the newest section date.
+- `activity/` - one subdirectory per project, one file per work effort.
+- `tools/make_index.py` - regenerates `INDEX.md`.
+- `tools/check_freshness.py` - reports where a project file is behind the
+  repositories it names.
+
+## Verification
+
+    python tools/make_index.py --check
+
+Exits non-zero when `INDEX.md` differs from what the project files would generate.
+A pass proves the index matches the files.  It proves nothing about whether the
+files are current.
+
+    python tools/check_freshness.py
+
+Reports, for each project file, the newest commit in each repository it names and
+the number of commits made since that file's newest section date.  It always exits
+zero and never blocks anything.  It reads `.git` in every repository under
+`C:\github`, so it runs from Claude Code or PowerShell.  A chat session holding
+only this folder cannot run it, and will report no repositories found.
+
+Neither check can tell whether a project file is true.  Only reading it can.
+
+## Things that are easy to get wrong
+
+- 28 December 2026.  Committing from a chat session requires file deletion
+  permission on the connected folder, because git deletes its own `index.lock` on
+  every commit.  Without it, `git commit`, `pull`, and `stash` leave a stale lock
+  under `.git` and every later git command fails with "File exists."  Request
+  deletion permission at the start of any session that will commit from the chat
+  side.  Permission covers a whole connected folder, so this folder is connected
+  on its own rather than as part of `C:\github`.
+- 28 December 2026.  An unfilled template in a connected repository is loaded as
+  instructions.  The placeholder `CLAUDE.md` copied here on creation appeared in
+  the session's instruction set before it was filled in.  Fill both files before
+  working in a new repository, and do not commit a template.
+
+## Committing
+
+1. Edit the project file, and move the `Updated:` line of every section that
+   changed.
+2. `python tools/make_index.py`
+3. Commit the project file and `INDEX.md` in the same commit.
+
+A project file committed without its regenerated index leaves `INDEX.md` stating a
+date that no section carries.
+
+## Push policy
+
+Never push.  Garrett pushes.  Commit and stop.
+
+A project file is what other projects read.  A wrong one, pushed, propagates a
+wrong statement before Garrett has seen it.
+
+## Do not
+
+- Edit `INDEX.md` by hand.  It is overwritten by the next generator run, and a
+  hand-maintained index drifts from the files and then misleads quietly.
+- Write a project file for a project other than the one the session belongs to.
+- Record a decision in a project file until Garrett has stated it.  A suggestion
+  is recorded as a suggestion.
+- Put project state in `kgm-agent-rules`, or rules here.
+- Import a state file into a rule file with `@`.  That loads it at session start as
+  authoritative instruction, which is what this repository exists to prevent.

@@ -1,0 +1,45 @@
+---
+project: 3D Printing
+aliases: [3D Printing]
+keywords: []
+description: Stub, awaiting the 3D Printing project.  No repositories.
+repositories: []
+---
+
+# 3D Printing
+
+## Purpose
+Updated: 2026-12-28
+
+- Stub.  Created with the repository on 28 December 2026.  The 3D Printing project
+  writes this file; see AGENTS.md.
+
+## Current state
+Updated: 2026-12-28
+
+- Nothing recorded.
+
+## Decisions made and their dates
+Updated: 2026-12-28
+
+- No decisions recorded.
+
+## Open questions
+Updated: 2026-12-28
+
+- None recorded.
+
+## Where the work lives
+Updated: 2026-12-28
+
+- Nothing recorded beyond the repositories listed in the front matter.
+
+## What other projects need to know about this one
+Updated: 2026-12-28
+
+- Nothing recorded.
+
+## Terms used only in this project
+Updated: 2026-12-28
+
+- None recorded.
