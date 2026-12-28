@@ -1,8 +1,14 @@
-# Filling in your project's state file
+# Working in kgm-project-state
 
 Read this before writing anything in this repository.  `AGENTS.md` holds the rules
 and the exact file format; this document explains what the repository is for, what
-your project is being asked to do, and how to finish.
+you are being asked to do, and how to finish.
+
+**Which task is this?**  If you were asked to fill in this project's state file,
+read down to "What you may read, and what you may write", then work through "What
+your project is being asked to do".  If you were asked to work on a named effort,
+read "Project files and activity files", then "The two messages" at the end.  If
+you were told neither, ask which it is before writing anything.
 
 ## 1.  What this repository is
 

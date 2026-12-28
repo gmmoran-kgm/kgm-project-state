@@ -148,7 +148,7 @@ each work session and one effort spans many chats.
 
 The slug rule, which every session derives the same way: lower case, hyphens for
 spaces, letters digits and hyphens only, no date, no version, no chat title, three
-or four words.  Garrett names the effort at the start of a session, or the session
+to five words.  Garrett names the effort at the start of a session, or the session
 reads `INDEX.md`, proposes a slug, and waits for confirmation.  Where the slug
 already exists, that file is opened rather than a second one created.
 
