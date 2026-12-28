@@ -72,7 +72,8 @@ When to use which:
   chat that moves a project without updating the project file ends by producing the
   delta in the project file's own section format, a few lines, ready to apply.
 
-`activity/ai-stuff/escalation-protocol.md` is the worked example.
+`activity/ai-stuff/escalation-protocol-cross-project-sharing.md` is the worked
+example.
 
 ## 4.  What you may read, and what you may write
 
@@ -188,3 +189,33 @@ perfectly good answer.
 
 Never record a suggestion of yours as Garrett's decision.  Leave a decision entry
 open until he states the choice.
+
+## 10.  The two messages
+
+Copy whichever one applies into the chat that will do the work.  They live here so
+that they cannot drift from the file they point at.
+
+**To fill in a project's state file:**
+
+    Attach C:\github\kgm-project-state to this chat, writable, and request file
+    deletion permission for that folder.  Then read KICKOFF.md in it, and follow
+    it to fill in this project's state file.
+
+**To create or continue an activity file:**
+
+    Attach C:\github\kgm-project-state to this chat, writable, and request file
+    deletion permission for that folder.  Read KICKOFF.md in it.
+
+    This chat's work effort is "<effort name>".  Look in activity/<project-slug>/
+    for a file matching that effort.  If one exists, read its top section and
+    continue from there.  If none exists, create one by the rule in AGENTS.md.
+
+    At the end of this chat, add this chat's own section to that file.
+
+**One sentence that covers both**, for when neither of the above is to hand:
+
+    Attach C:\github\kgm-project-state, request file deletion permission for it,
+    read KICKOFF.md, and follow it.
+
+That is sufficient, because this file says what to do in either case.  Name the
+effort if you have one in mind; otherwise the chat asks.
