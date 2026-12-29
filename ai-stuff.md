@@ -56,11 +56,20 @@ Updated: 2026-12-28
 - The Aevit tooling knowledge moved here on 28 December 2026 as
   `claude/tooling-knowledge.md`: general technique for memory, laptop files, Word,
   Excel, PDF, connectors, artifacts, scheduled tasks, live documents, and the
-  nine-check verification routine.  The Aevit project still holds the original
-  sections;  replacing them with a pointer has not been done.
+  nine-check verification routine.  The Aevit project replaced its originals with
+  a pointer the same day, so the move is complete.
 - Two lines of Aevit inventory were left behind rather than carried: the list of
   files in that project's memory, and the path of the Eldora markdown extracts
-  folder.  The examples that illustrate a technique were kept.
+  folder.  Only the first needed rescuing;  `aevit.md` already held the second.
+  The examples that illustrate a technique were kept.
+- The nine check names stay in the Aevit document as an index, while their
+  descriptions and the general method sit here.  A bare list of names is an index
+  rather than a second copy, and a live client method should be legible in the
+  project that runs it.  The cost is accepted with eyes open: the two sides have
+  already drifted once, because check 8 was generalized here from "bidder" to
+  "external" while the Aevit index still reads bidder-to-internal comparison.  Both
+  are right for their context, and the mapping between the two names is recorded in
+  `claude/tooling-knowledge.md`.
 - `tools/check_terms.py` was added on 28 December 2026.  It reports acronym-shaped
   terms appearing in two or more project files and absent from `GLOSSARY.md`, with
   a line of context from each file, and it always exits zero.  Its first run
