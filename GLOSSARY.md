@@ -79,6 +79,10 @@ High voltage circuit breaker.
 
 Investment tax credit.
 
+## KGM
+
+KGM Consultants, LLC.  Garrett Moran's own engineering and consulting practice.
+
 ## Lane
 
 One of the consulting board's project columns, each carrying an id such as
@@ -92,6 +96,18 @@ microgrid.
 ## MPT
 
 Main power transformer.
+
+## MW-AC
+
+Megawatt, alternating current.
+
+## MW-DC
+
+Megawatt, direct current.
+
+## O&M
+
+Operations and maintenance.
 
 ## OPGW
 
@@ -120,3 +136,7 @@ Tip speed ratio.
 ## VAWT
 
 Vertical axis wind turbine.
+
+## X2D
+
+Bambu Lab X2D, Garrett's 3D printer.

@@ -64,7 +64,9 @@ Updated: 2026-12-28
 - `tools/check_terms.py` was added on 28 December 2026.  It reports acronym-shaped
   terms appearing in two or more project files and absent from `GLOSSARY.md`, with
   a line of context from each file, and it always exits zero.  Its first run
-  returned eight candidates.
+  returned eight candidates, of which five were defined the same day: KGM, MW-AC,
+  MW-DC, O&M, and X2D.  The other three, LLC, PDF, and PCIe, are general rather
+  than domain shorthand and were left undefined.
 - The ten cross-project terms were added to `GLOSSARY.md` on 28 December 2026:
   COD, EoR, EPC, ERCOT, FEOC, HVCB, ITC, MPT, OPGW, and SGIA.  The board term lane
   was promoted with them and removed from this file.  Proposal and pass stayed
@@ -220,11 +222,6 @@ Updated: 2026-12-28
   `hover-vawt-aero`.
 - The 76 unattempted entries were never split into ready to try and never tried.
   That split is parked.
-- Five terms from the first `check_terms.py` run look like real glossary
-  candidates and are not decided: KGM, in three project files, MW-AC and MW-DC,
-  used identically in `aevit.md` and `northern-lights.md`, O&M, and X2D, shared by
-  `3d-printing.md` and `home-lab.md`.  The other three returned, LLC, PDF, and
-  PCIe, are general rather than domain shorthand.
 
 ## Where the work lives
 Updated: 2026-12-28
