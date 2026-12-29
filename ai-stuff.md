@@ -55,7 +55,9 @@ Updated: 2026-12-28
   does not exist.
 - The consulting board and its task sweep moved here from the Aevit project on
   28 December 2026.  `claude/consulting-board-sweep-config.md` in this project's
-  knowledge is the configuration of record and is not restated here.
+  knowledge is the human-readable record of how they are configured, and is not
+  restated here.  The sweep's scheduled task prompt is the operative
+  configuration, because the task cannot read this project's knowledge.
 - The board is a published artifact carrying Today, This Week, Next Week, and
   Master lanes, a Waiting On column and view showing the person's name and days
   waited, a Proposed queue for sweep findings, a Done view, a Monday planning
@@ -85,18 +87,29 @@ Updated: 2026-12-28
 - A sixth improvement identified at the same time, a second approval gate on the
   Eldora Technical Document Register, is a property of that register rather than of
   the sweep.  It stays with the Aevit project.
-- The sweep's scheduled task is bound to the claude.ai project "Work - Aevit", and
-  its prompt instructs the run to read the configuration document from that
-  project's knowledge, which is no longer where the document sits.  Taken from the
-  task definition on 28 December 2026.
-- That prompt also restates ownership, the ten project ids, the Garrett Downen
-  rule, the fourteen-day window, the four sources, and the staging format inline.
-  A run that cannot find the configuration document therefore still works, from the
-  prompt alone, with the document's additional detail missing.
+- The sweep's scheduled task is bound to the claude.ai project "Work - Aevit" and
+  cannot read this project's knowledge.  A scheduled task cannot be moved between
+  projects, and recreating it elsewhere would destroy its run history.
+- The Aevit project deleted its copy of the configuration document on
+  28 December 2026.  The task prompt was edited the same day to stop looking for
+  the document and to carry the four points that existed only in it: that OneNote
+  is never swept, that Hover Energy is the only Slack workspace, how Granola is
+  connected, and the two coverage gaps.  The sweep now depends on nothing outside
+  its own prompt.
+- That prompt states ownership, the ten project ids, the Garrett Downen rule, the
+  fourteen-day window, the four sources, and the staging format in full.  The
+  document and the prompt therefore carry the same rules twice, and the prompt is
+  the copy that runs.
 
 ## Decisions made and their dates
 Updated: 2026-12-28
 
+- 2026-12-28.  The sweep's task prompt, not the configuration document, is the
+  operative configuration.  The Aevit project deleted its copy of the document,
+  and a scheduled task cannot read another project's knowledge, so the prompt was
+  edited to depend on nothing outside itself.
+- 2026-12-28.  The Northern Lights lane is added to the board when that engagement
+  picks back up, and not before.
 - 2026-12-28.  The consulting board and its task sweep are owned by this project,
   because they cover every consulting engagement and belong to none of them.  The
   Aevit project released them the same day and now carries a pointer only.
@@ -161,13 +174,10 @@ Updated: 2026-12-28
   `hover-vawt-aero`.
 - The 76 unattempted entries were never split into ready to try and never tried.
   That split is parked.
-- Garrett stated on 28 December 2026 that a Northern Lights lane is added to the
-  board when that engagement picks back up.  No such lane exists today, so a
-  commitment from a Northern Lights call reaches the sweep only through Granola.
-- Whether the sweep's scheduled task prompt is edited to read the configuration
-  document from this project rather than from "Work - Aevit".  Nothing was changed
-  on 28 December 2026, and no decision is recorded.  The next run is Wednesday
-  30 December 2026 at 5:47 am mountain time.
+- The configuration document and the sweep's task prompt now carry the same rules
+  in two places, and nothing keeps them in step.  Which one is edited first when a
+  rule changes, and whether the document is cut back to what the prompt does not
+  hold, is not decided.
 - The 19 December 2026 knowledge transfer also proposed moving the standing
   instructions and the tooling knowledge into this project.  Those two were not
   decided on 28 December 2026.  This project already owns the machine-wide agent
@@ -248,6 +258,9 @@ Updated: 2026-12-28
   weekly Aevit summary to Emerald every Thursday at 8:00 am, and the consulting
   invoices to Aevit Solutions and Aevit Services on the first of every month at
   8:00 am.
+- Northern Lights has no lane on the board, so its commitments are not tracked
+  there.  A commitment from a Northern Lights meeting reaches the sweep through
+  Granola only, and one made by email or in Slack reaches it not at all.
 - The Garrett Downen distinction, which the sweep applies on the Gmail and Granola
   sources, is a fact about the people on Eldora and Aegis rather than a property of
   the sweep.  The Aevit project owns it and `aevit.md` records it.
