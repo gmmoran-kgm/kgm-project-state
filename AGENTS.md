@@ -16,6 +16,13 @@ on where a project stands.
   another project's file for any reason, including a correction it is certain of.
   Where another project's file is wrong, the finding is reported and the owning
   project makes the change.
+- **`GLOSSARY.md` is written only by the AI Stuff project.**  It is not any
+  project's own file, so the rule above would otherwise forbid every session from
+  maintaining it, which is how ten cross-project terms came to sit outside it.  A
+  project that meets a term used beyond its own scope records it in its own "Terms
+  used only in this project" section, which it is already allowed to write, and
+  flags it for promotion in its closing message.  The AI Stuff project moves it into
+  `GLOSSARY.md` and removes it from the project file, so that the term has one home.
 - A project file points at a repository rather than summarizing its `AGENTS.md`.
   A summary is a second copy of content that changes.
 - Project files are updated at the milestones listed under "When a project file is

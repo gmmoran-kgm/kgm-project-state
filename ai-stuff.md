@@ -118,6 +118,10 @@ Updated: 2026-12-28
 ## Decisions made and their dates
 Updated: 2026-12-28
 
+- 2026-12-28.  `GLOSSARY.md` is owned and written by this project.  A project that
+  meets a cross-project term records it in its own terms section and flags it for
+  promotion;  this project moves it into the glossary and removes it from the
+  project file.  `AGENTS.md` and `KICKOFF.md` were amended the same day.
 - 2026-12-28.  The Aevit tooling knowledge moves to this project.  Section 9 and
   the verification routine are general technique and were recorded in an Aevit
   document only because that is where they were learned.  The Modal-specific parts
@@ -204,20 +208,15 @@ Updated: 2026-12-28
   `hover-vawt-aero`.
 - The 76 unattempted entries were never split into ready to try and never tried.
   That split is parked.
-- `GLOSSARY.md` has no owner permitted to write it.  `AGENTS.md` allows a session
-  to write its own project's file and its own activity files, nothing else, which
-  read literally forbids every session from maintaining the shared glossary.  This
-  project owns the machine-wide agent rules, so the rule is this project's to
-  settle.  The Aevit project offered three ways on 28 December 2026 and none is
-  decided: except the glossary from the write rule so that any project may add a
-  term, give one project ownership of it, or leave a term in a project file until a
-  second project uses it and have a nominated session add it then.  The board terms
-  lane, proposal, and pass sit in this file's own terms section for the same reason.
-- Ten terms used in more than one project are missing from `GLOSSARY.md`: ERCOT,
-  SGIA, COD, EPC, EoR, MPT, HVCB, OPGW, ITC, and FEOC.  All ten were confirmed
-  absent on 28 December 2026.  They appear in the Aevit, Northern Lights, and Hover
-  Energy files, so by the glossary's own rule they belong in it.  None was added,
-  because the write rule above forbids it.
+- Ten terms used in more than one project are still missing from `GLOSSARY.md`:
+  ERCOT, SGIA, COD, EPC, EoR, MPT, HVCB, OPGW, ITC, and FEOC.  All ten were
+  confirmed absent on 28 December 2026.  Definitions are drafted and await Garrett's
+  check before they are added.  The board terms lane, proposal, and pass sit in this
+  file's own terms section and are candidates for promotion at the same time.
+- Whether a check is added beside `make_index.py` and `check_freshness.py` that
+  lists acronyms appearing in two or more project files and absent from
+  `GLOSSARY.md`.  Nothing today detects a cross-project term except a person
+  reading two project files, which is why the ten went unnoticed.  Not decided.
 
 ## Where the work lives
 Updated: 2026-12-28

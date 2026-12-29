@@ -89,6 +89,11 @@ example.
 Nothing else, ever.  This rule is absolute.  Where another project's file is wrong,
 report it and leave it alone; the owning project makes the change.
 
+The one exception is `GLOSSARY.md`, which the AI Stuff project owns and writes.  Any
+other project that meets a term used beyond its own scope records it in its own
+"Terms used only in this project" section and flags it for promotion in its closing
+message, rather than adding it to the glossary.
+
 Nothing enforces this mechanically, because nothing in a session identifies which
 Claude project it belongs to.  Two things hold it instead:
 
