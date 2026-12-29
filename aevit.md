@@ -261,9 +261,13 @@ Updated: 2026-12-28
   sweep were decided on 28 December 2026, but those two were not.
 - The board and sweep decision is only half carried out.  The configuration
   document moved on 28 December 2026, but `ai-stuff.md` does not yet record the
-  board.  Whether the sweep's scheduled task prompt names the Aevit project as the
-  home of that document, and so needs editing before the next run, is not known
-  from here.
+  board.
+- The sweep's scheduled task, trig_01GXaLLwNmuGbJcDSQRMasEX, is still bound to
+  this project, and its prompt still names the configuration document as a
+  Consulting project doc, which no longer exists here.  That reference is
+  conditional and the prompt restates the lane list and the Downen rule itself, so
+  a run does not break, but the task has to be repointed or recreated under the
+  AI Stuff project before the move is complete.
 - Whether the Thursday weekly summary email is ever sent automatically rather than
   by hand.
 
