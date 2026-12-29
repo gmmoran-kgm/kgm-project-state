@@ -53,6 +53,14 @@ Updated: 2026-12-28
   not use local AI.
 - No evaluation gate has ever run, because the synthetic test material it needs
   does not exist.
+- The Aevit tooling knowledge moved here on 28 December 2026 as
+  `claude/tooling-knowledge.md`: general technique for memory, laptop files, Word,
+  Excel, PDF, connectors, artifacts, scheduled tasks, live documents, and the
+  nine-check verification routine.  The Aevit project still holds the original
+  sections;  replacing them with a pointer has not been done.
+- Two lines of Aevit inventory were left behind rather than carried: the list of
+  files in that project's memory, and the path of the Eldora markdown extracts
+  folder.  The examples that illustrate a technique were kept.
 - The consulting board and its task sweep moved here from the Aevit project on
   28 December 2026.  `claude/consulting-board-sweep-config.md` in this project's
   knowledge was cut back on 28 December 2026 to a record of the board, the
@@ -110,6 +118,10 @@ Updated: 2026-12-28
 ## Decisions made and their dates
 Updated: 2026-12-28
 
+- 2026-12-28.  The Aevit tooling knowledge moves to this project.  Section 9 and
+  the verification routine are general technique and were recorded in an Aevit
+  document only because that is where they were learned.  The Modal-specific parts
+  of the routine are marked as such rather than removed.
 - 2026-12-28.  The coverage ledger lives in the sweep's task prompt and writes to
   `sweeplog/run-YYYY-MM-DD`, one record per run covering all four sources, with
   `windowStart`, `windowEnd`, and a per-source `coveredFrom` and `coveredTo` as
@@ -206,10 +218,6 @@ Updated: 2026-12-28
   absent on 28 December 2026.  They appear in the Aevit, Northern Lights, and Hover
   Energy files, so by the glossary's own rule they belong in it.  None was added,
   because the write rule above forbids it.
-- The 19 December 2026 knowledge transfer also proposed moving the Aevit tooling
-  knowledge into this project, which is not decided.  How much tooling content the
-  knowledge transfer document holds is not known from here, because the document
-  sits in a project this one cannot read.
 
 ## Where the work lives
 Updated: 2026-12-28
@@ -228,6 +236,8 @@ Updated: 2026-12-28
   `new-repo-setup.md` for the new repository procedure,
   `claude-model-and-effort-guide.md` for model and effort settings, and
   `cross-project-state-kickoff.md` for the state repository decisions.
+- `claude/tooling-knowledge.md` in the claude.ai project "Personal - AI Stuff"
+  holds the general tooling technique and the verification routine.
 - The newsletter and Garrett Gazette documents in that project belong to a separate
   effort.
 - The consulting board is a published artifact at
