@@ -145,6 +145,9 @@ Updated: 2026-12-28
   meets a cross-project term records it in its own terms section and flags it for
   promotion;  this project moves it into the glossary and removes it from the
   project file.  `AGENTS.md` and `KICKOFF.md` were amended the same day.
+- 2026-12-28.  The verification routine's split stands: the nine check names stay
+  in the Aevit document as an index, and their descriptions and the general method
+  stay here.  The drift that a split allows is accepted rather than designed out.
 - 2026-12-28.  The Aevit tooling knowledge moves to this project.  Section 9 and
   the verification routine are general technique and were recorded in an Aevit
   document only because that is where they were learned.  The Modal-specific parts
