@@ -1,8 +1,8 @@
 ---
 project: AI Stuff
 aliases: [Personal - AI Stuff, AI experiments, AI Stuff project]
-keywords: [AI use cases, agent rules, standing instructions, project state, local AI, Claude Code, Codex]
-description: How AI is used across Garrett Moran's work, the use case catalog and its classification, and the machine-wide agent rules and cross-project state.
+keywords: [AI use cases, agent rules, standing instructions, project state, local AI, Claude Code, Codex, consulting board, task sweep]
+description: How AI is used across Garrett Moran's work, the use case catalog and its classification, the machine-wide agent rules and cross-project state, and the consulting board and its task sweep.
 repositories:
   - C:\github\kgm-agent-rules
   - C:\github\kgm-project-state
@@ -21,6 +21,9 @@ Updated: 2026-12-28
   their own work and data.
 - Owns the machine-wide agent rules and the cross-project state mechanism, because
   both govern every project and belong to none of them.
+- Owns the consulting board and its task sweep, for the same reason: they cover
+  every consulting engagement and belong to none of them.  Owning the mechanism is
+  not owning the work that sits in its lanes.
 - Does not hold the work of another project.  Material from another project
   reaches this one through that project's handoff document.
 
@@ -50,10 +53,57 @@ Updated: 2026-12-28
   not use local AI.
 - No evaluation gate has ever run, because the synthetic test material it needs
   does not exist.
+- The consulting board and its task sweep moved here from the Aevit project on
+  28 December 2026.  `claude/consulting-board-sweep-config.md` in this project's
+  knowledge is the configuration of record and is not restated here.
+- The board is a published artifact carrying Today, This Week, Next Week, and
+  Master lanes, a Waiting On column and view showing the person's name and days
+  waited, a Proposed queue for sweep findings, a Done view, a Monday planning
+  prompt, a Friday review, a thirty-step undo, and ten color-coded projects.
+- Today holds items until they are moved or finished.  The only automatic movement
+  on the board is Next Week to This Week at the start of a new week, and a due date
+  places a card sooner but never later.
+- The sweep stages candidates and writes nothing to the board without explicit
+  approval.  It never sends, replies to, labels, moves, or modifies any email,
+  meeting note, or file.
+- Two sweep coverage gaps are open and neither is closed: Granola from 4 to
+  24 November 2026, apart from three meetings on 4 to 6 November, and Slack before
+  18 November 2026.
+- The ninety-day backfill ran as eleven one-time passes on 24 and 25 November 2026.
+  Pass 8, covering 26 October to 24 November, read Sent Items and Inbox only,
+  without the all-folder recipient search the earlier passes used.
+- Five sweep improvements are identified and none is built: per-pass counts of
+  accepted, edited, and rejected proposals, to track drift in the rejection rate; a
+  per-run metrics line recording the window swept, items found, and items staged,
+  with a per-source coverage ledger and a source carried on every staged item; one
+  subagent per source returning only candidate commitments, which is what would
+  allow a window wider than fourteen days; stale status detection, watching for
+  status that outlives its task; and regression checking against a few retained
+  past sweeps, for use when the configuration changes.
+- The November Granola gap was found only by reading sweep logs by hand.  That is
+  the argument for the coverage ledger.
+- A sixth improvement identified at the same time, a second approval gate on the
+  Eldora Technical Document Register, is a property of that register rather than of
+  the sweep.  It stays with the Aevit project.
+- The sweep's scheduled task is bound to the claude.ai project "Work - Aevit", and
+  its prompt instructs the run to read the configuration document from that
+  project's knowledge, which is no longer where the document sits.  Taken from the
+  task definition on 28 December 2026.
+- That prompt also restates ownership, the ten project ids, the Garrett Downen
+  rule, the fourteen-day window, the four sources, and the staging format inline.
+  A run that cannot find the configuration document therefore still works, from the
+  prompt alone, with the document's additional detail missing.
 
 ## Decisions made and their dates
 Updated: 2026-12-28
 
+- 2026-12-28.  The consulting board and its task sweep are owned by this project,
+  because they cover every consulting engagement and belong to none of them.  The
+  Aevit project released them the same day and now carries a pointer only.
+- Recorded 2026-12-02.  The sweep runs Monday, Wednesday, and Friday rather than
+  Monday only, at Garrett's request, so that the board stays more current.
+- Recorded 2026-12-02.  The superseded sweep task is paused rather than deleted, so
+  that its run history survives.
 - 2026-12-28.  Cross-project state lives in its own repository, one curated file
   per project, with fixed sections and a date on each section.  The full set of
   decisions is recorded in `claude/cross-project-state-kickoff.md` and is not
@@ -111,6 +161,17 @@ Updated: 2026-12-28
   `hover-vawt-aero`.
 - The 76 unattempted entries were never split into ready to try and never tried.
   That split is parked.
+- Garrett stated on 28 December 2026 that a Northern Lights lane is added to the
+  board when that engagement picks back up.  No such lane exists today, so a
+  commitment from a Northern Lights call reaches the sweep only through Granola.
+- Whether the sweep's scheduled task prompt is edited to read the configuration
+  document from this project rather than from "Work - Aevit".  Nothing was changed
+  on 28 December 2026, and no decision is recorded.  The next run is Wednesday
+  30 December 2026 at 5:47 am mountain time.
+- The 19 December 2026 knowledge transfer also proposed moving the standing
+  instructions and the tooling knowledge into this project.  Those two were not
+  decided on 28 December 2026.  This project already owns the machine-wide agent
+  rules, so what that proposal still covers is not clear from this file.
 
 ## Where the work lives
 Updated: 2026-12-28
@@ -131,6 +192,31 @@ Updated: 2026-12-28
   `cross-project-state-kickoff.md` for the state repository decisions.
 - The newsletter and Garrett Gazette documents in that project belong to a separate
   effort.
+- The consulting board is a published artifact at
+  `https://claude.ai/artifact/PT9mobF8jDMco8DwWKfiUF`, artifact slug
+  `b5cfcb75-d506-460f-a39d-18c1a29d2fa0`.  It is the document of truth for what
+  Garrett owes and when.
+- The board's data is laid out as proposed items at `proposals/<id>`, projects at
+  `meta/state`, repeating tasks at `recurring/<id>`, and sweep logs at
+  `sweeplog/pass-NN`.
+- The board's ten lanes are `hover-lde`, `hover-controls`, `hover-partners`,
+  `hover-windtunnel`, `hover-us`, `hover-team`, `aevit-eldora`, `aevit-tresrios`,
+  `aevit-modal`, and `kgm-admin`.  Display names carry a middle dot, as in
+  "Aevit · Modal Power O&M".
+- The sweep is scheduled task `trig_01GXaLLwNmuGbJcDSQRMasEX`, created
+  2 December 2026, running Monday, Wednesday, and Friday at 5:47 am mountain time
+  over a fourteen-day window, and reading Outlook, Gmail, Granola, and Slack.
+- It replaced `trig_01ExJp6qbWD6MXeusqJhK9tj`, which is paused rather than deleted
+  so that its run history survives, and whose connector list could not take Slack.
+- `claude/consulting-board-sweep-config.md` configures the board and the sweep.  It
+  sits in the claude.ai project "Personal - AI Stuff", having moved there from
+  "Work - Aevit" on 28 December 2026.
+- The Owner section of that document holds the Garrett Downen filter.  The section
+  stays in the document, because the scheduled task reads the document at run time.
+  The fact itself is owned by the Aevit project and is recorded in `aevit.md`.
+- `claude/aevit-weekly-summary-automation.md` and the four weekly summary tasks
+  stay with the Aevit project.  They draft the weekly Emerald update from the Aevit
+  mailbox and are client work rather than a cross-project mechanism.
 
 ## What other projects need to know about this one
 Updated: 2026-12-28
@@ -149,6 +235,22 @@ Updated: 2026-12-28
 - Written down is not the same as operating.  Several documented procedures in
   these repositories were found never to have run.  Check the source before
   treating a written procedure as practice.
+- The consulting board holds consulting work only.  Home Lab tasks never go on it.
+- Each consulting engagement's commitments are tracked in that engagement's lanes
+  on the board, so a project reading this file can see where its own items sit.
+  The lane list is under "Where the work lives."
+- The sweep stages candidates for approval and writes nothing to the board on its
+  own.  It modifies nothing in any mailbox, meeting note, or file it reads.
+- The board is not a complete record across the two open coverage windows recorded
+  under "Current state."  A commitment made in a Granola meeting between 4 and
+  24 November 2026, or in Slack before 18 November 2026, may never have reached it.
+- The board creates two repeating tasks itself, and no sweep proposes them: the
+  weekly Aevit summary to Emerald every Thursday at 8:00 am, and the consulting
+  invoices to Aevit Solutions and Aevit Services on the first of every month at
+  8:00 am.
+- The Garrett Downen distinction, which the sweep applies on the Gmail and Granola
+  sources, is a fact about the people on Eldora and Aegis rather than a property of
+  the sweep.  The Aevit project owns it and `aevit.md` records it.
 
 ## Terms used only in this project
 Updated: 2026-12-28
@@ -159,3 +261,8 @@ Updated: 2026-12-28
 - Fit: which tool an entry suits, recorded as Chat, Code, Claude, or Codex.
 - The four-point scale: the classification applied to each kept entry, reading
   working, failing, occasional, or not yet attempted.
+- Lane: one of the consulting board's ten project columns, each carrying an id such
+  as `aevit-modal` and a display name such as "Aevit · Modal Power O&M".
+- Proposal, or a staged proposal: a candidate commitment the sweep writes to
+  `proposals/<id>` for triage.  It is not a task until Garrett approves it.
+- Pass: one run of the task sweep, logged at `sweeplog/pass-NN`.
