@@ -264,15 +264,13 @@ Updated: 2026-12-28
 - The 19 December 2026 knowledge transfer also proposed moving the standing
   instructions and the tooling knowledge into the AI Stuff project.  The board and
   sweep were decided on 28 December 2026, but those two were not.
-- The board and sweep decision is only half carried out.  The configuration
-  document moved on 28 December 2026, but `ai-stuff.md` does not yet record the
-  board.
-- The sweep's scheduled task, trig_01GXaLLwNmuGbJcDSQRMasEX, is still bound to
-  this project, and its prompt still names the configuration document as a
-  Consulting project doc, which no longer exists here.  That reference is
-  conditional and the prompt restates the lane list and the Downen rule itself, so
-  a run does not break, but the task has to be repointed or recreated under the
-  AI Stuff project before the move is complete.
+- Whether a copy of `claude/consulting-board-sweep-config.md` is restored to this
+  project's knowledge.  The sweep's scheduled task,
+  `trig_01GXaLLwNmuGbJcDSQRMasEX`, is bound to this claude.ai project, and its
+  prompt instructs each run to read the document from this project's knowledge, so
+  a copy here is the only copy the task can reach.  The copy held here was deleted
+  on 28 December 2026 when the document moved.  The AI Stuff project owns the
+  document itself and the decision on whether the prompt is edited.
 - Whether the Thursday weekly summary email is ever sent automatically rather than
   by hand.
 
@@ -311,8 +309,12 @@ Updated: 2026-12-28
   this project.
 - `consulting-board-sweep-config.md` configures the board and the sweep and now
   sits in the AI Stuff project's knowledge, having been moved there on
-  28 December 2026.  Its Downen section implements a fact this project owns, and
-  the scheduled task reads that document at run time, so the section stayed in it.
+  28 December 2026.  Its Downen section implements a fact this project owns, so
+  the section stayed in it.  The sweep does not depend on that section: the
+  scheduled task's prompt states the Downen rule in full, including the Eldora,
+  Aegis, Aevit and Emerald, and Ahlatci scope and the exceptions for the Eldora
+  document register, Tetra Tech, and the Modal O&M RFP.  Verified against the task
+  definition on 28 December 2026.
 - The consulting board artifact is at
   `https://claude.ai/artifact/PT9mobF8jDMco8DwWKfiUF`.  The AI Stuff project owns
   it.
