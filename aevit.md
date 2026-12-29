@@ -1,8 +1,8 @@
 ---
 project: Aevit
 aliases: [Aevit, Work - Aevit, Aevit Solutions, Consulting]
-keywords: [Owner's Engineer, Eldora, Project Aegis, Tres Rios, Modal Power, O&M RFP, EPC RFP, ERCOT, document register, consulting board]
-description: Consulting engineering performed through KGM Consultants for Aevit Solutions, covering Project Eldora and Project Aegis, the Tres Rios EPC request for proposal, the Modal Power portfolio operations and maintenance request for proposal, and the consulting board.
+keywords: [Owner's Engineer, Eldora, Project Aegis, Tres Rios, Modal Power, O&M RFP, EPC RFP, ERCOT, document register, weekly summary]
+description: Consulting engineering performed through KGM Consultants for Aevit Solutions, covering Project Eldora and Project Aegis, the Tres Rios EPC request for proposal, and the Modal Power portfolio operations and maintenance request for proposal.
 repositories: []
 ---
 
@@ -20,12 +20,11 @@ Updated: 2026-12-28
   owner.
 - KGM Consultants business administration is recorded here, being monthly
   invoicing to Aevit Solutions and Aevit Services.
-- Owns the consulting board and its task sweep, which carry Hover Energy lanes as
-  well as Aevit lanes.
 - Does not hold Hover Energy work or Northern Lights work.  Those projects own
   their own files.
-- Does not hold the machine-wide agent rules or the cross-project state
-  mechanism.  Those belong to the AI Stuff project.
+- Does not hold the machine-wide agent rules, the cross-project state mechanism,
+  or the consulting board and its task sweep.  All three belong to the AI Stuff
+  project.
 - The claude.ai project was named "Consulting" until it was renamed
   "Work - Aevit".  Its project memory still carries the former name.
 
@@ -128,14 +127,12 @@ Tres Rios engineering, procurement, and construction:
   nearer $37 million once delivery and extras are added, and WEG includes a
   five-year warranty, offloading, and assembly.
 
-Board, sweep, and administration:
+Administration:
 
-- The consulting board is a published artifact with Today, This Week, Next Week,
-  and Master lanes, a Waiting On view, a Proposed queue, and ten color-coded
-  projects.  The sweep stages candidates and writes nothing to the board without
-  approval.
-- The task sweep runs Monday, Wednesday, and Friday at 5:47 am mountain time over
-  a fourteen-day window, reading Outlook, Gmail, Granola, and Slack.
+- Aevit commitments are tracked on the consulting board, under the lanes
+  `aevit-eldora`, `aevit-tresrios`, and `aevit-modal`, with `kgm-admin` for
+  business administration.  The board and its task sweep are owned by the AI Stuff
+  project, which holds their configuration and current state.
 - The weekly Aevit summary to Emerald is automated to the draft stage by four
   scheduled tasks created on 20 December 2026.  Neither drafting task sends, and
   the signature is inserted by hand during review.  The loop completed a full
@@ -148,8 +145,10 @@ Updated: 2026-12-28
 - 2026-12-28.  This file covers Aevit Solutions client work performed through KGM
   Consultants, together with KGM business administration.  Hover Energy and
   Northern Lights work stays in their own files.
-- 2026-12-28.  The consulting board and its task sweep are owned by this project,
-  notwithstanding that the board carries Hover Energy lanes.
+- 2026-12-28.  The consulting board and its task sweep move to the AI Stuff
+  project, because they cover every consulting engagement and belong to none of
+  them.  The Downen distinction stays in this file, because it is a fact about the
+  people on Eldora and Aegis rather than a property of the sweep.
 - 2026-12-22.  Modal credit support in item 37, Section 7.01, is reduced to a
   parent company guarantee only, matching the current operations and maintenance
   agreements.  Asha answered through Jennifer Simon Lento before the package went
@@ -257,14 +256,12 @@ Updated: 2026-12-28
   battery side with Tesla units.  Two quotes are wanted, and ICF was not
   considered a strong option.
 - The Tres Rios transformer decision, needed in the first quarter of 2027.
-- The 19 December 2026 knowledge transfer proposed moving the standing
-  instructions, the board and sweep, and the tooling knowledge into the AI Stuff
-  project.  That was offered for decision and no decision is recorded.
-  `ai-stuff.md` as written on 28 December 2026 does not record the board.
-- Sweep coverage gaps are not closed: Granola from 4 to 24 November 2026 apart
-  from three meetings, and Slack before 18 November 2026.
-- Six sweep improvements were identified and not built.  They are listed in the
-  knowledge transfer document.
+- The 19 December 2026 knowledge transfer also proposed moving the standing
+  instructions and the tooling knowledge into the AI Stuff project.  The board and
+  sweep were decided on 28 December 2026, but those two were not.
+- The board and sweep decision has not been carried out.  `ai-stuff.md` does not
+  yet record the board, and `claude/consulting-board-sweep-config.md` is still held
+  in this project's knowledge rather than in the AI Stuff project's.
 - Whether the Thursday weekly summary email is ever sent automatically rather than
   by hand.
 
@@ -299,10 +296,14 @@ Updated: 2026-12-28
   `claude/20261219_Consulting_Project_Knowledge_Transfer.md` is the engineering,
   commercial, and tooling record as at 19 December 2026, including the Modal
   verification routine.  `claude/consulting-board-sweep-config.md` configures the
-  board and the sweep.  `claude/aevit-weekly-summary-automation.md` configures the
-  four weekly summary tasks and is read by those tasks at each run.
+  board and the sweep, and is to move whole into the AI Stuff project's knowledge.
+  Its Downen section implements a fact this project owns, and the scheduled task
+  reads that document at run time, so the section stays in it.
+  `claude/aevit-weekly-summary-automation.md` configures the four weekly summary
+  tasks, is read by those tasks at each run, and stays in this project.
 - The consulting board artifact is at
-  `https://claude.ai/artifact/PT9mobF8jDMco8DwWKfiUF`.
+  `https://claude.ai/artifact/PT9mobF8jDMco8DwWKfiUF`.  The AI Stuff project owns
+  it.
 - The Aevit mailbox is `garrett@aevitsolutions.com`, held in Google Mail and
   usually sent from Outlook.  Granola holds the meeting notes under
   `garrett.moran@kgmconsultants.com`.  Aevit and KGM Consultants do not use Slack.
@@ -327,7 +328,6 @@ Updated: 2026-12-28
   narrative summary.  In the bid comparison workbook, blue text means a value
   copied from a bid and black text means a value calculated.
 - Capacity is stated in MW-AC and MW-DC, and both are cited where they differ.
-- The consulting board holds consulting work only.  Home Lab tasks never go on it.
 - A written procedure in this project is checked against the source before it is
   treated as practice.  Several were found never to have run.
 
