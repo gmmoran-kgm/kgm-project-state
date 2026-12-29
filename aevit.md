@@ -149,6 +149,10 @@ Updated: 2026-12-28
   project, because they cover every consulting engagement and belong to none of
   them.  The Downen distinction stays in this file, because it is a fact about the
   people on Eldora and Aegis rather than a property of the sweep.
+- 2026-12-28.  The tooling knowledge and the general form of the verification
+  method move to the AI Stuff project, because they are general technique recorded
+  in an Aevit document only because that is where they were learned.  The parts of
+  the routine specific to the Modal package stay here.
 - 2026-12-22.  Modal credit support in item 37, Section 7.01, is reduced to a
   parent company guarantee only, matching the current operations and maintenance
   agreements.  Asha answered through Jennifer Simon Lento before the package went
@@ -261,11 +265,6 @@ Updated: 2026-12-28
   battery side with Tesla units.  Two quotes are wanted, and ICF was not
   considered a strong option.
 - The Tres Rios transformer decision, needed in the first quarter of 2027.
-- The 19 December 2026 knowledge transfer proposed moving the Aevit tooling
-  knowledge into the AI Stuff project, which is not decided.  The standing
-  instructions half of that proposal was closed as already satisfied on
-  28 December 2026, because the AI Stuff project already owned
-  `standing-instructions.md`.
 - Whether the Thursday weekly summary email is ever sent automatically rather than
   by hand.
 
@@ -296,12 +295,16 @@ Updated: 2026-12-28
   before any edit.
 - The Modal shortlisted bidder package was issued from a SharePoint folder named
   "Shortlisted Bidder Docs Package".
-- Three documents in the claude.ai project "Work - Aevit" carry the method.
-  `claude/20261219_Consulting_Project_Knowledge_Transfer.md` is the engineering,
-  commercial, and tooling record as at 19 December 2026, including the Modal
-  verification routine.  `claude/aevit-weekly-summary-automation.md` configures
-  the four weekly summary tasks, is read by those tasks at each run, and stays in
-  this project.
+- Two documents in the claude.ai project "Work - Aevit" carry the method.
+  `claude/20261219_Consulting_Project_Knowledge_Transfer.md` is the engineering
+  and commercial record as at 19 December 2026; its tooling sections were replaced
+  by pointers on 28 December 2026.  `claude/aevit-weekly-summary-automation.md`
+  configures the four weekly summary tasks, is read by those tasks at each run, and
+  stays in this project.
+- The general tooling knowledge, and the general form of the verification routine,
+  sit in the AI Stuff project's knowledge as `claude/tooling-knowledge.md`, moved
+  there on 28 December 2026.  The nine check names, and the parts of the routine
+  specific to the Modal package, stay in the knowledge transfer document.
 - `consulting-board-sweep-config.md` configures the board and the sweep and sits
   in the AI Stuff project's knowledge, having been moved there on 28 December
   2026.  Its Downen section implements a fact this project owns, so the section
@@ -318,6 +321,9 @@ Updated: 2026-12-28
 - The Aevit mailbox is `garrett@aevitsolutions.com`, held in Google Mail and
   usually sent from Outlook.  Granola holds the meeting notes under
   `garrett.moran@kgmconsultants.com`.  Aevit and KGM Consultants do not use Slack.
+- This project's claude.ai memory holds `index.md`, `preferences.md`,
+  `areas/consulting-todo.md`, `areas/project-eldora.md`,
+  `areas/tres-rios-epc-rfp.md`, and `topics/tools.md`.
 - Account-level memory holds Eldora files written on 16 October 2026 that this
   file now supersedes on current status.
 
