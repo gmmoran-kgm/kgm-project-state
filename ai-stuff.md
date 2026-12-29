@@ -39,12 +39,11 @@ Updated: 2026-12-28
   Claude Code layer in each `CLAUDE.md`.  `AGENTS.md` wins on conflict.
 - `standing-instructions.md` carries 15 sections, ordered by the cost of getting
   the rule wrong.  It last changed at commit a3e8884, is deployed and verified by
-  hash, and it
-  carries a Project state section pointing at `kgm-project-state`.
+  hash, and it carries a Project state section pointing at `kgm-project-state`.
 - `kgm-project-state` was created, committed, and pushed on 28 December 2026.  It
   holds the ground rules for state, the shared glossary, six project files, the
-  index generator, the freshness check, and the activity files.  Two of the six
-  project files remain stubs awaiting their own projects: Aevit and Hover Energy.
+  index generator, the freshness check, and the activity files.  One of the six
+  project files remains a stub awaiting its own project: Aevit.
 - Local AI is not being pursued.  Only 18 of the 134 kept entries are genuinely
   local-viable.
 - The weekly AI landscape research task is ongoing and is run by Claude.  It will
