@@ -21,7 +21,9 @@ on where a project stands.
   maintaining it, which is how ten cross-project terms came to sit outside it.  A
   project that meets a term used beyond its own scope records it in its own "Terms
   used only in this project" section, which it is already allowed to write, and
-  flags it for promotion in its closing message.  The AI Stuff project moves it into
+  flags it for promotion in its closing message, giving the term and a one-line
+  definition in a block Garrett can paste into an AI Stuff chat, since nothing else
+  crosses the project boundary.  The AI Stuff project moves it into
   `GLOSSARY.md` and removes it from the project file, so that the term has one home.
 - A project file points at a repository rather than summarizing its `AGENTS.md`.
   A summary is a second copy of content that changes.

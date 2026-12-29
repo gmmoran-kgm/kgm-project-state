@@ -61,6 +61,11 @@ Updated: 2026-12-28
 - Two lines of Aevit inventory were left behind rather than carried: the list of
   files in that project's memory, and the path of the Eldora markdown extracts
   folder.  The examples that illustrate a technique were kept.
+- The ten cross-project terms were added to `GLOSSARY.md` on 28 December 2026:
+  COD, EoR, EPC, ERCOT, FEOC, HVCB, ITC, MPT, OPGW, and SGIA.  The board term lane
+  was promoted with them and removed from this file.  Proposal and pass stayed
+  here, because `aevit.md` uses proposal only in "request for proposal" and
+  `home-lab.md` uses pass only in "Plex Pass", so neither is cross-project.
 - The consulting board and its task sweep moved here from the Aevit project on
   28 December 2026.  `claude/consulting-board-sweep-config.md` in this project's
   knowledge was cut back on 28 December 2026 to a record of the board, the
@@ -208,11 +213,6 @@ Updated: 2026-12-28
   `hover-vawt-aero`.
 - The 76 unattempted entries were never split into ready to try and never tried.
   That split is parked.
-- Ten terms used in more than one project are still missing from `GLOSSARY.md`:
-  ERCOT, SGIA, COD, EPC, EoR, MPT, HVCB, OPGW, ITC, and FEOC.  All ten were
-  confirmed absent on 28 December 2026.  Definitions are drafted and await Garrett's
-  check before they are added.  The board terms lane, proposal, and pass sit in this
-  file's own terms section and are candidates for promotion at the same time.
 - Whether a check is added beside `make_index.py` and `check_freshness.py` that
   lists acronyms appearing in two or more project files and absent from
   `GLOSSARY.md`.  Nothing today detects a cross-project term except a person
@@ -311,8 +311,6 @@ Updated: 2026-12-28
 - Fit: which tool an entry suits, recorded as Chat, Code, Claude, or Codex.
 - The four-point scale: the classification applied to each kept entry, reading
   working, failing, occasional, or not yet attempted.
-- Lane: one of the consulting board's ten project columns, each carrying an id such
-  as `aevit-modal` and a display name such as "Aevit · Modal Power O&M".
 - Proposal, or a staged proposal: a candidate commitment the sweep writes to
   `proposals/<id>` for triage.  It is not a task until Garrett approves it.
 - Pass: one run of the task sweep, logged at `sweeplog/pass-NN`.

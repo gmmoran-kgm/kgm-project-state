@@ -17,6 +17,10 @@ Annual energy production.
 
 Battery energy storage system.
 
+## COD
+
+Commercial operation date.
+
 ## DER
 
 Distributed energy resource.  Wind, solar photovoltaic, battery storage, and
@@ -26,6 +30,23 @@ generator sets are each a distributed energy resource.
 
 Double multiple stream tube.  A method for computing the aerodynamic performance of
 a vertical axis wind turbine rotor.
+
+## EoR
+
+Engineer of record.
+
+## EPC
+
+Engineering, procurement, and construction.
+
+## ERCOT
+
+Electric Reliability Council of Texas.  The independent system operator for most of
+the Texas electrical grid.
+
+## FEOC
+
+Foreign entity of concern.  A tax credit eligibility restriction.
 
 ## Grid-following
 
@@ -50,15 +71,40 @@ file carrying roughness classes, heights, and direction sectors.
 Hover Energy's turbine: a three-bladed H-rotor vertical axis wind turbine.
 Performance figures are held in the performance workbook and are not repeated here.
 
+## HVCB
+
+High voltage circuit breaker.
+
+## ITC
+
+Investment tax credit.
+
+## Lane
+
+One of the consulting board's project columns, each carrying an id such as
+`aevit-modal` and a display name such as "Aevit · Modal Power O&M".
+
 ## MMS
 
 Microgrid Management System.  The supervisory, secondary control layer of a
 microgrid.
 
+## MPT
+
+Main power transformer.
+
+## OPGW
+
+Optical ground wire.  Overhead shield wire carrying optical fibers.
+
 ## PCC
 
 Point of common coupling.  The point at which a microgrid meets the local utility
 grid.
+
+## SGIA
+
+Standard generator interconnection agreement.
 
 ## Solidity
 
