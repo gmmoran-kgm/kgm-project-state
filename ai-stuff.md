@@ -74,16 +74,22 @@ Updated: 2026-12-28
 - The ninety-day backfill ran as eleven one-time passes on 24 and 25 November 2026.
   Pass 8, covering 26 October to 24 November, read Sent Items and Inbox only,
   without the all-folder recipient search the earlier passes used.
-- Five sweep improvements are identified and none is built: per-pass counts of
-  accepted, edited, and rejected proposals, to track drift in the rejection rate; a
-  per-run metrics line recording the window swept, items found, and items staged,
-  with a per-source coverage ledger and a source carried on every staged item; one
-  subagent per source returning only candidate commitments, which is what would
+- The per-source coverage ledger was built on 28 December 2026, inside the sweep's
+  task prompt.  Each run reads the previous run's record, writes one record to
+  `sweeplog/run-YYYY-MM-DD` covering all four sources with dates rather than prose,
+  and reports any gap between the previous run's coverage and its own.
+- The eleven backfill records `pass-01` to `pass-11` each cover one source and
+  write the window as free text in three different formats.  That is why the
+  November Granola gap was visible only to a person reading logs.  Run records
+  carry `kind: "run"` so that the two shapes are not confused.
+- Every staged proposal already carried its source, so that half of the metrics
+  improvement existed before 28 December 2026 and was not rebuilt.
+- Four sweep improvements are identified and none is built: per-pass counts of
+  accepted, edited, and rejected proposals, to track drift in the rejection rate;
+  one subagent per source returning only candidate commitments, which is what would
   allow a window wider than fourteen days; stale status detection, watching for
   status that outlives its task; and regression checking against a few retained
   past sweeps, for use when the configuration changes.
-- The November Granola gap was found only by reading sweep logs by hand.  That is
-  the argument for the coverage ledger.
 - A sixth improvement identified at the same time, a second approval gate on the
   Eldora Technical Document Register, is a property of that register rather than of
   the sweep.  It stays with the Aevit project.
@@ -104,6 +110,11 @@ Updated: 2026-12-28
 ## Decisions made and their dates
 Updated: 2026-12-28
 
+- 2026-12-28.  The coverage ledger lives in the sweep's task prompt and writes to
+  `sweeplog/run-YYYY-MM-DD`, one record per run covering all four sources, with
+  `windowStart`, `windowEnd`, and a per-source `coveredFrom` and `coveredTo` as
+  dates.  Run records are marked `kind: "run"` to tell them from the eleven
+  backfill passes.
 - 2026-12-28.  `claude/consulting-board-sweep-config.md` is cut back to a record of
   the board, the scheduled tasks, and the backfill coverage.  The task prompt is the
   only configuration.  The file keeps its name, because `aevit.md` refers to it by
