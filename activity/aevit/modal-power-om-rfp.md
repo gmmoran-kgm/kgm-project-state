@@ -1,7 +1,7 @@
 ---
 project: Aevit
 effort: Modal Power O&M RFP
-chats: [Modal OM RPF package]
+chats: [Modal OM RFP package]
 updated: 2026-12-28
 ---
 
@@ -86,4 +86,3 @@ updated: 2026-12-28
   - The footers still read "Draft for discussion only."
 - The build scripts used in this chat lived in a temporary cloud workspace and are
   not kept.
-- `aevit.md` is still a stub.
