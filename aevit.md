@@ -259,9 +259,11 @@ Updated: 2026-12-28
 - The 19 December 2026 knowledge transfer also proposed moving the standing
   instructions and the tooling knowledge into the AI Stuff project.  The board and
   sweep were decided on 28 December 2026, but those two were not.
-- The board and sweep decision has not been carried out.  `ai-stuff.md` does not
-  yet record the board, and `claude/consulting-board-sweep-config.md` is still held
-  in this project's knowledge rather than in the AI Stuff project's.
+- The board and sweep decision is only half carried out.  The configuration
+  document moved on 28 December 2026, but `ai-stuff.md` does not yet record the
+  board.  Whether the sweep's scheduled task prompt names the Aevit project as the
+  home of that document, and so needs editing before the next run, is not known
+  from here.
 - Whether the Thursday weekly summary email is ever sent automatically rather than
   by hand.
 
@@ -295,12 +297,13 @@ Updated: 2026-12-28
 - Three documents in the claude.ai project "Work - Aevit" carry the method.
   `claude/20261219_Consulting_Project_Knowledge_Transfer.md` is the engineering,
   commercial, and tooling record as at 19 December 2026, including the Modal
-  verification routine.  `claude/consulting-board-sweep-config.md` configures the
-  board and the sweep, and is to move whole into the AI Stuff project's knowledge.
-  Its Downen section implements a fact this project owns, and the scheduled task
-  reads that document at run time, so the section stays in it.
-  `claude/aevit-weekly-summary-automation.md` configures the four weekly summary
-  tasks, is read by those tasks at each run, and stays in this project.
+  verification routine.  `claude/aevit-weekly-summary-automation.md` configures
+  the four weekly summary tasks, is read by those tasks at each run, and stays in
+  this project.
+- `consulting-board-sweep-config.md` configures the board and the sweep and now
+  sits in the AI Stuff project's knowledge, having been moved there on
+  28 December 2026.  Its Downen section implements a fact this project owns, and
+  the scheduled task reads that document at run time, so the section stayed in it.
 - The consulting board artifact is at
   `https://claude.ai/artifact/PT9mobF8jDMco8DwWKfiUF`.  The AI Stuff project owns
   it.
