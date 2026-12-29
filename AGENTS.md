@@ -208,6 +208,8 @@ Renaming an effort is one `git mv`.
 - `tools/make_index.py` - regenerates `INDEX.md`.
 - `tools/check_freshness.py` - reports where a project file is behind the
   repositories it names.
+- `tools/check_terms.py` - reports terms that more than one project file uses and
+  `GLOSSARY.md` does not define.
 
 ## Verification
 
@@ -225,7 +227,15 @@ zero and never blocks anything.  It reads `.git` in every repository under
 `C:\github`, so it runs from Claude Code or PowerShell.  A chat session holding
 only this folder cannot run it, and will report no repositories found.
 
-Neither check can tell whether a project file is true.  Only reading it can.
+    python tools/check_terms.py
+
+Reports acronym-shaped terms that appear in two or more project files and are not
+defined in `GLOSSARY.md`, with a line of context from each file.  It always exits
+zero and never blocks anything.  A candidate is not necessarily a glossary term,
+because two files can use one token for different things, which is why the context
+lines are printed.  Lower-case terms are never reported.
+
+None of these checks can tell whether a project file is true.  Only reading it can.
 
 ## Things that are easy to get wrong
 
