@@ -241,6 +241,11 @@ Updated: 2026-12-28
   "Yes" entries, priorities on rows 67, 93, and 110, the corrected Column H
   revisions, and possible duplicate rows 340 and 366.  Status, responsible party,
   and the yes-or-no flags have never been independently verified.
+- A second approval gate on the Technical Document Register was identified as an
+  improvement and never built.  A wrong revision entry in that register
+  propagates, and nothing catches one before it does.  It was identified alongside
+  the sweep improvements, and `ai-stuff.md` records that it belongs here rather
+  than with the sweep.
 - The remote terminal coordinates were never folded into the FiberLight
   communications path memo, and its redline was not rebuilt.
 - Where the Inflation Reduction Act prevailing wage and apprenticeship requirement
