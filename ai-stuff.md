@@ -43,10 +43,12 @@ Updated: 2026-12-28
   carries a Project state section pointing at `kgm-project-state`.
 - `kgm-project-state` was created, committed, and pushed on 28 December 2026.  It
   holds the ground rules for state, the shared glossary, six project files, the
-  index generator, the freshness check, and the activity files.  Five of the six
-  project files are stubs awaiting their own projects.
+  index generator, the freshness check, and the activity files.  Two of the six
+  project files remain stubs awaiting their own projects: Aevit and Hover Energy.
 - Local AI is not being pursued.  Only 18 of the 134 kept entries are genuinely
   local-viable.
+- The weekly AI landscape research task is ongoing and is run by Claude.  It will
+  not use local AI.
 - No evaluation gate has ever run, because the synthetic test material it needs
   does not exist.
 
@@ -108,8 +110,6 @@ Updated: 2026-12-28
 - Escalation condition 1, solver assumptions, was decided to move to the repository
   level and has not been done.  Two edits remain, in `hover-digital-twin` and
   `hover-vawt-aero`.
-- The weekly landscape research task was weighted toward local AI, which is now
-  deprioritized.  Whether it still exists has not been verified.
 - The 76 unattempted entries were never split into ready to try and never tried.
   That split is parked.
 
