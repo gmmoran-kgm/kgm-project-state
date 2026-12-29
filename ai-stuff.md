@@ -55,9 +55,9 @@ Updated: 2026-12-28
   does not exist.
 - The consulting board and its task sweep moved here from the Aevit project on
   28 December 2026.  `claude/consulting-board-sweep-config.md` in this project's
-  knowledge is the human-readable record of how they are configured, and is not
-  restated here.  The sweep's scheduled task prompt is the operative
-  configuration, because the task cannot read this project's knowledge.
+  knowledge was cut back on 28 December 2026 to a record of the board, the
+  scheduled tasks, and the backfill coverage.  The sweep's scheduled task prompt is
+  the only configuration, because the task cannot read this project's knowledge.
 - The board is a published artifact carrying Today, This Week, Next Week, and
   Master lanes, a Waiting On column and view showing the person's name and days
   waited, a Proposed queue for sweep findings, a Done view, a Monday planning
@@ -104,6 +104,13 @@ Updated: 2026-12-28
 ## Decisions made and their dates
 Updated: 2026-12-28
 
+- 2026-12-28.  `claude/consulting-board-sweep-config.md` is cut back to a record of
+  the board, the scheduled tasks, and the backfill coverage.  The task prompt is the
+  only configuration.  The file keeps its name, because `aevit.md` refers to it by
+  name.
+- 2026-12-28.  The standing-instructions half of the 19 December 2026 proposal is
+  closed as already satisfied.  This project has owned `standing-instructions.md`
+  since before that proposal was written.
 - 2026-12-28.  The sweep's task prompt, not the configuration document, is the
   operative configuration.  The Aevit project deleted its copy of the document,
   and a scheduled task cannot read another project's knowledge, so the prompt was
@@ -188,14 +195,10 @@ Updated: 2026-12-28
   absent on 28 December 2026.  They appear in the Aevit, Northern Lights, and Hover
   Energy files, so by the glossary's own rule they belong in it.  None was added,
   because the write rule above forbids it.
-- The configuration document and the sweep's task prompt now carry the same rules
-  in two places, and nothing keeps them in step.  Which one is edited first when a
-  rule changes, and whether the document is cut back to what the prompt does not
-  hold, is not decided.
-- The 19 December 2026 knowledge transfer also proposed moving the standing
-  instructions and the tooling knowledge into this project.  Those two were not
-  decided on 28 December 2026.  This project already owns the machine-wide agent
-  rules, so what that proposal still covers is not clear from this file.
+- The 19 December 2026 knowledge transfer also proposed moving the Aevit tooling
+  knowledge into this project, which is not decided.  How much tooling content the
+  knowledge transfer document holds is not known from here, because the document
+  sits in a project this one cannot read.
 
 ## Where the work lives
 Updated: 2026-12-28
