@@ -261,9 +261,11 @@ Updated: 2026-12-28
   battery side with Tesla units.  Two quotes are wanted, and ICF was not
   considered a strong option.
 - The Tres Rios transformer decision, needed in the first quarter of 2027.
-- The 19 December 2026 knowledge transfer also proposed moving the standing
-  instructions and the tooling knowledge into the AI Stuff project.  The board and
-  sweep were decided on 28 December 2026, but those two were not.
+- The 19 December 2026 knowledge transfer proposed moving the Aevit tooling
+  knowledge into the AI Stuff project, which is not decided.  The standing
+  instructions half of that proposal was closed as already satisfied on
+  28 December 2026, because the AI Stuff project already owned
+  `standing-instructions.md`.
 - Whether the Thursday weekly summary email is ever sent automatically rather than
   by hand.
 
