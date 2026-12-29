@@ -174,6 +174,20 @@ Updated: 2026-12-28
   `hover-vawt-aero`.
 - The 76 unattempted entries were never split into ready to try and never tried.
   That split is parked.
+- `GLOSSARY.md` has no owner permitted to write it.  `AGENTS.md` allows a session
+  to write its own project's file and its own activity files, nothing else, which
+  read literally forbids every session from maintaining the shared glossary.  This
+  project owns the machine-wide agent rules, so the rule is this project's to
+  settle.  The Aevit project offered three ways on 28 December 2026 and none is
+  decided: except the glossary from the write rule so that any project may add a
+  term, give one project ownership of it, or leave a term in a project file until a
+  second project uses it and have a nominated session add it then.  The board terms
+  lane, proposal, and pass sit in this file's own terms section for the same reason.
+- Ten terms used in more than one project are missing from `GLOSSARY.md`: ERCOT,
+  SGIA, COD, EPC, EoR, MPT, HVCB, OPGW, ITC, and FEOC.  All ten were confirmed
+  absent on 28 December 2026.  They appear in the Aevit, Northern Lights, and Hover
+  Energy files, so by the glossary's own rule they belong in it.  None was added,
+  because the write rule above forbids it.
 - The configuration document and the sweep's task prompt now carry the same rules
   in two places, and nothing keeps them in step.  Which one is edited first when a
   rule changes, and whether the document is cut back to what the prompt does not
