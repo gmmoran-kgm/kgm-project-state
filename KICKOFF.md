@@ -107,6 +107,23 @@ Claude project it belongs to.  Two things hold it instead:
 
 A Claude Code session belongs to no project, so it never writes here at all.
 
+### Working with the whole of C:\github mounted
+
+Some sessions attach `C:\github` rather than this folder alone, because the project
+they belong to also works in repositories there.  That is open to a project that
+owns repositories under `C:\github`, and it changes four things.
+
+- **The read-only protection is unavailable.**  A read-only mount of the whole tree
+  would block the session from its own repositories, so the mount is writable and
+  every project file here is writable with it.  Discipline and git history are all
+  that remain.  The writing rule above does not relax.
+- **Deletion permission covers everything under `C:\github`**, not this repository
+  alone.  Anything committed is recoverable; anything untracked is not.
+- **More than one repository is in reach.**  Confirm which one you are in before
+  staging or committing.
+- **The freshness check works.**  Run it and report what it actually says, rather
+  than the "path not found" case described under "The freshness check".
+
 ## 5.  What was built on 28 December 2026
 
 In one chat in the AI Stuff project:
@@ -131,10 +148,13 @@ in each section saying nothing is recorded.  Fill it in.
 Work from your project's own documents, its memory, and its repositories.  Do not
 invent content, and do not guess at a decision Garrett has not stated.  Ask him.
 
-1. Attach `C:\github\kgm-project-state` in the Claude desktop app, writable.
-   Attach nothing else: connecting `C:\github` would give this session every
-   repository on the machine, several of which are covered by non-disclosure
-   agreements.
+1. Attach the folder this session needs, in the Claude desktop app, writable.
+   The default is `C:\github\kgm-project-state` alone.  Attach the whole of
+   `C:\github` only when this session also works in repositories that this project
+   owns, and never from a project that owns no repository there: a full mount
+   gives the session every repository on the machine, several of which are covered
+   by non-disclosure agreements.  Where the whole tree is mounted, read "Working
+   with the whole of C:\github mounted" before committing.
 2. Request file deletion permission for that folder.  Git deletes its own
    `index.lock` on every commit, and without deletion permission a commit leaves a
    stale lock that makes every later git command fail with "File exists."
@@ -176,12 +196,13 @@ What it is for: a project file that says one thing while its repositories have
 moved on twenty commits is probably behind.  The check cannot tell you whether a
 file is true, only whether the work has moved since the file was written.
 
-**It will not run from your session.**  Your session has only
-`C:\github\kgm-project-state` attached, by the rule under "What your project is being asked to do", so the
-repositories it needs to read are out of reach.  Every path will report as "path
-not found from here."  That is correct behavior, not a fault.
+**Whether it runs depends on what is mounted.**  With
+`C:\github\kgm-project-state` attached alone, the repositories it needs are out of
+reach and every path reports "path not found from here."  That is correct behavior
+rather than a fault.  With the whole of `C:\github` mounted, it runs and reports
+real figures.
 
-So run it anyway, as the last step, and report the result:
+Run it either way, as the last step, and report the result:
 
 - If it reports commit counts, read them and say whether anything looks stale.
 - If it reports every path as not found, say so plainly in your closing message to
@@ -232,3 +253,7 @@ that they cannot drift from the file they point at.
 
 That is sufficient, because this file says what to do in either case.  Name the
 effort if you have one in mind; otherwise the chat asks.
+
+Where the session also needs repositories this project owns, substitute "Attach
+C:\github" for "Attach C:\github\kgm-project-state" in any of the above, and read
+"Working with the whole of C:\github mounted" first.
