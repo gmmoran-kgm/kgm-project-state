@@ -35,7 +35,7 @@ Updated: 2026-12-28
   Those belong to the AI Stuff project.
 
 ## Current state
-Updated: 2026-12-28
+Updated: 2026-12-30
 
 - Committed platform: a three-blade NACA 0021 H-rotor of 18.8 in chord, 1.524 m
   radius, 119 in height, 9.2129 m2 swept area, and 0.470 frontal solidity, driven
@@ -60,8 +60,10 @@ Updated: 2026-12-28
   2026 it holds 610 scenarios, 30 configurations, and 175 signals.  Workbook v14.5
   of 18 December 2026 is the most recent export; the next is v14.6.
 - A full category-by-category review of the register is in progress.  The question
-  behind it, whether the register is consistent and correct and whether new
-  scenarios or logic are needed, is still unanswered.
+  behind it was answered on 22 December 2026: the register was not yet consistent and
+  correct, existing scenarios needed added logic, and three new scenarios are
+  recommended.  Three rounds of corrections are applied and seven decisions wait on
+  Garrett.
 - The microgrid risk register is an integrated register covering the turbine, OEM
   solar, storage, genset, and the MMS, scored 5 by 5 on six independent
   consequence categories at inherent, residual, and target positions.
@@ -81,8 +83,11 @@ Updated: 2026-12-28
   PowerPoint master template, and a 1:20 scale display model of the rotor.
 
 ## Decisions made and their dates
-Updated: 2026-12-28
+Updated: 2026-12-30
 
+- 2026-12-30.  Naming: write "battery BMS" for the battery management system and
+  "building BMS" for the building management system, in the scenario register and in
+  the state files.  The register text has not been changed yet.
 - 2026-12-22.  Grid-forming intent: the battery storage and the genset can
   grid-form, island, and black start.  The turbines are intended to do all three as
   well, but the hardware capability is still being confirmed.  This replaces the
@@ -146,7 +151,7 @@ Updated: 2026-12-28
   supervisory layer of MMS 2.0.
 
 ## Open questions
-Updated: 2026-12-28
+Updated: 2026-12-30
 
 - The next CPP wind tunnel campaign is the single largest blocker.  Section 9 of
   `claude/HE4.5-design-decision-register.md` lists what it must return: the
@@ -169,8 +174,9 @@ Updated: 2026-12-28
 - Whether the diverter roof shaft connection is co-located with the existing
   shroud-top bearing assembly or is a separate structural interface point.  Flagged
   in the VAWT SRD and awaiting confirmation.
-- Whether the register is consistent and correct, and whether new scenarios or
-  logic are needed.  Still unanswered after the audit to date.
+- Seven register decisions, A to G, wait on Garrett, including three drafted
+  scenarios and the scope of islands formed by a genset.  They are listed in
+  `activity/hover-energy/controls-scenario-register.md`.
 - Formal USPTO and state trademark searches and domain and handle availability
   checks on CHEWE and Solo have not been done, and are to be kept open and tracked
   rather than treated as closed.
@@ -179,7 +185,7 @@ Updated: 2026-12-28
 - A Google API key printed in SharePoint folder 05 has not yet been revoked.
 
 ## Where the work lives
-Updated: 2026-12-28
+Updated: 2026-12-30
 
 - Seven private repositories on the `gmmoran-kgm` GitHub account, which is
   Garrett's KGM consultancy account.  Hover Energy has no GitHub organization
@@ -192,8 +198,8 @@ Updated: 2026-12-28
   where the written conventions and that repository disagree, the repository wins.
 - `hover-controls-scenario-db` holds the toolkit and `mms_register.db` at its root,
   which is the document of truth, with `fingerprint/mms_register.sql` as its
-  derived text dump.  This repository is on branch `master`; the others are on
-  `main`.
+  derived text dump.
+- All seven repositories are on branch `main`.
 - `hover-microgrid-risk-register` holds the risk register workbook, which is the
   source of truth and is edited directly in Excel.
 - `hover-digital-twin` holds the siting and marketing tool.
@@ -253,7 +259,7 @@ Updated: 2026-12-28
   cause of the old HMS Eaglet turbine failures.
 
 ## Terms used only in this project
-Updated: 2026-12-28
+Updated: 2026-12-30
 
 - CHEWE: Controls for Hover Energy Wind Equipment, the primary turbine controller.
 - Solo: the name of the Microgrid Management System.
@@ -268,10 +274,12 @@ Updated: 2026-12-28
 - MG-SCN-nnn: a scenario identifier in the MMS Controls Scenario Register.
 - CFG-01 to CFG-30: the register's site configurations.  CFG-01 to 15 are the base
   combinations of wind, photovoltaic, battery, and genset; CFG-16 to 30 repeat them
-  with battery management system integration.
+  with building management system integration.
 - S1 to S9: the register's scenario states.  S6 is fallback or degraded, S7 is
   emergency safe-state lockout, S8 is stable hold, and S9 is closeout.  S10 to S18
-  are battery management system substates and are a reference menu.
+  are building management system substates and are a reference menu.
+- Battery BMS and building BMS: the battery management system and the building
+  management system.  BMS is never written alone, because it can mean either one.
 - Involvement level: how far the MMS acts in a scenario.  Level 1 is none, level 2
   is notification only, and level 3 is active command.
 - RSK-nnn: a risk identifier in the microgrid risk register.
