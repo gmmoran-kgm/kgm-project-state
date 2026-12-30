@@ -85,8 +85,9 @@ this first section covers the December 2026 work.  The document of truth is
     derate.  Proposal: involvement level 3.
 - "BMS" is ambiguous.  The register uses it for the battery management system, as in
   "BESS BMS/PCS", and for the building management system, as in CFG-16 to 30 and
-  states S10 to S18.  Garrett noted the confusion on 30 December 2026.  No naming
-  rule has been decided.
+  states S10 to S18.  Garrett decided on 30 December 2026 to write "battery BMS" and
+  "building BMS".  The register change is approved and not yet applied.  It covers
+  1,275 distinct text values and the exported column headers that carry the term.
 - Smaller open items are listed in the project memory file `tab-audit-progress.md`.
 - Workbook v14.5 of 18 December 2026 is the latest export and lacks all changes made
   after that date.  At the end of the audit, v14.6 is exported and tagged
