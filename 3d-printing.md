@@ -22,7 +22,7 @@ Updated: 2026-12-28
 - Split out of the Home Lab project on 23 December 2026.
 
 ## Current state
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 - The Bambu Lab X2D with AMS 2 Pro is in hand, confirmed 25 December 2026, and
   stands on a heavy dresser in Garrett's office.
@@ -31,20 +31,28 @@ Updated: 2026-12-28
   correction is applied.
 - Phase 1, PLA characterization, is complete.  The clearance gauge, the bridge and
   overhang plate, and the PLA color chip have all printed.
-- Phase 2, PETG characterization, is partly done.  The PETG calibration cube
-  measures 20 mm.  The PETG clearance gauge has not run and is the next print.
-- The AMS 2 Pro desiccant boxes are printed in PETG, fitted, and loaded with loose
-  silica gel beads.
-- No other phase 3 accessory has printed.  The AMS riser, the auxiliary fan
-  deflectors, the Z-axis lead screw covers, the AMS cable organizer, and the purge
-  bin are all outstanding.
-- The AMS runs on the bench beside the printer until the riser is printed.
-- PLA fit numbers are measured and recorded.  PETG fit numbers are not, which
-  blocks every part with a real fit: the riser clips, the shelf interlocks, and the
-  outer plant pot shoulder.
-- The bridge and overhang plate established machine health but yields no threshold
-  overhang angle, because it carries one bridge and a single continuous ramp rather
-  than a graduated ladder.  A dedicated overhang test has not run.
+- Phase 2, PETG characterization, is complete for dimensional and fit work.  The
+  PETG calibration cube measures 20 mm, and the PETG clearance gauge ran on 30
+  December 2026.
+- Phase 3, printer accessories, is complete as of 31 December 2026.  The desiccant
+  boxes, the Z-axis lead screw covers, the auxiliary fan deflectors, the AMS
+  riser, the AMS cable organizer, and the purge bin are all printed.
+- The riser clips fitted.  That is the strongest dimensional evidence this machine
+  has produced, because it is a third-party part whose tolerances its designer
+  calls tight, in fixed geometry that no measurement here could have adjusted.
+- The AMS sits on the riser above the printer.
+- PLA and PETG fit numbers are both measured and recorded, so a part with a real
+  fit is no longer blocked.
+- The square-to-circle clearance offset is not the same in both materials: 0.01 mm
+  in PLA and 0.04 mm in PETG.  A square feature designed to the PLA numbers fits
+  the same in PETG.  A round one does not.
+- The overhang threshold, the bridging limit, and the stringing baseline were all
+  measured in PLA before the auxiliary fan deflectors were fitted, so they
+  describe a machine configuration that no longer exists.  The PETG equivalents
+  were moved to the bottom of the queue and are not planned.
+- Everything remaining in the queue is a part for the house rather than for the
+  machine, and each remaining item is blocked on a decision or a measurement from
+  Garrett rather than on the printer.
 - The Creality Ender V2 NEO has no plan, queue, or settings recorded.
 - The AMS 2 Pro switching adapter is not purchased.  The X2D powers one AMS 2 Pro
   for drying while the printer is idle, so the adapter buys only drying that
@@ -53,8 +61,13 @@ Updated: 2026-12-28
   material is planned.
 
 ## Decisions made and their dates
-Updated: 2026-12-28
+Updated: 2026-12-31
 
+- 2026-12-30.  The three outstanding PETG behavior tests, overhang, bridging, and
+  stringing, move to the bottom of the queue.  They gate nothing in the remaining
+  work.
+- 2026-12-30.  The PETG press fit circle clearance of 0.04 mm is carried from the
+  trend set by the slip and free readings rather than read off the gauge.
 - 2026-12-28.  The PETG clearance gauge runs next, before any remaining phase 3
   item.
 - 2026-12-28.  Phase 3 run order: the PETG clearance gauge, the Z-axis lead screw
@@ -78,7 +91,7 @@ Updated: 2026-12-28
   parks the exhaust duct and the window plate.
 
 ## Open questions
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 - Whether openGrid or Multiboard is adopted for vertical surfaces and cable
   management.  openGrid is the standing recommendation as of 19 December 2026,
@@ -96,10 +109,19 @@ Updated: 2026-12-28
   Ender 3, and whether they are still wanted.
 - Whether the AMS 2 Pro switching adapter is purchased, which is the only way to
   dry filament while a print runs.
-- The threshold overhang angle for this machine, which no print has established.
+- The threshold overhang angle for the machine as it now stands.  PLA measured
+  clean through 75 and breaking down at 60 on 28 December 2026, but that reading
+  was taken before the auxiliary fan deflectors were fitted, and no PETG figure
+  was ever taken.
+- Why the PETG circle clearance sits three steps below the PLA equivalent, at
+  0.04, 0.05, and 0.06 against 0.07, 0.08, and 0.09.  The direction runs against
+  the usual behavior, because PETG ooze on small internal perimeters normally
+  shrinks a hole and demands more clearance rather than less.
 - The hole diameter compensation for this machine, which is not measured.
-- The quality profile behind the recorded PLA fit numbers, which is not written
-  down beyond the stock 0.2 mm layer height.
+- The quality profile behind the recorded fit numbers.  The PLA run is recorded
+  only as the stock 0.2 mm layer height, and the PETG run is not recorded at all,
+  which limits how far the two sets of numbers can be compared and leaves the
+  PETG circle result unexplained.
 - Which wood treatment suits the 7/8 inch dowels the WorkspaceHero desk system is
   built around.  The treatment must not swell the stock past the printed clamps and
   caps.
@@ -131,7 +153,7 @@ Updated: 2026-12-28
   plan document rather than restated elsewhere.
 
 ## What other projects need to know about this one
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 - The fabrication decision for a printed part is made here.  Whether the part is
   wanted, and where it ends up, is decided by the project that owns the device.
@@ -141,8 +163,10 @@ Updated: 2026-12-28
   chamber runs to 65 C and the glass transition of PLA is 55 to 60 C.
 - Anything that holds or sheds water, and anything under sustained load, is PETG
   rather than PLA.  PLA creeps under constant load, and faster when warm.
-- Small PLA parts can be requested now.  Any part with a real fit in PETG waits on
-  the PETG clearance gauge.
+- Parts can be requested now in either material.  Both clearance gauges have run,
+  so nothing waits on characterization.  A part with a round fitted feature in
+  PETG takes its clearance from the PETG circle figures rather than the PLA ones,
+  which differ by 0.03 mm per side.
 - Several queued items serve the Home Lab project: the RF equipment shelves, the
   patch field cable labels, the external drive tray, the leak sensor brackets, and
   the tablet mount for the Home Assistant dashboard.
