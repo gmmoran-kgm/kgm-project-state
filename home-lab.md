@@ -32,7 +32,7 @@ Updated: 2026-12-28
 - Which project owns each AI workstream is not settled.  See Open questions.
 
 ## Current state
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 - The network is flat: one subnet, 192.168.4.x, with an eero Pro mesh providing
   both DHCP and DNS from the basement gateway at 192.168.4.1.  One compromised
@@ -114,9 +114,13 @@ Updated: 2026-12-28
   2026.  The live files in CT 102 have not been imported, so the repository and
   the container are not yet proven identical, and the archived service and timer
   files predate the current configuration.
-- The daily newspaper is published to a private Claude artifact and read on the
-  iPhone, republished unattended each morning.  The Kindle path is paused
-  indefinitely, and the device cannot reach any secure address at all.
+- The daily newspaper viewer is complete.  The edition is published to a private
+  Claude artifact and read on the iPhone from a Home Screen icon, republished
+  unattended each morning.  The Kindle path is paused indefinitely, and the
+  device cannot reach any secure address at all.
+- Nothing in this project now watches the newspaper generator, which runs in the
+  AI Stuff project.  A generator change that dropped the viewport or safe-area
+  template changes would not be caught here.
 - Media is Plex running natively with no Plex Pass, plus Sonarr and Radarr as
   containers, left running continuously.  Prowlarr is not set up, so there is no
   automatic path from an indexer to a download.
@@ -139,7 +143,7 @@ Updated: 2026-12-28
   after which it becomes available for home lab use.
 
 ## Decisions made and their dates
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 - 2026-12-28.  Only the mail automation code gets a repository.  It is the one
   body of hand-written source in the lab carrying a real revision history.
@@ -158,6 +162,8 @@ Updated: 2026-12-28
   is that a credential committed locally can be amended out of history, while one
   already pushed has to be treated as exposed, and the passwords at stake are
   Kelly Moran's.
+- 2026-12-28.  The newspaper viewer is done and the effort is closed.  The
+  Kindle path stays paused rather than cancelled.
 - 2026-12-25.  The newspaper is named The Garrett Gazette, renamed from The KGM
   Chronicle.  The slug and the address did not change.
 - 2026-12-25.  Sump pump backup takes two separate approaches: a spare pump on
