@@ -1,11 +1,11 @@
 ---
 project: Aevit
-effort: Aevit EPC RFP
+effort: Aevit Eldora EPC RFP
 chats: [Tres Rios EPC bid comparison]
 updated: 2026-12-31
 ---
 
-# Aevit EPC RFP
+# Aevit Eldora EPC RFP
 
 ## 2026-12-31, Chat 1
 
