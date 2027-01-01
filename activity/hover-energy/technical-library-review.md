@@ -1,11 +1,86 @@
 ---
 project: Hover Energy
 effort: Technical library review
-chats: [H4.5 VAWT research papers]
-updated: 2026-12-30
+chats: [H4.5 VAWT research papers, the wake ratio decision, step 5 close-out, and the B8 recount]
+updated: 2027-01-01
 ---
 
 # Technical library review
+
+## 2027-01-01, the wake ratio decision, step 5 close-out, and the B8 recount
+
+**Done.**
+
+- Took over the Lit Review role on 1 January 2027 from
+  `claude/lit-review-new-chat-message.md`, after the previous chat ran out of room the
+  same day.
+- Verified the effort's status counts from `register/*.jsonl` directly rather than from
+  the status documents: 255 records, read coverage full on every one, 39,383 findings,
+  24,222 of them carrying `source: image` at 62 percent, confidence 236 high and 19
+  medium, and relevance 44 high, 147 medium, and 64 low.  Every figure matched what
+  `claude/library-remaining-tasks.md` and `PHASE3_HANDOFF.md` stated.
+- Corrected the handover's instruction to have Garrett push commit `65ff3f3`.  It was
+  already pushed, at 08:30:15 on 1 January 2027 by `git reflog show origin/main`.
+- **Recounted task B8.**  `register/reports/questions_all.csv` is short by **153 rows from
+  library items 249 to 255**, not by 113 from items 251 to 255.  The 113 counted the
+  `questions_for_garrett` field alone, and 40 `open_questions` rows are missing as well.
+  The highest item number anywhere in the file is 248, so items 249 and 250, read on
+  25 December 2026, were never gathered either.  Counted from a join of the records to
+  `manifest/phase3_queue.csv` on `rel_path`.  The acceptance criterion was extended to both
+  fields, `questions_for_garrett` at 3,401 and `open_questions` at 812, giving 4,213 rows;
+  the earlier criterion checked the first field only and would have passed with all 40
+  `open_questions` rows still missing.
+- **Recorded Garrett's decision that the CPP wake velocity ratio is not to be used**, in
+  `ANSWERS.md` under Reference velocity and in section 10 of `claude/lit-review-handover.md`,
+  commit `91d78cc`.  He confirmed that uref is a logged value that never passed through the
+  corrected cells, so the 0.196 and 0.206 power coefficient anchors are unaffected.  At his
+  instruction synthesis part 06, the induction-factor range of 0.05 to zero, and task D11 are
+  unchanged.
+- **Closed step 5 of the synthesis check on both sides.**  The ninth leftover was fixed in
+  part 7, which had said four measurements between 0.85 and 1.09 where the same document
+  states three and states twice that Sheldahl and Klimas is computed.  The four further
+  points were verified at the documents and corrected in parts 2 and 4 and the index, and a
+  fifth was found here: the index read 61 percent against its own table's 62.  The index
+  counts now come from the records.
+- Presented the three critical-path decisions A6, A7, and A8 as four decision classes and one
+  judgment call rather than 284 individual approvals, and found two scope corrections in
+  `register/reports/corrections.md`: a fourth blockage row at library item 129 that sits
+  outside the 284, and 18 further lines across seven summaries that take the same change as a
+  listed row.
+- **Corrected a finding recorded in the 30 December 2026 section of this file**, which this
+  chat may not edit.  The fault rate does not track document length.  On the full set, 13 of
+  the 29 documents at or above 190,000 characters fail and 50 of the 159 below it.  The
+  earlier section's five of 11 and none of 30 were the partial set.
+- Brought the documents current: `PHASE3_HANDOFF.md` in commit `fbb261c`, `ANSWERS.md` in
+  `91d78cc`, `claude/library-remaining-tasks.md`, `claude/lit-review-handover.md`, and
+  synthesis parts 2, 4, 7, and the index.
+
+**Tried and not kept.**
+
+- The argument that the CPP wake ratio was inflated partly because the downwind probe sits
+  217 mm below the rotor mid-plane, in accelerated bypass flow.  Both probes sit at 1.000 m,
+  so an offset common to both cannot bias a ratio taken between them, and on the workbook's
+  own rotor height of 0.753 m the probe is inside the swept band in any case, 0.1595 m above
+  a lower edge at 0.8405 m.  The blockage half of the argument stands and is the reason the
+  measurement is unusable, together with the 3.5 diameter station.  A later chat should not
+  revive the offset as an explanation for the ratio, though it still bears on how well uref
+  represents the inflow the rotor sees.
+- Propagating the wake-ratio finding into synthesis part 06 and task D11.  Proposed twice and
+  declined both times.  One line in each of two places was taken instead.
+
+**Where it stands.**
+
+- **29 open tasks, 12 blocked, 17 able to start now**, unchanged in count by this session.
+  Fourteen of the 17 need no decision from Garrett.
+- Waiting on Garrett: A6, which of the 284 proposed corrections are made; A7, whether the 95
+  register defects are corrected in the records as well as the prose; and A8, whether task C4
+  is dropped.  A4 follows from A6 and A7, and B3, C8, D8, E2, E3, F1, and F2 follow from
+  those.
+- No Claude Code run is in progress.  B8 is the only open task that needs it, and
+  `hover-technical-library` is pushed and clean at `fbb261c`, so it can start at any time.
+- `hover-technical-library` is on branch `main` at `fbb261c`, pushed at 14:45 on 1 January
+  2027.  The branch was renamed from `master` between 27 and 30 December 2026, which the
+  30 December section of this file records as stale in the handover; that is now corrected.
 
 ## 2026-12-30, H4.5 VAWT research papers
 
