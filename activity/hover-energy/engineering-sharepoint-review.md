@@ -36,9 +36,21 @@ updated: 2027-01-01
 - **Finding worth carrying beyond this effort: 133 mph is exactly the IEC 61400-2 Class II
   fifty-year extreme wind speed**, 1.4 times a 42.5 m/s reference speed.  Class I would need
   156.6 mph.  No Hover document found in the review states a turbine class.
-- Established that the SharePoint tree moved after the 20 December manifest: 274 files outside
-  folder 32, of which 20 are documents.  Eighteen are the `20261222_v11_29_vawt_aero` drop and
-  two are executed NDAs.  None is in the register.
+- **Phase 7 built and run for the first time.**  `scripts/phase7_scan.py` compares the live tree
+  with the manifest, folder 32 excluded.  First run, 1 January: **8 documents added, 0 changed,
+  46 removed**, the removals all `.git` internals of a nested repository under folder 05.  Seven
+  of the eight added are technical library papers, items 249 to 255, now in `LIBRARY_LIST.csv`.
+  The eighth is CPP's revised wind tunnel workbook, which is batch 9 for Claude Code.
+- **Open item S-6 closed.**  All 1,768 records checked against rule C8: the `date_basis`
+  vocabulary has four values, none of them a printout, export, download or file date, and all 23
+  records dated December 2026 are documents genuinely of that month.
+- **Open item S-11 reported.**  The three batch-8 disagreements set out with their page evidence.
+  The second reading governs in all three.  Two are the S120 safety points, so the register edit
+  waits on Garrett.
+- **G-3 written into `PHASE3_BRIEF.md`**: interim counts as draft.  That releases S-7.
+- **Every answer mapped to the contradiction or open item it reaches.**  Six of the 46 close
+  outright: C-11, C-13, C-19, C-27, C-29 and C-32.  Twenty more are the accept-or-change values,
+  which Garrett has not yet decided.
 
 **Tried and not kept.**
 
@@ -68,11 +80,15 @@ updated: 2027-01-01
   is question 18, keeping "Rated for up to 133 mph" in print where the only supporting analysis
   omits wind load on the rotor, wind on the parked rotor is in nobody's scope, and the 2020
   reports show members as drawn exceeding their limits by up to 5.2 times at 150 mph.
-- Six deliverables are approved and not started: questions to Siemens and Alxion, to Prime
-  Controls, and for patent counsel; the HE4.5 drawing error list for Realtime; an expanded
-  outside-source list; and drafts of the two missing Scopes of Work.
-- Unblocked and owned by this chat: the scan of what changed since 20 December and reading the
-  20 new documents, recording the answers into the contradictions and open items lists, the
-  library item 25 entry on the updates list, the three batch-8 disagreements, and the rule C8
-  date check.
+- **Six approved drafts are held at Garrett's instruction of 1 January**, to be brought back at
+  the end of the effort: questions to Siemens and Alxion, to Prime Controls, and for patent
+  counsel; the HE4.5 drawing error list for Realtime; an expanded outside-source list; and drafts
+  of the two missing Scopes of Work.  They are H-1 to H-6 in section 9 of the handover.  Each
+  produces something he must read and judge, which competes with the library review rather than
+  progressing it.
+- **The earlier statement that the register was stale by 20 documents was wrong.**  The aero code
+  drop of 22 December is already in the manifest and all 17 of its documents already have records.
+  Only the CPP workbook is genuinely new to this register.
+- What remains unblocked and owned by this chat: folding the answer map into section 8 of the
+  contradictions list, and merging questions 82 to 93, open item E1.
 - The register join waits only on word from the Lit Review chat that record writing has stopped.
