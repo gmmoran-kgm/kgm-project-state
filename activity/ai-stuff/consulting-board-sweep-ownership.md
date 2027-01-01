@@ -2,10 +2,33 @@
 project: AI Stuff
 effort: Consulting board and sweep ownership
 chats: [board and sweep ownership move]
-updated: 2026-12-28
+updated: 2027-01-01
 ---
 
 # Consulting board and sweep ownership
+
+## 2027-01-01, glossary candidate correction
+
+**Done.**
+
+- Corrected one statement in the section below, which recorded that LLC, PDF, and
+  PCIe all remain undefined in `GLOSSARY.md` by choice.  PCIe was defined on
+  2027-01-01 in commit 8db8ff9, because its expansion is not general knowledge and
+  it appears in two project files.  LLC and PDF do stay out, recorded as a dated
+  decision in `ai-stuff.md`, and `tools/check_terms.py` goes on reporting them at
+  every run, which is the check working as designed.
+
+**Tried and not kept.**
+
+- Correcting the statement where it stands.  A section records what one chat did at
+  the time, so an in-place edit would hide that the judgment moved.
+
+**Where it stands.**
+
+- The section below is accurate apart from that one statement.  Its heading reads
+  2026-12-28, which is Mountain time;  the work was 2026-12-29 UTC, as its own
+  first line says.  Left as written rather than restated under the UTC ground rule,
+  which was adopted after it was written.
 
 ## 2026-12-28, board and sweep ownership move
 
