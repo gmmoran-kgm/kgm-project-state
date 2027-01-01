@@ -1,11 +1,66 @@
 ---
 project: AI Stuff
 effort: Garrett Gazette daily newspaper
-chats: [newsletter sources and the Gazette rename]
-updated: 2026-12-28
+chats: [newsletter sources and the Gazette rename, rename date verified against AI Stuff's own sources]
+updated: 2027-01-01
 ---
 
 # Garrett Gazette daily newspaper
+
+## 2027-01-01, rename date verified against AI Stuff's own sources
+
+Verification only.  Nothing about the paper changed.
+
+**Done.**
+
+- Confirmed 25 December 2026 as the rename date, checked against this project's
+  own sources rather than against the Home Lab report that prompted the check.
+  Four agree.  `claude/newsletter-subscription-register.md` section 4.6 states the
+  name was "renamed from The KGM Chronicle on 2026-12-25".  The same register's
+  completed table dates the rename across the template, both scripts, the task
+  prompt, the task name, the artifact title, and the output filename to
+  2026-12-25.  `claude/ai-use-cases-downselected.md` carries the same date.  This
+  project's memory records the rename on 25 December and adds a fact the Home Lab
+  report does not have, that the old name was in use from 22 December.
+- Recorded the date in this file, because the section below describes the rename
+  without dating it, so until now the date rested on a section heading alone.
+
+**Tried and not kept.**
+
+- Adding the date into the bullet in the section below, which is what the Home Lab
+  report proposed as its first option.  That bullet belongs to another chat's
+  section and `AGENTS.md` bars a chat from editing one.  A new section carrying the
+  correction is the mechanism, the same one already used for the date-convention
+  correction in `escalation-protocol-cross-project-sharing.md` and the glossary
+  correction in `consulting-board-sweep-ownership.md`.
+- The premise the report rested on, that `AGENTS.md` was amended on 2027-01-01 so
+  that a section heading dates what the chat contributed rather than when the work
+  happened.  That amendment changed the section *label*, which now names the
+  contribution instead of carrying an ordinal such as "Chat 1".  It said nothing
+  about the date.  The only date amendment of that day fixed the timezone as UTC.
+  The heading therefore implies neither more nor less than it did before, and the
+  correct statement of the problem is the one below.
+
+**Where it stands.**
+
+- The rename was 25 December 2026.  The old name was in use from 22 December, and
+  the first scheduled edition published on 23 December under it.
+- One item in the section below is unresolved rather than wrong.  It states that the
+  rename touched six strings, then enumerates five: four in the template plus the
+  masthead instruction in step 8 of the task prompt.  The template carries four name
+  strings today, matching its four, being the `title` element, the masthead `h1`,
+  the `apple-mobile-web-app-title` meta tag, and the stylesheet comment header.  The
+  sixth is either a second occurrence inside the task prompt or the scheduled task's
+  own name, which the register lists among the places renamed.  Neither is checkable
+  from this repository, because the task prompt is not held here.  Left as a
+  discrepancy rather than guessed at.
+- Whether a section's date is the date of the work or the date it was written is
+  undefined in `AGENTS.md`, and the AI Stuff files already disagree.
+  `agent-rule-file-consolidation.md` heads a section 2026-12-22 for work done that
+  day and written on 31 December, while `ai-use-case-catalog.md` heads both its
+  sections 2026-12-31 for work that ran earlier in December.  That ambiguity, not
+  the labeling amendment, is why the rename date could be misread.  Garrett has not
+  decided it, so nothing here depends on it.
 
 ## 2026-12-28, newsletter sources and the Gazette rename
 
