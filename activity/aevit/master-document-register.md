@@ -93,6 +93,6 @@ updated: 2026-12-31
 - Suggested, not decided: rebuild the v11 deliverables from Garrett's own file with
   validation restored, and correct the presentation.  Garrett has made no decision
   on either.
-- Project file delta for `aevit.md` is given in the closing message, not applied
-  here, because this session is not confirmed as the owning project's writer for
-  that file.
+- `aevit.md` already records v11 and the overview presentation, so this chat
+  produces no project file delta.  The open items above are not lifted into it
+  until Garrett decides them.
