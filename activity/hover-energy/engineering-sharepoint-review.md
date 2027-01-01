@@ -122,3 +122,36 @@ updated: 2027-01-01
   section 10 of `claude/lit-review-handover.md` and in synthesis part 06, with induction-factor
   inferences drawn from it.  It rests on the under-corrected formula and needs marking unusable.
   That chat owns those documents; this one may not edit them.
+- **S6 run, 1 January 2027.**  The nine leftover synthesis corrections of 25 December were checked
+  against Parts 2, 4, 5, 7, and 8 and the index, read in full.  **Eight are corrected; one survives**
+  in Part 7's "Questions arising," which still says four measurements where there are three.  Four
+  further points were found and reported: Part 2's heading still carries the framing its own
+  correction removed; Part 4's 12 percent rests on interpolating a coarse sweep and only A.6 says
+  so; Part 4's "no conversion needed" claim is conditional on C-24 resolving to 37 percent; and the
+  index's counts disagree, 248 against 250.  Parts 1, 3, and 6 were not re-read, and no value was
+  re-verified at its page.
+- **S1 part done.**  Section 8 of the contradictions list now records his decisions: 6 of 46 closed
+  outright, 8 settled with something to reconcile, 4 kept open at his instruction, 3 not settled by
+  the answer given, 21 waiting on the accept-or-change values, 4 reached by no answer.  **C-11 is
+  the one where his decision reverses Claude's suggested source**, and section 8 says so.  What
+  remains of S1 is the Answer column of the questions document, which needs the source workbook.
+- **S4 done, open item E1 closed.**  Questions 82 to 93 are merged with their answers.  L-1 and L-2
+  are corrected from 782 to 840 and closed, the 782 reconciling to nothing in the repository.  The
+  two notes went to questions 22 and 26, not the "4 and 3" the handover named, because those are the
+  questions the Lit Review chat annotated.
+- **Found in the merge: questions 74 to 81 are answered.**  `ANSWERS.md` records all 81 questions of
+  the workbook as answered on 31 December, and 74 to 81 are in that workbook.  The header of
+  `claude/questions-for-garrett-library-additions.md` says they remain unanswered, which is wrong.
+  Seven of them came back "I do not know, keep as an open item," including **question 80, the
+  largest safety finding the library produced**.  An answered-as-unknown question is a confirmed gap
+  needing an owner, not a question still waiting to be read.  Question 74's answer is recorded
+  nowhere reachable from this chat.
+- **S9 done, open item S-7 closed.**  One of twelve interim records changes.  Found alongside it and
+  left for Garrett: five records carry "preliminary" in the title at lifecycle unknown, and on two
+  of the three documents the document marks itself.  "Preliminary" was already in the rule before
+  G-3, so that is a reading miss rather than a decision.
+- **Lesson.  A step listed as unblocked is not a step that has been run.**  Garrett asked for the S6
+  result as though it were ready to send.  It was not; it had only ever been listed.  When reporting
+  remaining work, say plainly which items are merely unblocked.
+- **Lesson.  Count every list before writing its total.**  Two counts in one document were wrong on
+  the first pass of S4 and had to be corrected inside the same turn.
