@@ -157,8 +157,10 @@ Updated: 2026-12-31
 
 - The fabrication decision for a printed part is made here.  Whether the part is
   wanted, and where it ends up, is decided by the project that owns the device.
-- The practical flat print area is roughly 250 mm square, once the exclusion zones
-  apply, against a 256 mm cube build volume.
+- The full 256 by 256 mm bed is usable on extruder 1.  The X2D has no bed
+  exclusion zone: bed_exclude_area is empty in its profile.  Printable height is
+  261 mm.  Extruder 2 is limited to x of 20.5 mm and above, so a part placed
+  nearer the left edge than that cannot be assigned to it.
 - Anything mounted inside the printer chamber is PETG at minimum, because the
   chamber runs to 65 C and the glass transition of PLA is 55 to 60 C.
 - Anything that holds or sheds water, and anything under sustained load, is PETG
