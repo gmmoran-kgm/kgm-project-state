@@ -2,7 +2,7 @@
 project: 3D Printing
 aliases: [Personal - 3D Printing, 3D printing]
 keywords: [3D printing, Bambu Lab X2D, AMS 2 Pro, PETG, PLA, Gridfinity, openGrid, print queue, Ender V2 NEO]
-description: Garrett Moran's 3D printing: the Bambu Lab X2D and the Creality Ender V2 NEO, the commissioning sequence, the material rules, the measured fit numbers, and the print queue.
+description: Garrett Moran's 3D printing, covering the Bambu Lab X2D and the Creality Ender V2 NEO, the commissioning sequence, the material rules, the measured fit numbers, and the print queue.
 repositories: []
 ---
 
