@@ -1,7 +1,7 @@
 ---
 project: AI Stuff
 effort: Agent rule file consolidation
-chats: [Chat 1 - AI experiments, Chat 2 - machine-level CLAUDE.md]
+chats: [Chat 1 - AI experiments, Chat 2 - Claude Code configuration and hooks]
 updated: 2026-12-31
 ---
 
