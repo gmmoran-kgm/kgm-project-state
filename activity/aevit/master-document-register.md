@@ -81,15 +81,54 @@ updated: 2026-12-31
      and 10 tabs, while Garrett's v11 has 9 sheets and no such tab.  The Review
      Matrix, Required Document Sets, and Lifecycle Matrix descriptions were never
      verified against their content.
-  8. Several Source and Note cells in v10 and v11 name the IE firm and the
-     Power County and Kawailoa report, with table references.  These were not
-     verified, and naming a third-party report in the register may raise a
-     confidentiality question.
-  9. In v9 the three new as-built drawings were numbered ENG-ENG-DWG-9016 to 9018,
-     which conflicts with the presentation statement that the 9001 series is the
-     IE benchmark import.
+  8. The v11 workbook and the overview presentation carry material derived from
+     an Independent Engineer (IE) engagement for a different client.  The
+     exposure has three parts.  No decision has been made on the confidentiality
+     question, and no workbook was edited in recording it.
+     a. Engagement.  The Kawailoa and Power County wind engagement is DESRI work,
+        performed by Northern Lights Advisory as IE.  DESRI is a different client
+        from Eldora.  This attribution was stated by Garrett on 2026-12-31 and
+        is not verified from the workbook.
+     b. Generic document-type checklist content.  The 9001 to 9999 series is
+        itself the IE reference checklist.  The v8.1 workbook held 160 such rows
+        before this chat began, and v11 holds 163.  Their Source / Standard
+        Reference cells read "IE Report operating-asset / refinancing benchmark;
+        v5 update" and name no firm, client, or facility.  A keyword search of
+        every cell in v11 for Idaho, Northern Lights, Kawailoa, Power County,
+        and DESRI found none of those terms in any of these 160 rows.  The
+        provenance of the 160 rows before v8.1 is not established in this chat.
+        Slide 5 of the presentation defines the series as "IE Benchmark
+        Additions" carried over from the Independent Engineer reference
+        checklist, and slide 4 (v5 to v7 row and notes) repeats the IE link.
+     c. Engagement-specific findings.  Twenty v10 rows in the 0001 series cite
+        the report by name in the Source / Standard Reference cell (DESRI Power
+        County or Kawailoa IE report, Northern Lights, 2026): ENG-ENG-RPT-0006,
+        ENV-ENV-PERM-0007 and 0008, ENV-ENV-PLN-0005 to 0008, ENV-ENV-REC-0002
+        to 0004, ENV-ENV-RPT-0013, LAND-LAND-AGR-0006 to 0011, LAND-LAND-PLN-0001,
+        LAND-LAND-REG-0003, and OM-OM-PLN-0013.  Seven of them also carry
+        engagement-specific text in the Notes / Open Issues cell: ENG-ENG-RPT-0006
+        (report Section 9.2.5 on the wind turbine fatigue life analysis),
+        ENV-ENV-PLN-0005, ENV-ENV-PLN-0007 (permit compliance Tables 41-42),
+        ENV-ENV-PLN-0008 (the Power County Water Resource Documents section),
+        ENV-ENV-REC-0002 (items reviewed in the Kawailoa data room),
+        ENV-ENV-REC-0004 (the Idaho DOT reference and the FAA and state DOT
+        letters for Power County Wind), and LAND-LAND-PLN-0001 (the State of
+        Idaho lease decommissioning and reclamation plan, recorded as a data gap
+        flagged by the IE).  These carry a different risk from 8b, because
+        they reproduce findings from the other client's engagement and not only
+        document types.
+  9. Correction to the v9 as-built numbering.  The v8 workbook held 160 rows in
+     the 9001 series.  v9 added the three as-built drawings at ENG-ENG-DWG-9016,
+     9017, and 9018.  v11 holds 163 rows in the series (confirmed by count).
+     Exactly three of the 163 entries that slide 5 calls IE benchmark additions
+     are therefore not IE-derived.  ELEC-ELEC-DWG-9016 is a separate, older row
+     and is not one of the three.
   10. Renumbered IDs were not searched for in Notes, Source, and Superseded By
       text.  Change Log dates all read 2026-06-03.
+  11. Open question.  Whether the v11 workbook and the overview presentation have
+      been issued to Emerald, Ahlatci, or the data room is not recorded in this
+      file.  The answer determines who may already hold the material described in
+      item 8.
 - Suggested, not decided: rebuild the v11 deliverables from Garrett's own file with
   validation restored, and correct the presentation.  Garrett has made no decision
   on either.
