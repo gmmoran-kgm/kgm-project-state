@@ -117,6 +117,14 @@ updated: 2026-12-28
 - On 22 December Garrett sent the package to NovaSource, QE Solar, and RES, and
   Gill sent it to ACT (Kyle Cooper).
 - The sent emails ask for best and final offers by Friday, 15 January 2027.
+- All nineteen projects are operating.  Read from the Term Sheet sent on
+  22 December, item 1(d), which says "All nineteen Projects are operating," and
+  from Schedule 1, where each of the nineteen per-project status entries reads
+  "Operating."  Limewood, Rio Lago, and Old Hayneville reached commercial
+  operation in the fourth quarter of 2026, which is why earlier records said
+  sixteen.  `aevit.md`, Current state, was corrected to nineteen on 31 December
+  2026.  Section 6.1 of the 19 December knowledge transfer document in the
+  claude.ai project still says sixteen and is stale.
 - Final files:
   `OneDrive\Documents\4_Aevit Solutions\202609_ModalO&M\document_updates\12_dec22_final_updated_versions\`.
   Earlier rounds are in folders 1 to 11 beside it.
@@ -130,11 +138,5 @@ updated: 2026-12-28
     provide" wording in Exhibits J to L.
   - Square brackets remain: 8 in the Term Sheet and 1 in the Scope of Work.
   - The footers still read "Draft for discussion only."
-  - How many of the 19 projects are operating.  `aevit.md`, Current state, says
-    sixteen, as does Section 6.1 of the 19 December knowledge transfer document
-    in the claude.ai project.  The Term Sheet sent on 22 December, item 1 (d),
-    says "All nineteen Projects are operating," with Limewood, Rio Lago, and Old
-    Hayneville reaching commercial operation in the fourth quarter of 2026.  No
-    decision has been made on which is correct.
 - The build scripts used in this chat lived in a temporary cloud workspace and are
   not kept.
