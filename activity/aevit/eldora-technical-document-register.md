@@ -22,6 +22,11 @@ updated: 2026-12-31
 - Every revision was saved to
   `1_Eldora\00-Project Management\Technical Document Register\` and delivered for
   download.  The revisions ran from Rev4 (16 November) to Rev18 (3 December).
+- The baseline was Revision 3, dated 260715
+  (`260715_ELD_Aevit_TechnicalDocumentRegister_Rev3.xlsx`, in the same folder),
+  which was the newest register when this chat started.  Rev3 was not produced in
+  this chat.  It had the Dashboard, Register, and Data Lists tabs and no file
+  tracking columns.
 - Rev4 and Rev5.  Inventoried the dataroom, matched files to register rows, and
   added file tracking columns.  Answered Ahlatci's five questions of 17 November
   (Ahlatci-owned documents, key documents secured, parties to engage, the ERCOT
