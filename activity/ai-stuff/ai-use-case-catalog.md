@@ -1,11 +1,11 @@
 ---
 project: AI Stuff
-effort: AI use case catalog and classification
+effort: AI use case catalog
 chats: [catalog build and classification, fuller use of Claude and ChatGPT]
 updated: 2026-12-31
 ---
 
-# AI use case catalog and classification
+# AI use case catalog
 
 ## 2026-12-31, fuller use of Claude and ChatGPT
 

@@ -163,7 +163,13 @@ each work session and one effort spans many chats.
 
 The slug rule, which every session derives the same way: lower case, hyphens for
 spaces, letters digits and hyphens only, no date, no version, no chat title, three
-to five words.  Garrett names the effort at the start of a session, or the session
+to five words.  A conjunction or article may be dropped or kept,
+whichever reads better, so that "Consulting board and sweep ownership" may give
+either `consulting-board-sweep-ownership` or `consulting-board-and-sweep-ownership`.
+Nothing else may be dropped, abbreviated, or expanded: an effort name and its slug
+carry the same substantive words.  Otherwise a session deriving one from the other
+lands on a name that does not exist and creates a second file for an effort that
+already has one.  Garrett names the effort at the start of a session, or the session
 reads `INDEX.md`, proposes a slug, and waits for confirmation.  Where the slug
 already exists, that file is opened rather than a second one created.
 

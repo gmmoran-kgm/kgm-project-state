@@ -1,11 +1,11 @@
 ---
 project: AI Stuff
-effort: Escalation protocol and cross-project state
-chats: [standing instruction rules and the cross-project design, escalation protocol and cross-project state]
+effort: Escalation protocol and cross-project sharing
+chats: [standing instruction rules and the cross-project design, escalation protocol and cross-project sharing]
 updated: 2027-01-01
 ---
 
-# Escalation protocol and cross-project state
+# Escalation protocol and cross-project sharing
 
 ## 2027-01-01, date convention and ai-stuff.md status corrected
 
@@ -85,7 +85,7 @@ was closed.  Not a second chat, so the `chats:` list is unchanged.
   escalation edits, the hook session, where subagent definitions live, and
   `settings.json` being unversioned.
 
-## 2026-12-28, escalation protocol and cross-project state
+## 2026-12-28, escalation protocol and cross-project sharing
 
 **Done.**
 
