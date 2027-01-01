@@ -29,7 +29,7 @@ Updated: 2026-12-28
   "Work - Aevit".  Its project memory still carries the former name.
 
 ## Current state
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 Modal Power portfolio operations and maintenance:
 
@@ -40,10 +40,19 @@ Modal Power portfolio operations and maintenance:
   2026, at item 1(d) and in the nineteen per-project status entries in Schedule 1,
   which carry no other status value.  The owner intends to award the portfolio to
   a single contractor.  The incumbent contractor is ACT Power Services.
-- The best and final offer package was issued to the shortlisted bidders on
-  22 December 2026.  Gill Howard-Larsen's email of that date names ACT Power
-  Services, NovaSource, QE Solar, and RES as the recipients.  QE Solar was not on
-  the 11 December shortlist sends.
+- Initial bids came from ten bidders: ACT Power Services, NovaSource, RES, QE
+  Solar, CAMS (with CSS and Servist), Pearce, RNWBL, SOLV, CES, and Deriva.  SOLV
+  priced its three Texas projects only, and Deriva submitted a remote operations
+  center proposal rather than a full-scope bid.  They were consolidated into a
+  comparison workbook against ACT Power Services' current contract, which reached
+  version 13 on 9 November 2026, with two derived workbooks: the Brookfield
+  requested tables and Gill Howard-Larsen's comparison matrix.
+- On 11 December 2026 ACT Power Services, NovaSource, QE Solar, and RES were
+  shortlisted for the best and final offer stage, and CES, CAMS, Deriva, Pearce,
+  RNWBL, and SOLV were told they were not advancing.
+- The best and final offer package was issued on 22 December 2026.  Garrett Moran
+  sent it to NovaSource, QE Solar, and RES, and Gill Howard-Larsen sent it to ACT
+  Power Services.
 - The package holds the term sheet with Appendix A, the Energy-Based Availability
   Warranty; Appendix B, the Scope of Work; Exhibit J, contractor health, safety,
   security, and environment obligations; Exhibit K, the anti-bribery and
@@ -56,10 +65,17 @@ Modal Power portfolio operations and maintenance:
 - The cover email states that the package is not intended to increase prices, that
   any term that would increase price is to be marked up in tracked changes, and
   that every communication goes to Garrett Moran.
-- The draft cover email asked for best and final offers by Friday, 15 January
-  2027.  Whether the sent emails kept that date is not recorded.
+- The sent emails ask for best and final offers by Friday, 15 January 2027, with
+  a completed Bidder Response column in the term sheet and updated pricing against
+  the issued scope of work.
+- RES and QE Solar have acknowledged and will submit by 15 January.  QE Solar
+  asked on 23 December whether monthly activities could be reduced on sites under
+  50 MW.  Gill Howard-Larsen answered no on 30 December, and the reply to QE Solar
+  has not been sent.
+- Pearce, not advancing, has a feedback meeting agreed for 6 January 2027.
 - Execution is targeted for the end of February 2027.
-- The effort is paused until bidder responses or new client feedback arrive.
+- The effort is waiting for the best and final offers.  It continues in a new
+  chat, picking up from `activity/aevit/modal-power-om-rfp.md`.
 
 Project Eldora and Project Aegis:
 
@@ -144,7 +160,7 @@ Administration:
 - Invoices go to Aevit Solutions and Aevit Services on the first of each month.
 
 ## Decisions made and their dates
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 - 2026-12-28.  This file covers Aevit Solutions client work performed through KGM
   Consultants, together with KGM business administration.  Hover Energy and
@@ -157,6 +173,10 @@ Updated: 2026-12-28
   method move to the AI Stuff project, because they are general technique recorded
   in an Aevit document only because that is where they were learned.  The parts of
   the routine specific to the Modal package stay here.
+- 2026-12-30.  Modal monthly site activities are not reduced on the smaller
+  projects.  The monthly fence inspection is critical because theft and vandalism
+  have occurred on smaller projects.  Stated by Gill Howard-Larsen in answer to a
+  QE Solar question.
 - 2026-12-22.  Modal credit support in item 37, Section 7.01, is reduced to a
   parent company guarantee only, matching the current operations and maintenance
   agreements.  Asha answered through Jennifer Simon Lento before the package went
@@ -170,6 +190,9 @@ Updated: 2026-12-28
   General Counsel of Modal Power.
 - 2026-12-22.  Every Modal bidder response comes directly to Garrett Moran, which
   keeps Aevit neutral.  Tomas Hayes is not a direct recipient.
+- 2026-12-11.  ACT Power Services, NovaSource, QE Solar, and RES advance to the
+  Modal best and final offer stage.  CES, CAMS, Deriva, Pearce, RNWBL, and SOLV do
+  not.  SOLV was confirmed out by Gill Howard-Larsen that morning.
 - 2026-12-21.  The Modal availability warranty starts at the Services
   Commencement Date rather than sixty days after it.  The sixty-day delay had been
   a NovaSource-specific carve-out and was not appropriate for the other bidders.
@@ -213,7 +236,7 @@ Updated: 2026-12-28
   scope only.  Wind-related entries are excluded.
 
 ## Open questions
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 - Four defects went to bidders in the Modal package and are not resolved.  Item
   37, Section 7.01, was not changed to the Limewood guarantee wording that Gill
@@ -221,10 +244,12 @@ Updated: 2026-12-31
   refers to a letter of credit under Section 7.01, which no longer requires one.
   Eight square brackets remain in the term sheet and one in the scope of work.
   The footers still read "Draft for discussion only."
-- Four points are held for Gill Howard-Larsen: the Brookfield wording in the
+- Three points are held for Gill Howard-Larsen: the Brookfield wording in the
   health, safety, security, and environment document, the internal title field of
-  the Data Governance document, the "which Owner will provide" wording in Exhibits
-  J to L, and who sent the package to ACT Power Services and QE Solar.
+  the Data Governance document, and the "which Owner will provide" wording in
+  Exhibits J to L.
+- No decision has been made on where the Modal best and final offer responses will
+  be saved, or on how they will be evaluated.
 - Whether the ten percent non-covered services allowance in Modal term sheet
   Section 1.05(d) is kept.
 - Porter lender consent to replace the current operations and maintenance
@@ -278,7 +303,7 @@ Updated: 2026-12-31
   by hand.
 
 ## Where the work lives
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 - The project has no repository.  The front matter repositories list is empty, so
   `tools/check_freshness.py` has nothing to check and the section dates are the
@@ -296,14 +321,25 @@ Updated: 2026-12-31
   feedback and updated-version rounds, ending at
   `12_dec22_final_updated_versions`, which holds the files issued to bidders on
   22 December 2026.  Listed on 31 December 2026.
+- The Modal initial bids, one folder per bidder, and the bid comparison work sit
+  under `C:\Users\garre\OneDrive\Documents\4_Aevit Solutions\202609_ModalO&M\O&M Bids Comparisons\`.
+  Its `working_folder` holds `consolidate_om_bids.py`, the comparison workbook
+  `20261109_ModalPower_OM_Bid_Comparisons_v13.xlsx`,
+  `20261109_Brookfield_Requested_Tables.xlsx`, and
+  `20261109_OM_RFP_Comp_Matrix-GHL_v13.xlsx`.
+- The Modal request for proposal, bidder response workbook, question and answer
+  logs, and non-disclosure agreements sit under `202609_ModalO&M\K-Modal O&M RFP\`.
+  Its `RFP Docs\O&M Bids` folder holds copies of the three workbooks under their
+  own version numbers, v11, v9, and v9, which do not match the working folder.
 - The check tracker is `20261219_ModalPower_OM_Check_Tracker_v7.xlsx` in
   `5_check_tracker`, with versions 1, 2, 3, 4, and 6 in its `older_versions`
   subfolder.  Version 7 is the current file, so no version later than the one the
   knowledge transfer recorded was produced.
 - The Tres Rios evaluation matrix is `20261113-TresRios_EPC_Evaluation_Matrix.xlsx`, under `202607_TresRios\1_Aevit_Google_Drive\Tres Rios Solar+BESS\23-Tres Rios\WP\EPC RFP\Bids\`, beside the earlier matrix of 7 October 2026.
-- `activity/aevit/modal-power-om-rfp.md` in this repository records how the best
-  and final offer package was built between 18 and 22 December 2026, including the
-  approaches that were tried and set aside.
+- `activity/aevit/modal-power-om-rfp.md` in this repository records the Modal
+  effort from bid consolidation on 19 October 2026 through issue of the best and
+  final offer package and the handoff of 1 January 2027, including the approaches
+  that were tried and set aside.
 - The laptop folder tree is a copy of a SharePoint site that a chat session cannot
   reach.  The laptop files are the priority and the correct versions.  Files are
   edited on the laptop between sessions, so the current version is re-staged
