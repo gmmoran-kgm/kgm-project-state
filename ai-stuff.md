@@ -214,7 +214,7 @@ Updated: 2026-12-31
   because a sync client watching `.git` can capture a file mid-write.
 
 ## Open questions
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 - Entry 193, long-horizon tasks running unattended for hours, is the stated
   priority.  It depends on entry 201, verifying an agent's report against the
@@ -226,6 +226,12 @@ Updated: 2026-12-28
   It is independent of the repaired cluster and has never been examined.
 - `claude/github-repo-conventions.md` still specifies `git add -A`, which the
   machine-level file prohibits in every repository.
+- The machine-level `CLAUDE.md` carries rules moved up to it on 27 December 2026,
+  on the finding that the defect was absence rather than duplication.  Current
+  Claude Code guidance, and `/doctor` itself, treat a large instruction file as
+  bloat and propose trimming it.  Whether the three-level architecture trips that
+  threshold, and which way the conflict resolves, is undecided and has not been
+  measured.
 - The contents of `C:\Users\garre\.claude` beyond the deployed instruction file
   are unknown: `settings.json`, permission lists, hooks, configured servers,
   output styles, custom agents, and the custom skills.  A chat session cannot read
