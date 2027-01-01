@@ -155,3 +155,34 @@ updated: 2027-01-01
   remaining work, say plainly which items are merely unblocked.
 - **Lesson.  Count every list before writing its total.**  Two counts in one document were wrong on
   the first pass of S4 and had to be corrected inside the same turn.
+- **S1 complete, 1 January 2027.**  All 81 answers are transcribed verbatim into
+  `claude/questions-for-garrett.md` under "Answers as given," and **the source workbook is committed
+  at `answers/20261225_Full_List_Questions_for_Garrett.xlsx`** at Garrett's instruction, so it is
+  version controlled and cannot be lost with a chat again.  The Answer column of the question tables
+  is deliberately left empty so there is one place to read an answer.
+- **Three answers settle something the record still calls unknown.**  Question 13: the heavier 2020
+  frame members, base plates, and anchors **were built**, and the HE4.5 will use heavy ones, to be
+  sized for the HE4.5.  The updates list still reads "Whether the larger sizes were ever built is
+  not known."  Question 63: the Nuhfer Manufacturing Services Agreement is held in OneDrive at
+  `1_HoverEnergy\1_Contractors\2025_2026_Nuhfer\`, outside the SharePoint tree, which is why the
+  tree search recorded it as not found.  Question 74: the CPP model blades are 3D printed, so the
+  surface finish is unspecified, which is a live uncertainty rather than a closed question, since
+  roughness is worth 22 to 34 percent of maximum lift.
+- **Preliminary lifecycles applied.**  Garrett directed that all five records carrying preliminary
+  in the title move to draft.  Four are self-marked; the fifth, an email quoting CPP's preliminary
+  report title, carries no status marking of its own, and its basis records that plainly and credits
+  the marking to his direction rather than asserting a marking the document does not have.
+- **Open item S-11, two of three corrected, and a lesson.**  Garrett replied "I don't know what any
+  of this is."  That was a fair answer to a badly framed ask: it is a record-accuracy correction
+  inside this repository, both readings were checked at the page here, and it should never have been
+  put to him as a decision.  Corrected without him.  **Disagreement 3 was not corrected, because its
+  finding reference does not resolve**: finding 89 of item 1059 does not assert single-channel
+  monitoring of the braking, and the nearest finding that mentions one channel is about single-channel
+  selection of SS1, which is a different and correct statement.  Changing a safety finding on a
+  reference that does not resolve is worse than leaving it.
+- **Lesson.  Do not escalate a bookkeeping correction as a decision because the subject is safety.**
+  The safety consequence travels separately, to the controls chat under question 19.  What was in
+  front of Garrett was register hygiene, and labelling it "safety" made it look like his call.
+- **Lesson.  Check that a report's own cross-references resolve before acting on them.**  The S-11
+  report named a finding number that does not carry the claim the report attributes to it.  The
+  report is now corrected to say so.
