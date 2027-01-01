@@ -7,7 +7,7 @@ A glossary states what a term means.  It does not carry current values.  A rated
 power, a design solidity, or any other figure lives in the project file or the
 repository that owns it, where it is maintained and where its source is recorded.
 
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 ## AEP
 
@@ -129,6 +129,12 @@ Optical ground wire.  Overhead shield wire carrying optical fibers.
 
 Point of common coupling.  The point at which a microgrid meets the local utility
 grid.
+
+## PCIe
+
+Peripheral Component Interconnect Express.  The expansion slot standard by which a
+desktop computer accepts a card such as a graphics card.  Whether a particular
+machine has a free slot is recorded in the project file that owns that machine.
 
 ## SGIA
 

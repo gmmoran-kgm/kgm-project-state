@@ -37,6 +37,12 @@ on where a project stands.
 - Dated progress entries do not belong in a project file.  They belong in an
   activity file, or nowhere.
 - `INDEX.md` is generated.  It is never edited by hand.
+- **Every date written here is UTC.**  Section dates, activity file section dates,
+  and the `updated:` front matter all use it, so that they compare directly against
+  git commit dates and against `tools/check_freshness.py`, which reports UTC.  A
+  session working in Mountain time therefore writes the next day's date after
+  5 pm, which is accepted.  A date records which content is current, not what hour
+  the work happened.
 
 ## How the writing rule is held
 

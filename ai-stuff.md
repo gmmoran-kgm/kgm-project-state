@@ -136,8 +136,16 @@ Updated: 2026-12-28
   the copy that runs.
 
 ## Decisions made and their dates
-Updated: 2026-12-31
+Updated: 2027-01-01
 
+- 2027-01-01.  Every date written in `kgm-project-state` is UTC, recorded as a
+  ground rule in `AGENTS.md`.  This closes the question the escalation effort's
+  activity file left open, which was whether a section date was local or UTC.
+- 2027-01-01.  LLC and PDF stay out of `GLOSSARY.md`, being general usage rather
+  than domain shorthand.  PCIe is defined, because its expansion is not general
+  knowledge and it appears in two project files.  `tools/check_terms.py` will go on
+  reporting LLC and PDF at every run, which is the check working as designed;  the
+  decision is recorded here so that the judgment is not made again each time.
 - 2026-12-31.  A chat's section in an activity file is labeled by what that chat
   contributed, never by an ordinal.  `Chat 1`, `Chat 2`, and every other sequence
   number are barred from a section heading and from the `chats:` list, because the
