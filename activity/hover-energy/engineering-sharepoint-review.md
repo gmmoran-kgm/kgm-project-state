@@ -242,3 +242,26 @@ heading carries the date the section was written, 1 January 2027, as the format 
   consistent with a 1:4 model.
 - **Step 5 is closed on both sides.  Nothing changed in any document from this exchange on either
   side**; the bypass claim lived only in the messages carried across.
+- **Project documents brought current, 1 January 2027.**  The handover's status table carried four
+  stale library rows, its push line was wrong, its record of the Lit Review chat's last message
+  predated two exchanges, and its Claude Code rows still read "Running, 25 December."  All corrected.
+  The updates list gained three items from the answers: question 13, that the heavier 2019 frame
+  members were built and the HE4.5 will use heavy ones sized for it; question 63, that the Nuhfer
+  Manufacturing Services Agreement is in OneDrive outside the tree and is located but not read; and
+  question 50's "UL1731," which needs confirming against the sheets' UL 1741 before anything changes.
+- **The Phase 6 material is untouched and is the largest piece left.**  `questions_all.csv` holds the
+  1,041 `questions_for_garrett` rows and says in its own notes that "the `open_questions` field was
+  not read here."  **The register holds 9,832 open questions across 1,769 records** and none has been
+  gathered or read.  Concentrated in folder 06 at 2,829, folder 00 at 1,699, folder 13 at 1,093, and
+  folder 23 at 733.
+- **Two gates in section 7.2 of the handover do not hold on inspection, and are recorded here rather
+  than silently worked around.**  S12, the gaps phase, is gated on S3 and S11.  The extraction of
+  gaps comes from this register alone; the library comparison at S11 adds gaps rather than enabling
+  them, and the overall summary at S3 consumes the gaps rather than producing them.  Only the Phase 6
+  write-up needs either.  S13, the weekly rescan, is gated on S12 for no reason found: the script is
+  written and corrected, the first scan ran clean at 0 added, 0 changed, 0 removed, and the schedule
+  is settled at Monday 7:00 a.m. from answer 71.
+- **The register join is preparable now.**  Checked here: the two registers carry identical field
+  sets, 32 shared with none unique to either, and identical finding keys.  The join itself still waits
+  on R7, which has not come and which that chat's own task B3 blocks, but the script can be written and
+  dry-run against today's registers so the join is one run when R7 lands.
