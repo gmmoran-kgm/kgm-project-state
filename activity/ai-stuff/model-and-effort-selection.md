@@ -1,11 +1,99 @@
 ---
 project: AI Stuff
 effort: Model and effort selection
-chats: [Chat 1 - model and effort selection]
+chats: [Chat 1 - model and effort selection, Chat 2 - account-level placement and rule wording]
 updated: 2026-12-31
 ---
 
 # Model and effort selection
+
+## 2026-12-31, Chat 2
+
+Work done on 22 December 2026.  This section written on 31 December.
+
+**Done.**
+
+- Reversed the placement conclusion reached in the third draft recorded in the
+  Chat 1 section.  The rule belongs in account-level instructions rather than in
+  the AI Stuff project, because almost none of the work that triggers it happens
+  in this project.  Claim construction, scenario register coverage, standards
+  cross-mapping, and solver discrepancy attribution all live in the Hover Energy
+  and consulting projects, while AI Stuff is scoped to uses of AI additional to
+  the work those projects own.  A project-scoped rule would sit where the subject
+  is studied and be absent wherever it fires.
+- Narrowed the solver carve-out, which the Chat 1 section records as a blanket
+  exclusion of solver validity questions.  That exclusion conflates two questions.
+  Whether a solver is accurate against reality is bounded by measurement data and
+  stays excluded, because no depth of reasoning manufactures validation data.
+  Which formulation choice explains a discrepancy the solver already shows is
+  attribution across coupled choices, among them induction treatment, dynamic
+  stall model, flow curvature correction, blade-element coupling, strut and tip
+  losses, and convergence criteria.  Each is locally defensible while the
+  combination can still be globally wrong, and confirming a fix requires the
+  measurement data that is missing in the first place.  That second question
+  satisfies all three conditions of the Fable test and is now inside the rule
+  rather than excluded from it.
+- Replaced superlative tier names with role names.  "The strongest general model"
+  and "the top reasoning tier" stay distinct only while the lineup does, and
+  collapse into one phrase as soon as the top tier becomes a general selection.
+  The wording is now an Opus-class model by default, and the tier above
+  Opus-class, currently Fable, for the harder criterion.  That survives a model
+  release without a rewrite.
+- Moved the silence clause ahead of the criteria.  At project scope the ordering
+  does not matter, because a remark about model settings is on topic in a project
+  about AI tooling.  At account scope the clause carries the whole load, because
+  the instruction is evaluated against every message including trivial ones.
+- Added a clause stating that a flag is a claim that the control is mis-set and
+  never a caveat about the answer, so it cannot appear as a hedge, a confidence
+  note, or a remark that a higher tier might have done better.  A standing flag
+  instruction generates hedging unless it is bounded, and unbounded it would work
+  against the existing rule on unrequested caveats.
+- Reduced the domain examples to categories for the same reason.  Constructing or
+  comparing claim language, enumerating a response space for completeness,
+  reconciling requirements across standards, and attributing a discrepancy among
+  coupled modeling assumptions replace the named projects, because an
+  account-level block also loads in chats about genealogy, personal admin, and
+  creative writing.
+
+**Tried and not kept.**
+
+- Treating criterion 1, the long multi-step agentic or repository run, as
+  something that can be flagged inside a reply.  Effort for a Claude Code session
+  is fixed when the session starts, so by the time a reply exists the run is
+  already committed and a retrospective flag arrives too late to act on.  It was
+  rewritten as a pre-flight reminder raised before the session, alongside the
+  existing reminder to push the repository first.
+- Removing rule text from this project's files, which was asked for before the
+  final wording went into account settings.  A search of both project memory
+  files and of the project documents found that no rule text had been written
+  into either.  The only match is the pre-existing description in
+  `claude/claude-model-and-effort-guide.md` section 8, which lists a standing
+  retrospective flagging instruction as one of four available mechanisms and
+  predates this chat.  Nothing was removed, because nothing needed to be.
+- Holding the final instruction text anywhere in this repository or in the
+  project.  Garrett pastes it into account settings himself, so no copy of the
+  adopted wording exists here, and a later chat looking for it in this repository
+  will not find it.
+
+**Where it stands.**
+
+- The account-level wording was handed over to be pasted and was not pasted
+  during this chat.  Account-level instructions are edited in settings, which a
+  chat session cannot reach.
+- Nothing in this repository, in the project documents, or in project memory
+  holds the rule text.  The chat itself is the only record of the wording.
+- The guide's third open question, whether a standing retrospective flagging
+  instruction is worth the reply overhead, is answered in principle and is not yet
+  recorded in the guide.  Section 8 still describes the mechanism as a project
+  instruction.
+- The model lineup table in the guide is due for re-verification.  This chat's
+  session identified itself as `claude-opus-5`, while the guide records Opus 5.5
+  as current and Opus 5 as the more expensive legacy selection, and the session's
+  own product information named Opus 5.6 and did not list Opus 5.5 at all.  One
+  of those sources is stale and the discrepancy was not resolved.
+- The effort is closed, as the Chat 1 section records.  This section is a
+  retrospective record of a chat that ran on 22 December and was not captured at
+  the time.
 
 ## 2026-12-31, Chat 1
 
