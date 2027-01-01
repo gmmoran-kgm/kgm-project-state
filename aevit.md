@@ -29,13 +29,14 @@ Updated: 2026-12-28
   "Work - Aevit".  Its project memory still carries the former name.
 
 ## Current state
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 Modal Power portfolio operations and maintenance:
 
-- Nineteen solar photovoltaic projects totaling approximately 1,673 MWdc, sixteen
-  of them operating.  The owner intends to award the portfolio to a single
-  contractor.  The incumbent contractor is ACT Power Services.
+- Nineteen solar photovoltaic projects totaling approximately 1,673 MWdc.  How
+  many of them are operating is disputed and is recorded under Open questions.
+  The owner intends to award the portfolio to a single contractor.  The incumbent
+  contractor is ACT Power Services.
 - The best and final offer package was issued to the shortlisted bidders on
   22 December 2026.  Gill Howard-Larsen's email of that date names ACT Power
   Services, NovaSource, QE Solar, and RES as the recipients.  QE Solar was not on
@@ -209,8 +210,14 @@ Updated: 2026-12-28
   scope only.  Wind-related entries are excluded.
 
 ## Open questions
-Updated: 2026-12-28
+Updated: 2026-12-31
 
+- How many of the nineteen Modal projects are operating.  This file's Current
+  state and Section 6.1 of the 19 December 2026 knowledge transfer document both
+  recorded sixteen.  The term sheet issued to bidders on 22 December 2026 states
+  at item 1(d) that all nineteen are operating, while also naming Limewood, Rio
+  Lago, and Old Hayneville as reaching commercial operation in the fourth quarter
+  of 2026.  Neither source has been checked against the portfolio.
 - Four defects went to bidders in the Modal package and are not resolved.  Item
   37, Section 7.01, was not changed to the Limewood guarantee wording that Gill
   Howard-Larsen asked for, although the comment was removed.  Item 31(ix) still
@@ -258,8 +265,12 @@ Updated: 2026-12-28
   bond, disclosure of evaluation criteria, performance security minimums, a
   foreign entity of concern standard, and a Level-3 Primavera P6 schedule
   requirement were all raised and never resolved.
-- No Tres Rios award is recorded, and the eight owner questions raised by the
-  evaluation matrix are not recorded as answered.
+- No Tres Rios award is recorded, and the owner questions raised by the
+  evaluation matrix are not recorded as answered.  Three counts are on record:
+  six in the chat reply that closed the evaluation, eight in Section 5.4 of the
+  19 December 2026 knowledge transfer document, and eleven on the workbook's Open
+  Questions tab.  The workbook has not been opened to check, because only this
+  repository is attached to a chat session.
 - Whether a Tres Rios restudy is required, and who performs it.  Nestor Castillo
   judged it close to a certainty, because the 30 percent design modeled the
   battery side with Tesla units.  Two quotes are wanted, and ICF was not
