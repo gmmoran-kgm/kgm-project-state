@@ -1,13 +1,13 @@
 ---
 project: Hover Energy
 effort: HE4.5 design planning
-chats: [Chat 1 - HE4.5 design planning kickoff, brake and tether sizing]
+chats: [HE4.5 design planning kickoff, brake and tether sizing]
 updated: 2026-12-31
 ---
 
 # HE4.5 design planning
 
-## 2026-12-31, Chat 1
+## 2026-12-31, HE4.5 design planning kickoff, brake and tether sizing
 
 **Done.**
 

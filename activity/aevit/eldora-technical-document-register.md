@@ -7,7 +7,7 @@ updated: 2026-12-31
 
 # Eldora technical document register
 
-## 2026-12-31, Chat 1
+## 2026-12-31, Eldora technical document register update
 
 **Done.**
 

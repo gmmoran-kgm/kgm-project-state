@@ -1,13 +1,13 @@
 ---
 project: Hover Energy
 effort: Controls scenario register
-chats: [Chat 1 - Microgrid Controls Register Scenario review]
+chats: [microgrid controls register scenario review]
 updated: 2026-12-30
 ---
 
 # Controls scenario register
 
-## 2026-12-30, Chat 1
+## 2026-12-30, microgrid controls register scenario review
 
 This chat started with the review of register v10.0 and predates this repository, so
 this first section covers the December 2026 work.  The document of truth is

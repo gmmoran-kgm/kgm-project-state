@@ -1,11 +1,11 @@
 ---
 project: Northern Lights
 effort: Site control review training
-chats: [Chat 1 - site control review training]
+chats: [site control review training]
 updated: 2026-12-31
 ---
 
-## 2026-12-31, Chat 1
+## 2026-12-31, site control review training
 
 **Done.**
 

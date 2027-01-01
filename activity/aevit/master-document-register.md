@@ -1,13 +1,13 @@
 ---
 project: Aevit
 effort: Master document register
-chats: [Chat 1 - Master Document Register review, v9 to v11, and overview presentation]
+chats: [master document register review, v9 to v11, and overview presentation]
 updated: 2026-12-31
 ---
 
 # Master document register
 
-## 2026-12-31, Chat 1
+## 2026-12-31, master document register review, v9 to v11, and overview presentation
 
 **Done.**
 

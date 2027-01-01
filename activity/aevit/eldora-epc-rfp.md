@@ -7,7 +7,7 @@ updated: 2026-12-31
 
 # Eldora EPC RFP
 
-## 2026-12-31, Chat 1
+## 2026-12-31, Eldora EPC RFP example and draft review
 
 **Done.**
 

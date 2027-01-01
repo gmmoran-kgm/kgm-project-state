@@ -1,13 +1,13 @@
 ---
 project: Hover Energy
 effort: Microgrid risk register
-chats: [Chat 1 - risk register build, Samson merge, and repository restructure]
+chats: [risk register build, Samson merge, and repository restructure]
 updated: 2026-12-30
 ---
 
 # Microgrid risk register
 
-## 2026-12-30, Chat 1
+## 2026-12-30, risk register build, Samson merge, and repository restructure
 
 **Done.**
 

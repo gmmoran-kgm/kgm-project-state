@@ -1,13 +1,13 @@
 ---
 project: 3D Printing
 effort: WorkspaceHero office desk shelf
-chats: [Chat 1 - WorkspaceHero office desk shelf]
+chats: [WorkspaceHero office desk shelf]
 updated: 2026-12-31
 ---
 
 # WorkspaceHero office desk shelf
 
-## 2026-12-31, Chat 1
+## 2026-12-31, WorkspaceHero office desk shelf
 
 **Done.**
 

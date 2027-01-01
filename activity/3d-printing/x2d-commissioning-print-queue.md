@@ -1,13 +1,13 @@
 ---
 project: 3D Printing
 effort: X2D commissioning and print queue
-chats: [Chat 1 - X2D commissioning and print queue]
+chats: [X2D commissioning and print queue]
 updated: 2026-12-31
 ---
 
 # X2D commissioning and print queue
 
-## 2026-12-31, Chat 1
+## 2026-12-31, X2D commissioning and print queue
 
 **Done.**
 

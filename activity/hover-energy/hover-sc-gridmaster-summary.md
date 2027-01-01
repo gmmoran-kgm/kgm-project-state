@@ -1,13 +1,13 @@
 ---
 project: Hover Energy
 effort: Hover S&C GridMaster summary
-chats: [Chat 1 - GridMaster capability review and MMS fit assessment]
+chats: [GridMaster capability review and MMS fit assessment]
 updated: 2026-12-31
 ---
 
 # Hover S&C GridMaster summary
 
-## 2026-12-31, Chat 1
+## 2026-12-31, GridMaster capability review and MMS fit assessment
 
 **Done.**
 

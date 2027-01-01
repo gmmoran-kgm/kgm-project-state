@@ -7,7 +7,7 @@ updated: 2026-12-28
 
 # Cross-project state handoff
 
-## 2026-12-28, Chat 1
+## 2026-12-28, Aevit state file, board move, and tooling knowledge move
 
 **Done.**
 

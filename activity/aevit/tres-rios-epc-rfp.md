@@ -7,7 +7,7 @@ updated: 2026-12-31
 
 # Tres Rios EPC RFP
 
-## 2026-12-31, Chat 1
+## 2026-12-31, Tres Rios EPC bid comparison
 
 **Done.**
 

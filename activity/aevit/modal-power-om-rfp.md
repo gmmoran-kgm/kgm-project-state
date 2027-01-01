@@ -96,7 +96,7 @@ updated: 2027-01-01
     the Old Hayneville acreage (713.40 or 2,010.80 acres in the question-and-answer
     log), all carried from `aevit.md`.
 
-## 2026-12-28, Chat 1
+## 2026-12-28, Modal OM RFP package
 
 **Done.**
 

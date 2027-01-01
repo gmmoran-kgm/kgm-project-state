@@ -1,8 +1,9 @@
 """Report activity files that do not meet the format in AGENTS.md.
 
-Four rules govern an activity file, all of them real and none of them previously
+Five rules govern an activity file, all of them real and none of them previously
 checkable.  A person had to read the files to find a breach, which is how nine
-slug mismatches went unnoticed until an audit on 1 January 2027.
+slug mismatches went unnoticed until an audit on 1 January 2027, and how sixteen
+files carried a barred chat ordinal until a second audit the same day.
 
 1.  Front matter carries project, effort, chats, and updated.
 2.  The file name and the effort name carry the same substantive words.  A
@@ -14,13 +15,20 @@ slug mismatches went unnoticed until an audit on 1 January 2027.
     date.
 4.  Every section carries its three headings:  Done, Tried and not kept, and Where
     it stands.
+5.  No chat or session ordinal appears in a section heading label or in the chats
+    field.  AGENTS.md bars them from both, because the same words number a planned
+    sequence of chats outside this repository, so an ordinal here carries two
+    meanings and states neither.
 
 It reports.  It never gates:  it always exits zero and it writes nothing.
 
 What it cannot do.  It cannot tell whether a section's content is true, whether a
 label describes what the chat actually contributed, or whether the chats list holds
 one entry per chat, because nothing in a file identifies which chat wrote a section.
-Those remain a reader's job.
+Those remain a reader's job.  Rule 5 catches "chat" and "session" ordinals only.
+AGENTS.md bars "every other sequence number", and judging whether some other number
+in a label is a sequence rather than the name of a phase, a batch, or a revision is
+also a reader's job.
 
 Usage:
     python tools/check_activity.py
@@ -41,6 +49,11 @@ HEADINGS = ("**Done.**", "**Tried and not kept.**", "**Where it stands.**")
 OPTIONAL = {"and", "or", "the", "a", "an", "of", "for", "to", "in", "on"}
 
 SECTION = re.compile(r"^## (\d{4}-\d{2}-\d{2}), (.+)$", re.MULTILINE)
+
+# Rule 5.  Matches "Chat 1", "chat 2", "Session 3", and the same with punctuation
+# between the word and the number.  It does not match a phase, batch, or revision
+# number, which are legitimate in a label.
+ORDINAL = re.compile(r"\b(chat|session)\s*[#:\-]?\s*\d+\b", re.IGNORECASE)
 
 
 def slugify(name, drop_optional):
@@ -71,6 +84,11 @@ def check(path):
                 f"derives to {derived[1]}"
             )
 
+    if "chats" in front and ORDINAL.search(front["chats"]):
+        problems.append(
+            f"chats field carries a chat or session ordinal:  {front['chats']}"
+        )
+
     sections = SECTION.findall(text)
     if not sections:
         problems.append("no dated sections")
@@ -83,6 +101,12 @@ def check(path):
         problems.append(
             f"updated is {front['updated']} and the newest section is {dates[0]}"
         )
+
+    for date, label in sections:
+        if ORDINAL.search(label):
+            problems.append(
+                f"section heading carries a chat or session ordinal:  {date}, {label}"
+            )
 
     bodies = re.split(r"^## \d{4}-\d{2}-\d{2}, .+$", text, flags=re.MULTILINE)[1:]
     for (date, label), body in zip(sections, bodies):
@@ -115,7 +139,8 @@ def main():
     print()
     print("Report only.  It cannot tell whether a section is true, whether a label")
     print("describes what the chat contributed, or whether the chats list holds one")
-    print("entry per chat.  Those remain a reader's job.")
+    print("entry per chat.  Those remain a reader's job.  The ordinal check covers")
+    print("chat and session only; another number in a label is a reader's call.")
     return 0
 
 

@@ -1,13 +1,13 @@
 ---
 project: Hover Energy
 effort: Technical library review
-chats: [Chat 1 - H4.5 VAWT research papers]
+chats: [H4.5 VAWT research papers]
 updated: 2026-12-30
 ---
 
 # Technical library review
 
-## 2026-12-30, Chat 1
+## 2026-12-30, H4.5 VAWT research papers
 
 **Done.**
 
