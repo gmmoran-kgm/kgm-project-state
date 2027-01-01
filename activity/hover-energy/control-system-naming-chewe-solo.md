@@ -1,11 +1,11 @@
 ---
 project: Hover Energy
-effort: Control system naming
+effort: Control system naming: CHEWE and Solo
 chats: [settled control system names and open trademark clearance, past-chat search for the deciding chat]
 updated: 2027-01-01
 ---
 
-# Control system naming
+# Control system naming: CHEWE and Solo
 
 ## 2027-01-01, settled control system names and open trademark clearance
 

@@ -1,11 +1,11 @@
 ---
 project: Hover Energy
-effort: EMerge Alliance Analog Power Link standard review
+effort: EMerge APL standard review
 chats: [mga redline and v0.2 review comments]
 updated: 2027-01-01
 ---
 
-# EMerge Alliance Analog Power Link standard review
+# EMerge APL standard review
 
 ## 2027-01-01, mga redline and v0.2 review comments
 

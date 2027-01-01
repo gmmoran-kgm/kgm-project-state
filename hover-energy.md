@@ -259,12 +259,14 @@ Updated: 2026-12-28
   cause of the old HMS Eaglet turbine failures.
 
 ## Terms used only in this project
-Updated: 2026-12-30
+Updated: 2027-01-01
 
 - CHEWE: Controls for Hover Energy Wind Equipment, the primary turbine controller.
 - Solo: the name of the Microgrid Management System.
 - CPP: the consultant that performs Hover's computational fluid dynamics and scale
   wind tunnel work on the rotor.
+- CFD: computational fluid dynamics.  The CPP results quoted in this project are
+  two-dimensional.
 - Diverter: the shroud structure around the rotor.  Diffuser flaps are the vanes at
   its outlet.  The HE4.5 has only ever been tested with the diverter fitted.
 - HE4.0, HE4.3, HE4.4: earlier turbine models.  HE4.4 is the immediate predecessor,
@@ -284,6 +286,8 @@ Updated: 2026-12-30
   is notification only, and level 3 is active command.
 - RSK-nnn: a risk identifier in the microgrid risk register.
 - D-nnn: an item in the HE4.5 design decision register.
+- SRD and SOW: system requirements document and statement of work, the two
+  document types in the HE4.5 and MMS documentation set.
 - Library item and SharePoint item: item numbers repeat across the two review
   registers, so the register must always be named.
 - GridMaster: S&C Electric's multi-DER controller, under evaluation as the

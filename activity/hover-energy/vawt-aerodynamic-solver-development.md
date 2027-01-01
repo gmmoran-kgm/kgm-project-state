@@ -153,7 +153,7 @@ optimization.
   0.206 upward in `hover-energy.md`.  The solver cannot be judged right or wrong
   until the basis its output is compared against is settled.
 - The review phase of this effort closed on 9 December 2026, which is the date
-  the sibling file `activity/hover-energy/cpp-cfd-tunnel-reconciliation.md`
+  the sibling file `activity/hover-energy/cpp-cfd-wind-tunnel-reconciliation.md`
   records.  Work continued after that date on documentation and release
   tagging through `dmst-v11_29`, and the hold dates from 22 December 2026.
 - The code needs nothing.  Three defects are recorded as outstanding items, and

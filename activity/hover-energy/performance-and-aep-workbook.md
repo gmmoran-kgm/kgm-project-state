@@ -1,11 +1,11 @@
 ---
 project: Hover Energy
-effort: Performance and annual energy production workbook
+effort: Performance and AEP workbook
 chats: [weibull wind 8760 generator, weibull v21 release and alxion alternative workbook]
 updated: 2027-01-01
 ---
 
-# Performance and annual energy production workbook
+# Performance and AEP workbook
 
 ## 2027-01-01, weibull v21 release and alxion alternative workbook
 

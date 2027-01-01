@@ -1,11 +1,11 @@
 ---
 project: Hover Energy
-effort: VAWT system requirements and statement of work review
+effort: VAWT SRD and SOW review
 chats: [VAWT SRD and SOW review and version 1.3 update]
 updated: 2026-12-31
 ---
 
-# VAWT system requirements and statement of work review
+# VAWT SRD and SOW review
 
 ## 2026-12-31, VAWT SRD and SOW review and version 1.3 update
 
