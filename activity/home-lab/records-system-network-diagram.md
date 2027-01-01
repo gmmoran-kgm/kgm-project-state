@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: Records system and network diagram
-chats: [Chat 1 - activity file audit and backfill]
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
@@ -12,7 +12,7 @@ consolidation of the earlier layered state files, the adoption of the
 three-document system on 7 November 2026, and the three-page network diagram at
 version 1.2.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 20 October to 8 November 2026 across three chats, "Project status
 updates" (20 October), "Local AI on 2011 MacBook" (7 November), and "Ollama vs AI

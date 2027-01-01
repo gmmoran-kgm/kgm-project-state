@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: Synology backup verification and cleanup
-chats: [Chat 1 - activity file audit and backfill]
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
@@ -12,7 +12,7 @@ and deleting the manually copied `G_WORK_*` folders that the backup already
 held.  Current detail lives in `claude/HomeLab_State.md` and open items in the
 Storage and backups section of `claude/HomeLab_ToDo.md`.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 16 and 17 December 2026 in one chat, "Synology Drive backup
 verification".  This section was written on 31 December 2026 from

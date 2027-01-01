@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: Daily newspaper viewer
-chats: [Chat 1 - activity file audit and backfill]
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
@@ -15,7 +15,7 @@ correct.  Detail lives in `claude/HomeLab_NewspaperViewer.md`.  The closeout of
 28 December is recorded in `home-lab-state-to-do-review.md`, which is the section
 to read for how the effort ended.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 23 to 26 December 2026 across two chats, "Personal newspaper on iPhone"
 (24 December) and "Newspaper viewer for e-ink" (26 December).  This section was

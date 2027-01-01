@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: Kelly email automation
-chats: [Chat 1 - Yahoo inbox cleanup, mark as read, and ntfy setup]
+chats: [morning summary design and container setup, Yahoo inbox cleanup and mark as read]
 updated: 2026-12-31
 ---
 
@@ -14,7 +14,7 @@ detail lives in the Claude project document `claude/HomeLab_EmailAutomation.md`
 and open items in `claude/HomeLab_ToDo.md`.  No password, application password,
 ntfy topic name, or address of Kelly's is recorded here or in any project file.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, Yahoo inbox cleanup and mark as read
 
 This chat ran from 21 November to 31 December 2026 and merged the earlier email
 cleanup and email summary chats at Garrett's request on 23 November.

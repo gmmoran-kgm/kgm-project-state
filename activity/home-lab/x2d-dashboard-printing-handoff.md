@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: X2D dashboard and printing handoff
-chats: [Chat 1 - activity file audit and backfill]
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
@@ -14,7 +14,7 @@ The printing work itself is recorded in the 3D Printing project and in
 `activity/3d-printing/x2d-commissioning-print-queue.md`.  The dashboard step list
 is in the Home Assistant section of `claude/HomeLab_ToDo.md`.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 23 and 28 December 2026 across two chats, "3D printing records extract"
 (23 December) and "Bambu X2D dashboard" (28 December).  This section was written

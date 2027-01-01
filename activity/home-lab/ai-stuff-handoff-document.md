@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: AI Stuff handoff document
-chats: [Chat 1 - activity file audit and backfill]
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
@@ -12,7 +12,7 @@ Stuff project.  The document produced is kept here as
 `claude/HomeLab_AIStuff_Handoff.md`, a point-in-time copy prepared on
 19 December 2026 rather than a maintained state file.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 19 and 20 December 2026 in one chat, "Home lab AI handoff document".
 This section was written on 31 December 2026 from `claude/HomeLab_ChangeLog.md`,

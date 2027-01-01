@@ -1,11 +1,11 @@
 ---
 project: Home Lab
-effort: Xcel billing model in Home Assistant
-chats: [Chat 1 - activity file audit and backfill]
+effort: Xcel billing model
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
-# Xcel billing model in Home Assistant
+# Xcel billing model
 
 The Xcel electricity billing model built in Home Assistant: the time-of-use
 period and price sensors, the cycle counters, the bill estimate, the electric
@@ -14,7 +14,7 @@ integration.  Current detail lives in `claude/HomeLab_State.md` sections 4a and
 5, and open items in the Energy and Home Assistant sections of
 `claude/HomeLab_ToDo.md`.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 8 November to 17 December 2026 and is the largest build in the project.
 This section was written on 31 December 2026, from `claude/HomeLab_ChangeLog.md`

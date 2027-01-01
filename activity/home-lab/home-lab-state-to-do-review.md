@@ -1,13 +1,13 @@
 ---
 project: Home Lab
 effort: Home lab state and to-do review
-chats: [Chat 1 - to-do review, Gazette closeout, and first activity file]
+chats: [full list review and update, to-do review and Gazette closeout]
 updated: 2026-12-31
 ---
 
 # Home lab state and to-do review
 
-## 2026-12-31, Chat 1
+## 2026-12-31, to-do review and Gazette closeout
 
 **Done.**
 

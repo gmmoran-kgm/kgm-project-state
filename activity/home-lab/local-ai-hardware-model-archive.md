@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: Local AI hardware and the model archive
-chats: [Chat 1 - activity file audit and backfill]
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
@@ -14,7 +14,7 @@ this effort.  Which project owns the AI workstreams is an open question in
 `home-lab.md`; this file is placed under Home Lab because every chat behind it
 ran in the Home Lab project.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 7 November to 29 December 2026.  This section was written on
 31 December 2026, from `claude/HomeLab_ChangeLog.md` and

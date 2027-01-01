@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: Home lab project state file
-chats: [Chat 1 - activity file audit and backfill]
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
@@ -11,7 +11,7 @@ Filling in `home-lab.md`, this project's file in `kgm-project-state`, from a stu
 to a complete record in the seven fixed sections.  The format is in `AGENTS.md`
 and the task is described in `KICKOFF.md`.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 28 and 29 December 2026 in one chat, "Home lab project state file".
 This section was written on 31 December 2026, from the repository's own history

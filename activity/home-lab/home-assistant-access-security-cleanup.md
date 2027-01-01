@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: Home Assistant access and security cleanup
-chats: [Chat 1 - activity file audit and backfill]
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
@@ -13,7 +13,7 @@ The step lists are in the Security section and under the Claude and Home
 Assistant item in `claude/HomeLab_ToDo.md`.  No password is recorded in any
 project document.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 24 November 2026 in one chat, "MCP and Claude with Home Assistant".
 This section was written on 31 December 2026 from `claude/HomeLab_ToDo.md`, after

@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: Rack UPS and sump pump backup
-chats: [Chat 1 - activity file audit and backfill]
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
@@ -13,7 +13,7 @@ power outage silences every alert the lab has at the moment the alerts are most
 needed.  The full step lists are in the Infrastructure and monitoring section of
 `claude/HomeLab_ToDo.md`.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 25 and 26 December 2026 in one chat, "Home lab feedback review".  This
 section was written on 31 December 2026 from `claude/HomeLab_ToDo.md`, after an

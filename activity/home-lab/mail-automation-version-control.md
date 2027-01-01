@@ -1,7 +1,7 @@
 ---
 project: Home Lab
 effort: Mail automation version control
-chats: [Chat 1 - activity file audit and backfill]
+chats: [activity file audit and backfill]
 updated: 2026-12-31
 ---
 
@@ -14,7 +14,7 @@ the ground rules, the deployment steps, and the push policy.  The operational
 state of the jobs themselves is a separate effort, recorded in
 `kelly-email-automation.md`.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, activity file audit and backfill
 
 Work ran 28 December 2026 in one chat, "Github repo for home lab".  This section
 was written on 31 December 2026 from `claude/HomeLab_ChangeLog.md` and
