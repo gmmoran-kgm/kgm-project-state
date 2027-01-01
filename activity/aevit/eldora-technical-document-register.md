@@ -1,11 +1,11 @@
 ---
 project: Aevit
-effort: Aevit Eldora technical document register
+effort: Eldora technical document register
 chats: [Eldora Technical Document Register update]
 updated: 2026-12-31
 ---
 
-# Aevit Eldora technical document register
+# Eldora technical document register
 
 ## 2026-12-31, Chat 1
 

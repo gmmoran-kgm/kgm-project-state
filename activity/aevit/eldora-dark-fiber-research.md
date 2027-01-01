@@ -1,11 +1,11 @@
 ---
 project: Aevit
-effort: Aevit Eldora dark fiber research
+effort: Eldora dark fiber research
 chats: [Dark fiber and FiberLight research]
 updated: 2026-12-31
 ---
 
-# Aevit Eldora dark fiber research
+# Eldora dark fiber research
 
 ## 2026-12-31, Chat 1
 

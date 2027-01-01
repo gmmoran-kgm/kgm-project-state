@@ -1,11 +1,11 @@
 ---
 project: Aevit
-effort: Aevit Eldora EPC RFP
+effort: Eldora EPC RFP
 chats: [Eldora EPC RFP example and draft review]
 updated: 2026-12-31
 ---
 
-# Aevit Eldora EPC RFP
+# Eldora EPC RFP
 
 ## 2026-12-31, Chat 1
 
