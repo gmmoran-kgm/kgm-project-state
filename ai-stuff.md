@@ -152,7 +152,10 @@ Updated: 2027-01-01
   same words number a planned sequence of chats outside this repository and an
   ordinal therefore carried two meanings.  `AGENTS.md` gained a "How a chat is
   labeled" subsection, and the eight AI Stuff activity files were rewritten to it.
-  The other projects' files keep the old form until each project changes its own.
+  The other projects' existing sections keep the old form and are not swept, which
+  Garrett settled on 2027-01-01 rather than have five projects rewrite their own
+  files.  `AGENTS.md` is the repository's rule file, so it governs new sections in
+  every project from here.
 - 2026-12-31.  The model and effort flagging rule is adopted at account level
   rather than in this project, because the work that triggers it lives in the
   Hover Energy and consulting projects while this project is scoped to uses of
