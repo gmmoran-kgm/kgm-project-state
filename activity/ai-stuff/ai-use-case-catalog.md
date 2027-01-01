@@ -1,11 +1,83 @@
 ---
 project: AI Stuff
 effort: AI use case catalog and classification
-chats: [Chat 1 - AI experiments]
+chats: [Chat 1 - AI experiments, Chat 2 - fuller use of Claude and ChatGPT]
 updated: 2026-12-31
 ---
 
 # AI use case catalog and classification
+
+## 2026-12-31, Chat 2
+
+Work ran on 19 December 2026, in parallel with Chat 1.  This section was written on
+31 December, after `kgm-project-state` existed.
+
+**Done.**
+
+- `claude/ai-use-cases-100.md` and `claude/ai-use-cases-101-200.md` were deleted.
+  Before deleting, every entry number from 1 to 200 was confirmed to survive exactly
+  once in `claude/ai-use-cases-200.md`, which held 212 entries at the time of the
+  check.  Titles were not compared character by character, and that limit was stated
+  rather than glossed.  The merge was also found to have corrected an error the
+  companion file carried in its own prose, which cited entry 131 for contract
+  obligation extraction where its own table said 123.
+- `claude/ai-use-cases-sorted.md` was confirmed to be a derived view of
+  `ai-use-cases-200.md` rather than a source, so it was kept rather than treated as
+  a fourth overlapping list.
+- `claude/hover-ai-code-handoff.md` and `claude/homelab-ai-handoff.md` were written
+  into the project from handoff documents produced in the Hover Energy and Home Lab
+  projects.  These became the transport that replaced the withdrawn first answer.
+  A third handoff, the Consulting project knowledge transfer, was read in this chat
+  and not written into the project.
+- The account-wide writing rules were found to be only partly in force here.
+  Section 2.1 of the consulting transfer states that they apply to every project,
+  while the account preferences carried a subset.  The finding was reported together
+  with the fix, which is to state them once in a chat outside any project so that
+  they save at account level.
+- Entry 202, cross-vendor adversarial review, was found to have lapsed on the
+  aerodynamic repository: reviews are recorded in eleven commits between 3 and
+  7 December 2026 and in none of the 49 commits after them.  Two messages were
+  drafted and handed to the Hover DMST chat, one recommending a review over that
+  range and one on an open validation question.  That work belongs to Hover Energy
+  rather than to this catalog.
+
+**Tried and not kept.**
+
+- The first answer given in this chat, built on stale backfilled account-level
+  memory.  It described the Hover Energy, consulting, and Home Lab work wrongly.  It
+  proposed putting the solvers under version control, which had been in git since
+  early December, and named a retired acceptance case as a regression target.  It
+  was withdrawn after an access audit established that a session in this project
+  sees only this project, and that the account-level files were October imports,
+  three of which carried Garrett's own note that they were stale.  Handoff documents
+  are the transport instead.
+- Inferring a gap from its absence in a handoff document.  Rejected as a method
+  after it produced two wrong findings in one session.
+- Connector "gap 5," which claimed that Gmail, Google Drive, Microsoft 365, Slack,
+  and Granola were connected and idle.  Withdrawn.  The consulting transfer
+  established that scheduled sweeps across Outlook, Gmail, Granola, and Slack have
+  run on a Monday, Wednesday, and Friday schedule since 2 December 2026, with a
+  ninety-day backfill already executed across eleven passes.
+- Entry 198, vision input on physical equipment, proposed against an open question
+  on the blade mounting station.  Declined because the rotor is not built.
+
+**Where it stands.**
+
+- The catalog's source documents are settled.  `ai-use-cases-200.md` is the single
+  list and `ai-use-cases-sorted.md` is its derived view.  The two halves are gone.
+- The question this chat was asked, what else the Claude and ChatGPT subscriptions
+  could be doing, narrowed by the end to one group: engineering the agents already
+  running.  Evaluation counts per pass, a per-source coverage ledger, one subagent
+  per source to widen the sweep window beyond fourteen days, and regression checking
+  against retained past sweeps.
+- Four of those five were already identified in the consulting record before this
+  chat raised them, which is the strongest available argument for reading the
+  handoff documents before proposing anything.
+- Nothing in that group was started in this chat.
+- Of the gaps this chat proposed, two were handed to Hover Energy, one was withdrawn
+  as wrong, one was closed by Garrett's decision that the consulting work needs no
+  repository because version control there is manual by the nature of the
+  engagements, and one was completed as the document cleanup above.
 
 ## 2026-12-31, Chat 1
 
