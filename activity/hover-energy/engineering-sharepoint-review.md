@@ -1,72 +1,78 @@
 ---
 project: Hover Energy
 effort: Engineering SharePoint review
-chats: [Chat 1 - Phase 5 folder summaries]
-updated: 2026-12-30
+chats: [Chat 1 - Phase 5 folder summaries and the answers log]
+updated: 2027-01-01
 ---
 
 # Engineering SharePoint review
 
-## 2026-12-30, Chat 1
+## 2026-12-30 to 2027-01-01, Chat 1
 
 **Done.**
 
-- Phase 5 completed: all 36 folder files written.  Thirty-five new drafts, plus
-  `20. CPP`, accepted earlier and not rewritten.
-- Both Phase 5 scripts corrected, tested, and committed.  `phase5_draft.py` had its
-  page lookup rewritten to handle slide, sheet, and chart-sheet marks and Word files
-  that carry no marks; `phase5_summaries.py` now names technical library papers as
-  read in `hover-technical-library` rather than as unread.
-- Generated halves of all 35 folder files, 84 files, no marker refusals.
-- Summaries committed in eleven groups.  Every draft passed the checker with no
-  value unfound before it was written.
-- `align_tables.py` changed to pad only tables of at most 10 data rows and 10
-  columns.  `summaries/` fell from 47 MB to 25 MB, folder 09 from 7.32 MB to
-  2.32 MB, and files above GitHub's 1 MB render limit from 12 to 7.
-- Section 7 of `claude/sharepoint-review-handover.md` rewritten as the full
-  remaining-steps list, by owner, with the blocking chains.
-- Verification pass across every summary: American spelling, no em dashes, sentence
-  spacing, and a scan confirming that no key or token is printed.  The only matches
-  were picture filenames.
-- Established that the SharePoint tree has moved since the 20 December manifest:
-  274 files outside folder 32, of which 20 are documents.  Eighteen are the
-  `20261222_v11_29_vawt_aero` drop and two are executed NDAs.  None is in the
-  register.
+- Phase 5 completed: all 36 folder files written.  Thirty-five new drafts, plus `20. CPP`,
+  accepted earlier and not rewritten.  Each new one is a draft until Garrett accepts it, and
+  none is accepted yet.
+- Both Phase 5 scripts corrected, tested, and committed.  `phase5_draft.py` had its page
+  lookup rewritten to handle slide, sheet, and chart-sheet marks and Word files that carry no
+  marks; `phase5_summaries.py` now names technical library papers as read in
+  `hover-technical-library` rather than as unread.
+- Summaries committed in eleven groups.  Every draft passed the source checker with no value
+  unfound before it was written.
+- `align_tables.py` changed to pad only tables of at most 10 data rows and 10 columns.
+  `summaries/` fell from 47 MB to 25 MB, folder 09 from 7.32 MB to 2.32 MB, and files above
+  GitHub's 1 MB render limit from 12 to 7.
+- **Garrett answered all 81 questions of the log on 31 December.**
+- **Garrett corrected his standing rule on 1 January: do not edit any Hover file based on an
+  answer in the log; where an edit appears necessary, discuss it first and edit only with his
+  approval.**  Recorded in `AGENTS.md` and `ANSWERS.md` of `hover-engineering-index`.
+- `RESPONSES_TO_ANSWERS_LOG.md` written in that repository, answering every point where he
+  asked for something back: the file paths for the installation guide and the two credentials,
+  the IEC 61400 check behind 133 mph, what the standard does and does not say about stop time,
+  the two Siemens S120 safety points and scenario MG-SCN-375 with draft messages for the
+  controls chat, the smart switch, the outdated data room files, the two missing Scopes of
+  Work, the library status, and all 21 accept-or-change values.
+- **Finding worth carrying beyond this effort: 133 mph is exactly the IEC 61400-2 Class II
+  fifty-year extreme wind speed**, 1.4 times a 42.5 m/s reference speed.  Class I would need
+  156.6 mph.  No Hover document found in the review states a turbine class.
+- Established that the SharePoint tree moved after the 20 December manifest: 274 files outside
+  folder 32, of which 20 are documents.  Eighteen are the `20261222_v11_29_vawt_aero` drop and
+  two are executed NDAs.  None is in the register.
 
 **Tried and not kept.**
 
-- Writing the overall summary now.  Deferred, because its spine is the
-  contradictions and question 82, the reference area for a diverter or shroud gain,
-  governs every energy figure in it.
-- Merging questions 82 to 93 into the questions list now.  Held until the first
-  round of answers, so the list stops moving while Garrett works through it.
-- Adding folder 33's HTML and markdown files to the reading list.  Garrett said to
-  skip that folder entirely.
-- Citing a value and its unit together in a source mark, such as "25 minutes".  The
-  register holds value and unit as separate fields, so the checker never matches.
-  Cite the bare number or a phrase present in the mirror.
-- Putting source marks inside Markdown table cells.  The escaped pipe breaks the
-  page parsing.  Sources go on a line below the table.
-- Applying the new table rule to every file including the accepted `20. CPP`.  Its
-  written half was restored, and `align_tables.py` now warns that running it over a
-  whole folder file reflows the written half, which `phase5_summaries.py` does not.
+- Writing the overall summary before the answers arrived.  Deferred on Garrett's agreement,
+  because its spine is the contradictions and question 82 governs every energy figure in it.
+- Reporting the library summary check as finished on 30 December.  That used a mid-run figure,
+  42 failures in 55 checked.  **The completed run is 125 passes of 188**, and the long-paper
+  rate recovered from 7 percent mid-run to 55 percent.  Do not quote a run that is still going.
+- Treating the first answers workbook as the answers.  It held one answer of 81; the live Sheet
+  at revision 4 showed the same.  Check the answered count before reading a returned log.
+- Applying the new table rule to every file including the accepted `20. CPP`.  Its written half
+  was restored, and `align_tables.py` now warns that running it over a whole folder file
+  reflows the written half, which `phase5_summaries.py` does not.
+- Citing a value and its unit together in a source mark, such as "25 minutes".  The register
+  holds value and unit as separate fields, so the checker never matches.
+- Putting source marks inside Markdown table cells.  The escaped pipe breaks the page parsing.
 
 **Where it stands.**
 
-- Earlier chats in this effort predate this repository, so this file starts at
-  Phase 5.  The history is in `claude/engineering-sharepoint-index.md` and
+- Earlier chats in this effort predate this repository, so this file starts at Phase 5.  The
+  history is in `claude/engineering-sharepoint-index.md` and
   `claude/sharepoint-review-handover.md`.
-- Phase 5 is complete and pushed.  Each of the 35 new summaries is a draft until
-  Garrett accepts it, and none is accepted yet.
-- Garrett is answering questions 1 to 81.  Recording the answers, the overall
-  summary, and the merge of questions 82 to 93 all wait on the first round.
-- Unblocked and owned by this chat: a Phase 7 scan by hand and reading the 20 new
-  documents, the library item 25 entry on the updates list, the three batch-8
-  disagreements, the rule C8 date check, the check of the last synthesis
-  corrections, and preparing the register join.
-- The register join waits only on word from the Lit Review chat that record writing
-  has stopped.  Claude Code finished the library summary check, 62 of 250 with 57
-  passing, and the third chart reading, which closes L-3 as scoped and L-4.
-- Open for Garrett: the folder 09 report figures, 16,200 J paired with 145 rpm and
-  the inertia ratio, to go on the questions list after his first round; and whether
-  to split the seven summary files still above 1 MB.
+- **Garrett is completing the technical library review before this effort moves further**,
+  stated 1 January 2027.  This effort is parked in a clean state: everything committed and
+  pushed, nothing half-written.
+- Seven answers disagree with each other or with the record and are unresolved.  The sharpest
+  is question 18, keeping "Rated for up to 133 mph" in print where the only supporting analysis
+  omits wind load on the rotor, wind on the parked rotor is in nobody's scope, and the 2020
+  reports show members as drawn exceeding their limits by up to 5.2 times at 150 mph.
+- Six deliverables are approved and not started: questions to Siemens and Alxion, to Prime
+  Controls, and for patent counsel; the HE4.5 drawing error list for Realtime; an expanded
+  outside-source list; and drafts of the two missing Scopes of Work.
+- Unblocked and owned by this chat: the scan of what changed since 20 December and reading the
+  20 new documents, recording the answers into the contradictions and open items lists, the
+  library item 25 entry on the updates list, the three batch-8 disagreements, and the rule C8
+  date check.
+- The register join waits only on word from the Lit Review chat that record writing has stopped.
