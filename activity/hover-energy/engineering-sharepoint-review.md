@@ -186,3 +186,34 @@ updated: 2027-01-01
 - **Lesson.  Check that a report's own cross-references resolve before acting on them.**  The S-11
   report named a finding number that does not carry the claim the report attributes to it.  The
   report is now corrected to say so.
+- **Step 5 closed in both directions, 1 January 2027.**  The Lit Review chat fixed the ninth
+  leftover, accepted all four further points, and found a fifth of its own, 61 percent against its
+  own table's 62.  All of section 6 of `claude/library-synthesis-check.md` is now closed.  It also
+  checked the 12 percent figure and it stands: interpolating 0.290 at zero and 0.310 at 3.9 degrees
+  gives 0.3054 at 3 degrees, and 0.342 over 0.305 is 1.12.
+- **Two corrections came back to this chat, and both are taken.**
+  1. **The library count.**  The step 5 message said `LIBRARY_LIST.csv` holds "255 items: 250 read,
+     plus the five outside sources added on 1 January as items 251 to 255."  Wrong.  Counted here
+     from `hover-technical-library/register/*.jsonl`: **255 records, read coverage full on every
+     one**, confidence 236 high and 19 medium.  Items 251 to 255 were read the same day.  Corrected
+     at L-15.
+  2. **The induction-factor inference.**  The step 5 message argued that a corrected wake ratio above
+     1.0 implies a negative induction factor and therefore is not a wake measurement.  **The first
+     half does not hold.**  A ratio above 1.0 says the probe is not sampling a momentum-deficit
+     region; it says nothing about the rotor's induction, because that inference assumes the probe is
+     in the wake, which is the thing in doubt.  Taken.
+- **One half of their supporting argument does not hold either, and was sent back.**  They attribute
+  the high ratio partly to the probe sitting below the rotor mid-plane, at 1 m against 1.217 m, where
+  bypass flow accelerates.  **The probe is inside the swept height.**  `Hrotor` is 0.753 m in the
+  workbook, so with the mid-plane at 1.217 m the rotor spans 0.8405 to 1.5935 m, and the probe at
+  1.000 m sits 0.159 m above the lower edge, 21 percent of the span up from the bottom.  The 217 mm
+  offset therefore places the probe in the lower fifth of the swept band, not in bypass flow above or
+  below the rotor.  **The blockage half of their argument stands on its own** and is the stronger
+  half: in a closed section at 8 to 10 percent blockage the bypass accelerates and `uref`, measured
+  4.5 diameters upstream, understates the local approach speed, which inflates the ratio without any
+  statement about induction.
+- **The conclusion is unchanged and both chats reach it:** the wake measurement is not usable, and
+  the reason is the probe station together with the uncorrected blockage, not the vertical offset and
+  not anything about induction.
+- **Lesson.  Do not carry an inference one step further than the measurement supports.**  The ratio
+  was evidence about the probe, and it was written up as evidence about the rotor.
