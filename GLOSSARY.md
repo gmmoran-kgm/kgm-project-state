@@ -7,11 +7,18 @@ A glossary states what a term means.  It does not carry current values.  A rated
 power, a design solidity, or any other figure lives in the project file or the
 repository that owns it, where it is maintained and where its source is recorded.
 
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 ## AEP
 
 Annual energy production.
+
+## Agent skill
+
+A folder holding a `SKILL.md` file, which a coding agent loads as instructions when
+the work matches that file's description.  A skill supplies instructions only.  It
+does not change the model.  Claude Code, Codex, Cursor, and several other agents
+read the same format.
 
 ## BESS
 
@@ -88,6 +95,11 @@ KGM Consultants, LLC.  Garrett Moran's own engineering and consulting practice.
 One of the consulting board's project columns, each carrying an id such as
 `aevit-modal` and a display name such as "Aevit · Modal Power O&M".
 
+## MCP
+
+Model Context Protocol.  The interface through which an agent reaches a tool or data
+source running outside it, such as a connected application or a local server.
+
 ## MMS
 
 Microgrid Management System.  The supervisory, secondary control layer of a
@@ -121,6 +133,11 @@ grid.
 ## SGIA
 
 Standard generator interconnection agreement.
+
+## SKILL.md
+
+The markdown file at the root of an agent skill.  It carries the skill's name, the
+description that decides when the skill is used, and the instructions themselves.
 
 ## Solidity
 
