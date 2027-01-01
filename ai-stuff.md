@@ -28,7 +28,7 @@ Updated: 2026-12-28
   reaches this one through that project's handoff document.
 
 ## Current state
-Updated: 2026-12-28
+Updated: 2027-01-01
 
 - The use case catalog is complete and classified.  213 entries were reviewed one
   at a time: 134 kept, 79 declined.
@@ -45,8 +45,8 @@ Updated: 2026-12-28
   hash, and it carries a Project state section pointing at `kgm-project-state`.
 - `kgm-project-state` was created, committed, and pushed on 28 December 2026.  It
   holds the ground rules for state, the shared glossary, six project files, the
-  index generator, the freshness check, and the activity files.  One of the six
-  project files remains a stub awaiting its own project: Aevit.
+  index generator, the freshness check, and the activity files.  All six project
+  files are filled in, and none is a stub.
 - Local AI is not being pursued.  Only 18 of the 134 kept entries are genuinely
   local-viable.
 - The weekly AI landscape research task is ongoing and is run by Claude.  It will
@@ -138,6 +138,22 @@ Updated: 2026-12-28
 ## Decisions made and their dates
 Updated: 2027-01-01
 
+- 2027-01-01.  A session taking up an existing effort reads the newest section of
+  the activity file, then applies two mechanical tests.  A file holding one dated
+  section is the whole record.  A newest section whose first line declares it
+  non-substantive is a note on the record rather than the record, so the reader
+  descends to the newest substantive section and applies the corrections standing
+  above it.  Reading goes further only where the task turns on something the newest
+  section names without carrying.  Recorded in `AGENTS.md` under "Reading an
+  activity file", replacing the rule that a chat could read the top of the file and
+  stop there.  "Tried and not kept" is written per section and is never cumulative,
+  so the rejected approaches of an effort are found only by reading every section
+  that records any.
+- 2027-01-01.  A section recording only a correction, a verification, or an
+  administrative update says so in its first line, and a section that leaves an
+  earlier open item unrestated names the section that holds it rather than copying
+  it.  Both are in `AGENTS.md` under "What goes in the body".  The first is what the
+  reading rule's second test reads, so the reading rule depends on it.
 - 2027-01-01.  A section heading in an activity file carries the date the section
   was written, not the date of the work.  A section describing earlier work states
   the period in its first line.  Recorded in `AGENTS.md` under "What goes in the
@@ -254,7 +270,7 @@ Updated: 2027-01-01
   because a sync client watching `.git` can capture a file mid-write.
 
 ## Open questions
-Updated: 2026-12-31
+Updated: 2027-01-01
 
 - Entry 193, long-horizon tasks running unattended for hours, is the stated
   priority.  It depends on entry 201, verifying an agent's report against the
@@ -286,6 +302,15 @@ Updated: 2026-12-31
   `hover-vawt-aero`.
 - The 76 unattempted entries were never split into ready to try and never tried.
   That split is parked.
+- Whether the `@AGENTS.md` import on `kgm-project-state/CLAUDE.md` line 1 resolves
+  when that folder is attached to a claude.ai chat is unknown.  It was accepted as
+  non-blocking on 1 January 2027, because `KICKOFF.md` now names `AGENTS.md` in its
+  routing paragraph, so a session reaches the reading rule by deliberate reading
+  either way.
+- `AGENTS.md` and `KICKOFF.md` in `kgm-project-state` have no stated owner.  The
+  ground rules say who writes each project file and who writes `GLOSSARY.md`, and
+  say nothing about the repository's own governing files.  Commit history shows this
+  project writing both.
 
 ## Where the work lives
 Updated: 2026-12-28
@@ -335,8 +360,18 @@ Updated: 2026-12-28
   mailbox and are client work rather than a cross-project mechanism.
 
 ## What other projects need to know about this one
-Updated: 2026-12-28
+Updated: 2027-01-01
 
+- An activity file is read by the rule in `kgm-project-state/AGENTS.md` under
+  "Reading an activity file".  The newest section is the most recent writing and is
+  not always the most recent state, because a chat that only corrects the record
+  still writes a full dated section at the top.  "Tried and not kept" is written per
+  section and is never cumulative, so a session reading only the newest section can
+  conclude that nothing has been rejected when a great deal has.
+- When writing an activity section, a section recording only a correction, a
+  verification, or an administrative update says so in its first line, and a section
+  that leaves an earlier open item unrestated names the section that holds it.  Both
+  are in `AGENTS.md` under "What goes in the body".
 - Every repository on this machine is governed by `standing-instructions.md`.
   Where it and a repository's `AGENTS.md` disagree, `AGENTS.md` wins.
 - A rule change follows one order: edit the canonical copy, commit, deploy, then

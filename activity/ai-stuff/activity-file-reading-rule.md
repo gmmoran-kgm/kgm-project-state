@@ -63,6 +63,13 @@ updated: 2027-01-01
   Against the single-section `kelly-email-automation.md`, test 1 ended the read at
   that one section.  Neither session had `AGENTS.md` loaded for it, so both reached
   the reading rule through the routing clause added to `KICKOFF.md`.
+- Updated `ai-stuff.md` on finishing the effort, which is milestone 5, and because
+  the reading rule is a decision other projects need.  Two entries under "Decisions
+  made and their dates", two under "What other projects need to know about this
+  one", two open questions, and a correction to "Current state", which still said one
+  of the six project files was a stub awaiting the Aevit project when `aevit.md` has
+  been filled in since 31 December 2026.  `INDEX.md` was regenerated and came out
+  unchanged, because the newest section date in that file was already 2027-01-01.
 - Corrected the illustrative activity file example in `AGENTS.md`, which still
   carried this effort's pre-rename name, "Escalation protocol and cross-project
   state", in its front matter, its `chats:` list, and its section heading example,
@@ -103,9 +110,10 @@ updated: 2027-01-01
 
 **Where it stands.**
 
-- `AGENTS.md` and `KICKOFF.md` were committed at `a0f1208` and this file at
-  `af02fcc`, both pushed.  The example correction and this update to the section are
-  committed together after them and are not pushed.
+- The effort is carried by commits `a0f1208`, `af02fcc`, and `941681b`, plus the
+  commit holding this update and the `ai-stuff.md` entries.  What is pushed is read
+  from git rather than recorded here, because a line stating it goes stale at the
+  next push.
 - Both checks are unchanged from before the edits:  `check_activity.py` reports 48
   activity files with 0 problems, and `make_index.py --check` reports `INDEX.md`
   matching 6 project files.  No project file was touched.
@@ -126,4 +134,8 @@ updated: 2027-01-01
   because the routing paragraph now names `AGENTS.md` directly.
 - `AGENTS.md` and `KICKOFF.md` have no stated owner.  Commit history shows the AI
   Stuff project writing both, but the rule is unwritten.  Recorded in the review and
-  left alone.
+  now carried as an open question in `ai-stuff.md`;  no rule was written.
+- `ai-stuff.md` is current as of this effort and is 420 lines, well past the two
+  hundred line review trigger in `AGENTS.md`, which calls for reading the file for
+  logged progress rather than deleting anything still true.  That review has not been
+  done and is not part of this effort.
