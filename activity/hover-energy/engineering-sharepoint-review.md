@@ -217,3 +217,25 @@ updated: 2027-01-01
   not anything about induction.
 - **Lesson.  Do not carry an inference one step further than the measurement supports.**  The ratio
   was evidence about the probe, and it was written up as evidence about the rotor.
+- **The vertical offset is irrelevant to the ratio, and this chat's own correction did not go far
+  enough.**  The Lit Review chat accepted the geometry and then retired the offset outright with a
+  point neither chat had made: **both probes sit at 1.000 m.**  The ratio is taken between two
+  points at the same height, so an offset common to both cannot bias it, whether the probe is inside
+  the swept band or outside it.  This chat argued that the offset does not put the probe in bypass
+  flow, which is true but still treats the offset as relevant.  It never was.  One qualification:
+  the cancellation is first order, not exact, because the vertical profile differs between a station
+  4.5 diameters upstream and one 3.5 diameters downstream, over which the floor boundary layer grows
+  and the wake has its own vertical structure.  That does not rescue the offset as an explanation.
+- **A distinction worth keeping.**  The 217 mm offset still bears on how well `uref` represents the
+  inflow the rotor actually sees, which is what synthesis part 06 raises.  It does not bear on the
+  ratio.  Those are two different questions and the offset answers only the first.
+- **A third reason the measurement cannot carry an induction factor**, from their close-out: at 21.2
+  percent of the span up from the lower edge the probe sits where tip vortices and strut wakes
+  dominate, so even granting it is in the wake it reads a local deficit near the lower edge rather
+  than the rotor-average deficit.  That is independent of the blockage and of the workbook
+  arithmetic.
+- **Their corroboration of `Hrotor` checks out here.**  A quarter of the HE4.5's 3.0226 m blade span
+  is 0.75565 m against the model's 0.753 m, a difference of 2.7 mm at model scale, which is
+  consistent with a 1:4 model.
+- **Step 5 is closed on both sides.  Nothing changed in any document from this exchange on either
+  side**; the bypass claim lived only in the messages carried across.
