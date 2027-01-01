@@ -200,10 +200,49 @@ the period the work covered.  A writing date is always knowable and never become
 wrong, while a work date in a heading cannot carry a range and cannot be recovered
 once the session that did the work is old.  The distinction is not cosmetic: the
 Garrett Gazette rename of 25 December 2026 was recorded under a 28 December
-heading, and another project read the heading as the date of the rename.
+heading, and another project read the heading as the date of the rename.  Where a
+section records only a correction, a verification, or an administrative update
+rather than work on the effort, its first line says so in the same place, as
+"Corrections only" and "Verification only" already do.  That line is what a later
+chat reads to tell a note on the record from the record itself.
 
-The newest section is by definition the current state, so a chat picking an effort
-up reads the top of the file and can stop there.
+Where an open item recorded in an earlier section is still open and this section
+does not restate it, name the section that holds it.  A reference, not a copy:
+restating history in every later section is what makes a file stop being read.
+
+### Reading an activity file
+
+The newest section records the most recent writing, which is not always the most
+recent state of the effort.  A chat that only corrects or verifies the record still
+writes a full dated section at the top, because no chat edits another chat's
+section.  The top of the file can therefore be a footnote to something further down.
+
+Read the newest section first.  Then apply two tests, in order.  Both are answered by
+text already on the screen, which is what keeps them cheap.
+
+1.  Count the dated sections.  One section is the whole record.  Read it and stop.
+2.  Read the newest section's first line.  Where it declares the section
+    non-substantive, that section is a note on the record rather than the record.
+    Read down to the newest substantive section, treat that as the state of the
+    effort, and apply the corrections standing above it.
+
+Where neither test sends the reader further, the newest section is the state of the
+effort and reading stops there.
+
+Read further, and only as far as the work requires, where the task in hand turns on
+something the newest section names without carrying:  the reason behind a decision,
+an approach already rejected, which artifact is the document of truth, a verification
+result and its date, a dependency on another project, or an open item referred to
+without being restated.  "Where it stands" is the line to follow, because an open
+item survives there across sections until it closes.  "Tried and not kept" is written
+per section and is never cumulative, so the rejected approaches of an effort are
+found only by reading every section that records any.
+
+A section is history, not standing instruction.  A decision, a revision, or a figure
+recorded in one was current when it was written, and is not current merely because it
+is written down.  Where two sections disagree, the later governs.  Where a section
+disagrees with the artifact it describes, the artifact governs, and the disagreement
+is reported.
 
 ### How a chat is labeled
 
@@ -312,6 +351,11 @@ None of these checks can tell whether a project file is true.  Only reading it c
   put a false statement into `KICKOFF.md` for two days.  The script now falls back
   to the repository's own name beside this one, so a chat session does report on
   whatever is mounted.
+- 1 January 2027.  The newest section of an activity file is not always the state of
+  the effort.  The worked example's newest section read "Corrections only.  This chat
+  did no new work on the effort", and its "Tried and not kept" read "Nothing", above
+  thirteen rejected approaches and four open items recorded in the sections below it.
+  The rule then in force said a chat could read the top and stop there.
 
 ## Committing
 

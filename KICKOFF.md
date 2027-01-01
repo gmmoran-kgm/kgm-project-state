@@ -7,8 +7,9 @@ you are being asked to do, and how to finish.
 **Which task is this?**  If you were asked to fill in this project's state file,
 read down to "What you may read, and what you may write", then work through "What
 your project is being asked to do".  If you were asked to work on a named effort,
-read "Project files and activity files", then "The two messages" at the end.  If
-you were told neither, ask which it is before writing anything.
+read "Project files and activity files" here, then "Activity files" in `AGENTS.md`,
+which carries the format and the reading rule, then "The two messages" at the end.
+If you were told neither, ask which it is before writing anything.
 
 ## 1.  What this repository is
 
@@ -66,9 +67,11 @@ When to use which:
   `AGENTS.md`, and create the activity file.  Where that slug already exists, open
   that file rather than creating a second one.
 - **Picking up an effort in a fresh chat.**  This is the main use, because a fresh
-  chat is started for each work session.  Read the top section of the effort's
-  activity file and you have the current state, including what has already been
-  tried and rejected.
+  chat is started for each work session.  Read the effort's activity file by the rule
+  in `AGENTS.md` under "Reading an activity file".  The newest section is the most
+  recent writing, which is not always the most recent state, and rejected approaches
+  are recorded per section rather than cumulatively, so that rule is what says when to
+  read further and how far.
 - **Ending a chat.**  Add a section to the activity file: what was done, what was
   tried and not kept, and where it stands.  Newest first.  Never edit another
   chat's section.
@@ -245,8 +248,9 @@ that they cannot drift from the file they point at.
     deletion permission for that folder.  Read KICKOFF.md in it.
 
     This chat's work effort is "<effort name>".  Look in activity/<project-slug>/
-    for a file matching that effort.  If one exists, read its top section and
-    continue from there.  If none exists, create one by the rule in AGENTS.md.
+    for a file matching that effort.  If one exists, read it by the rule in
+    AGENTS.md under "Reading an activity file", and continue from there.  If none
+    exists, create one by the rule in AGENTS.md.
 
     At the end of this chat, add this chat's own section to that file.
 
