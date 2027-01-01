@@ -92,3 +92,33 @@ updated: 2027-01-01
 - What remains unblocked and owned by this chat: folding the answer map into section 8 of the
   contradictions list, and merging questions 82 to 93, open item E1.
 - The register join waits only on word from the Lit Review chat that record writing has stopped.
+- **Batch 9 read and checked, 1 January 2027.**  The revised CPP workbook is item 1770, lifecycle
+  current on Garrett's confirmation, superseding item 1389.  The register now holds 1,769 records
+  and 48,186 findings, with 0 failures.  `scripts/phase3_work.py` now matches the CPP workbook by
+  prefix rather than by the first filename, so every revision is exempt from row-by-row reading.
+- **A defect in CPP's revision, found in the cells and confirmed against the email.**  William Lin
+  confirmed on 4 December 2026 that a factor of 2^0.5 was needed on u2.  Sheets 3 through 9 of the
+  revision apply it to the differential pressure and then take the square root, which raises the
+  velocity by 2^0.25, 1.1892, not 1.4142.  The revised velocities are still a factor of 1.189 short
+  of the fix CPP itself confirmed, and page 21 of report D02 carries the same shortfall.  The
+  conversion also reads no density term although the density column sits in the same row.
+- **The defect does not reach the performance numbers.**  `uref` is a logged value from CPP's
+  acquisition system, not computed in the workbook, so the power coefficient and tip speed ratio
+  columns never pass through the defective chain.  The power coefficient is identical in both
+  versions to the last digit.  That is why the item could be closed safely.
+- **Garrett's decision, 1 January 2027: stop chasing the correction and record it.**  The downstream
+  probe sits 3.5 rotor diameters behind the rotor and 217 mm below its mid-plane, so the measurement
+  is unusable whatever the arithmetic.  Recorded in section 5C of the updates list with two checks
+  to run on any further CPP tunnel data.  Claude agreed, on stronger grounds than the probe distance
+  alone: applying the confirmed correction drives U2/Uref above 1.0, which implies a negative
+  induction factor and is therefore not a wake measurement at all.
+- **Lesson.  An earlier reply framed the absence of a blockage correction as a suspicious omission.
+  That was wrong.**  CPP's stated position, recorded in `logs/head_cpp_v2.md`, is that the tunnel
+  roof is designed to tolerate blockage up to about 10 percent, and the Lit Review chat has already
+  tested a blockage correction against pre-registered criteria and found that it worsened the
+  solver's over-prediction.  Check the project documents for an existing position before proposing
+  that a vendor be asked about it.
+- **Carried to the Lit Review chat:** the 0.9 to 1.0 wake ratio stands as a verified anchor in
+  section 10 of `claude/lit-review-handover.md` and in synthesis part 06, with induction-factor
+  inferences drawn from it.  It rests on the under-corrected formula and needs marking unusable.
+  That chat owns those documents; this one may not edit them.
