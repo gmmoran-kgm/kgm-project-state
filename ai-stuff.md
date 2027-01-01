@@ -311,6 +311,17 @@ Updated: 2027-01-01
   ground rules say who writes each project file and who writes `GLOSSARY.md`, and
   say nothing about the repository's own governing files.  Commit history shows this
   project writing both.
+- This file is over four hundred lines, well past the two hundred line review trigger
+  in `AGENTS.md`, and the review that trigger calls for has not been run.  The
+  trigger calls for reading the file for logged progress, not for deleting anything
+  still true, and the test applied to every line is whether another project would
+  need to know it.  There is evidence the file is not read end to end:  a 2026-12-28
+  line stating that one of the six project files was a stub awaiting the Aevit
+  project survived until 1 January 2027, four days after `aevit.md` was filled in,
+  and was corrected only because a separate effort happened to read that section.
+  Recommended, not decided, that the review run as its own effort rather than inside
+  another, because it is a read of the whole file against that test and should not
+  ride on the tail of unrelated work.
 
 ## Where the work lives
 Updated: 2026-12-28

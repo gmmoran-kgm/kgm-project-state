@@ -135,7 +135,8 @@ updated: 2027-01-01
 - `AGENTS.md` and `KICKOFF.md` have no stated owner.  Commit history shows the AI
   Stuff project writing both, but the rule is unwritten.  Recorded in the review and
   now carried as an open question in `ai-stuff.md`;  no rule was written.
-- `ai-stuff.md` is current as of this effort and is 420 lines, well past the two
-  hundred line review trigger in `AGENTS.md`, which calls for reading the file for
-  logged progress rather than deleting anything still true.  That review has not been
-  done and is not part of this effort.
+- `ai-stuff.md` is current as of this effort and is over four hundred lines, well
+  past the two hundred line review trigger in `AGENTS.md`.  That review has not been
+  run and is not part of this effort.  It is carried as an open question in
+  `ai-stuff.md`, with a recommendation, not a decision, that it run as its own
+  effort.
