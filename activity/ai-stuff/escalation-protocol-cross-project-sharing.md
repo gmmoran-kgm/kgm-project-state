@@ -2,10 +2,34 @@
 project: AI Stuff
 effort: Escalation protocol and cross-project state
 chats: [standing instruction rules and the cross-project design, escalation protocol and cross-project state]
-updated: 2026-12-31
+updated: 2027-01-01
 ---
 
 # Escalation protocol and cross-project state
+
+## 2027-01-01, date convention and ai-stuff.md status corrected
+
+Corrections only.  This chat did no new work on the effort.
+
+**Done.**
+
+- Recorded that two statements in the section below have been overtaken by later
+  work, rather than editing that section.
+
+**Tried and not kept.**
+
+- Nothing.
+
+**Where it stands.**
+
+- Every date written in this repository is UTC.  That is a ground rule in
+  `AGENTS.md` and a dated decision in `ai-stuff.md` on 2027-01-01.  A session
+  working in Mountain time therefore writes the next day's date after 5 pm, which
+  is accepted.  The statement below that the convention is unstated no longer
+  holds.
+- `ai-stuff.md` is current.  Its newest section date is 2027-01-01, and
+  `tools/check_freshness.py` reports zero commits after that date in both
+  repositories it names.  The statement below that it is behind no longer holds.
 
 ## 2026-12-31, KICKOFF and freshness check follow-on
 
