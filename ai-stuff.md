@@ -136,8 +136,14 @@ Updated: 2026-12-28
   the copy that runs.
 
 ## Decisions made and their dates
-Updated: 2026-12-28
+Updated: 2026-12-31
 
+- 2026-12-31.  Obsidian is tabled.  Evaluated for the Hover Engineering
+  SharePoint indexing effort and rejected there: it is a viewer rather than an
+  indexer, a vault over SharePoint-synced files cuts against keeping
+  `C:\github` outside sync clients, and vault summaries of company documents
+  sit outside the system of record.  Deferred rather than rejected for the
+  genealogy vault, where revisiting it later costs nothing.
 - 2026-12-28.  A terms check is added beside the index generator and the freshness
   check, because nothing else detects a cross-project term and ten of them went
   unnoticed for a month.  It reports and never gates.
