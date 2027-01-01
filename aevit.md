@@ -33,10 +33,13 @@ Updated: 2026-12-31
 
 Modal Power portfolio operations and maintenance:
 
-- Nineteen solar photovoltaic projects totaling approximately 1,673 MWdc.  How
-  many of them are operating is disputed and is recorded under Open questions.
-  The owner intends to award the portfolio to a single contractor.  The incumbent
-  contractor is ACT Power Services.
+- Nineteen solar photovoltaic projects totaling approximately 1,673 MWdc, all
+  nineteen operating.  Limewood, Rio Lago, and Old Hayneville achieved commercial
+  operation in the fourth quarter of 2026, which is why earlier records said
+  sixteen.  Read on 31 December 2026 from the term sheet issued on 22 December
+  2026, at item 1(d) and in the nineteen per-project status entries in Schedule 1,
+  which carry no other status value.  The owner intends to award the portfolio to
+  a single contractor.  The incumbent contractor is ACT Power Services.
 - The best and final offer package was issued to the shortlisted bidders on
   22 December 2026.  Gill Howard-Larsen's email of that date names ACT Power
   Services, NovaSource, QE Solar, and RES as the recipients.  QE Solar was not on
@@ -212,12 +215,6 @@ Updated: 2026-12-28
 ## Open questions
 Updated: 2026-12-31
 
-- How many of the nineteen Modal projects are operating.  This file's Current
-  state and Section 6.1 of the 19 December 2026 knowledge transfer document both
-  recorded sixteen.  The term sheet issued to bidders on 22 December 2026 states
-  at item 1(d) that all nineteen are operating, while also naming Limewood, Rio
-  Lago, and Old Hayneville as reaching commercial operation in the fourth quarter
-  of 2026.  Neither source has been checked against the portfolio.
 - Four defects went to bidders in the Modal package and are not resolved.  Item
   37, Section 7.01, was not changed to the Limewood guarantee wording that Gill
   Howard-Larsen asked for, although the comment was removed.  Item 31(ix) still
@@ -265,12 +262,13 @@ Updated: 2026-12-31
   bond, disclosure of evaluation criteria, performance security minimums, a
   foreign entity of concern standard, and a Level-3 Primavera P6 schedule
   requirement were all raised and never resolved.
-- No Tres Rios award is recorded, and the owner questions raised by the
-  evaluation matrix are not recorded as answered.  Three counts are on record:
-  six in the chat reply that closed the evaluation, eight in Section 5.4 of the
-  19 December 2026 knowledge transfer document, and eleven on the workbook's Open
-  Questions tab.  The workbook has not been opened to check, because only this
-  repository is attached to a chat session.
+- No Tres Rios award is recorded, and the eleven owner questions on the
+  evaluation matrix are not recorded as answered.  The workbook's Open Questions
+  tab carries them as A1 to A11 under "For Owner / OE decision", beside twelve
+  clarifications to request from MasTec and fifteen from SYMX.  Counted on
+  31 December 2026.  Section 5.4 of the 19 December 2026 knowledge transfer
+  document rendered the owner questions as eight, which is incomplete, and an
+  earlier chat reply gave six.
 - Whether a Tres Rios restudy is required, and who performs it.  Nestor Castillo
   judged it close to a certainty, because the 30 percent design modeled the
   battery side with Tesla units.  Two quotes are wanted, and ICF was not
@@ -280,7 +278,7 @@ Updated: 2026-12-31
   by hand.
 
 ## Where the work lives
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 - The project has no repository.  The front matter repositories list is empty, so
   `tools/check_freshness.py` has nothing to check and the section dates are the
@@ -291,12 +289,18 @@ Updated: 2026-12-28
   `00-Project Management\Technical Document Register`, and markdown extracts of
   PDF files are in the `_Extracts` subfolder.
 - Modal working files sit under
-  `C:\Users\garre\OneDrive\Documents\4_Aevit Solutions\202609_ModalO&M\document_updates\`.
-  Numbered folders 1 to 11 hold the earlier rounds and
-  `12_dec22_final_updated_versions` holds the files issued to bidders on
-  22 December 2026.  That arrangement supersedes the `4_updated_versions` and
-  `5_check_tracker` structure described in the knowledge transfer document, and the
-  current location of the check tracker is not recorded.
+  `C:\Users\garre\OneDrive\Documents\4_Aevit Solutions\202609_ModalO&M\document_updates\`
+  in twelve numbered folders.  Folders 1 to 5 are the original scheme:
+  `1_current_versions`, `2_Mark_warranty`, `3_Gill_Tomas_comments`,
+  `4_updated_versions`, and `5_check_tracker`.  Folders 6 to 12 are alternating
+  feedback and updated-version rounds, ending at
+  `12_dec22_final_updated_versions`, which holds the files issued to bidders on
+  22 December 2026.  Listed on 31 December 2026.
+- The check tracker is `20261219_ModalPower_OM_Check_Tracker_v7.xlsx` in
+  `5_check_tracker`, with versions 1, 2, 3, 4, and 6 in its `older_versions`
+  subfolder.  Version 7 is the current file, so no version later than the one the
+  knowledge transfer recorded was produced.
+- The Tres Rios evaluation matrix is `20261113-TresRios_EPC_Evaluation_Matrix.xlsx`, under `202607_TresRios\1_Aevit_Google_Drive\Tres Rios Solar+BESS\23-Tres Rios\WP\EPC RFP\Bids\`, beside the earlier matrix of 7 October 2026.
 - `activity/aevit/modal-power-om-rfp.md` in this repository records how the best
   and final offer package was built between 18 and 22 December 2026, including the
   approaches that were tried and set aside.
