@@ -2,10 +2,64 @@
 project: AI Stuff
 effort: Escalation protocol and cross-project state
 chats: [Chat 1 - escalation protocol and cross-project state]
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 
 # Escalation protocol and cross-project state
+
+## 2026-12-31, Chat 1 continued
+
+The same chat, carried on across 28, 30, and 31 December after the section below
+was closed.  Not a second chat, so the `chats:` list is unchanged.
+
+**Done.**
+
+- Renamed this file to `escalation-protocol-cross-project-sharing.md` with
+  `git mv`, and loosened the slug rule from three or four words to three to five,
+  so the worked example no longer broke the rule it illustrates.
+- Added the two paste messages and a one-sentence version to `KICKOFF.md`,
+  retitled it "Working in kgm-project-state" since it now covers two jobs, and
+  gave it a routing paragraph so a chat told only to read it can tell which task
+  it has.
+- Corrected the stub count in `ai-stuff.md` after a report from the Hover Energy
+  project, which does not write that file.
+- Covered the full-mount case in `KICKOFF.md`: a project that owns repositories
+  under `C:\github` may mount the whole tree, a project that owns none may not,
+  and four consequences follow.
+- Corrected that bullet the next day after a report from a Northern Lights
+  session, and recorded the cause as a dated trap in `AGENTS.md`.
+- Changed `tools/check_freshness.py` to look for each repository by its own name
+  beside this one where the recorded path does not resolve, so a chat session
+  reports on whatever is mounted and prints the path it actually used.
+  `AGENTS.md` and `KICKOFF.md` changed in the same commit.
+- Identified that `kgm-agent-rules/.gitattributes` pinned `*.md` to LF but not
+  `*.template`, which Garrett then fixed.
+
+**Tried and not kept.**
+
+- Claiming the freshness check works under a full mount.  Written on 30 December
+  and reversed on 31 December.  The 28 December output was misdiagnosed as the
+  repositories being unreachable, when the cause was that a chat session reaches
+  the same folders at a different spelling.  Mounting more never helped.
+- Leaving the freshness check's prose alone, and dropping the step from
+  `KICKOFF.md` altogether.  Both were offered; fixing the script was taken
+  instead, because it was the only option that lets a project session see whether
+  its file is behind.
+
+**Where it stands.**
+
+- No project file is a stub.  All six are filled in.
+- The freshness check has run from Windows, where every repository resolves, and
+  from a chat session, where the mounted ones resolve through the fallback.
+- `KICKOFF.md` covers both mount cases and routes by task.
+- `ai-stuff.md` is behind by the check's own measure: its newest section date is
+  28 December, and both repositories it names have moved since.
+- Whether a section date is local or UTC is still unstated.  The check prints UTC
+  commit dates against local section dates, so after 5 pm Mountain it can show
+  tomorrow's date against today's work.
+- Four items remain out of scope and are recorded in `ai-stuff.md`: the two
+  escalation edits, the hook session, where subagent definitions live, and
+  `settings.json` being unversioned.
 
 ## 2026-12-28, Chat 1
 
