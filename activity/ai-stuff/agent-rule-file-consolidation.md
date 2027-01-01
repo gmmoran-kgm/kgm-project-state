@@ -1,7 +1,7 @@
 ---
 project: AI Stuff
 effort: Agent rule file consolidation
-chats: [Chat 1 - AI experiments]
+chats: [Chat 1 - AI experiments, Chat 2 - machine-level CLAUDE.md]
 updated: 2026-12-31
 ---
 
@@ -88,3 +88,87 @@ then built on.
   `settings.json`, the permission lists, hooks, configured MCP servers, output
   styles, and the skills' full text.  A chat session cannot read that folder, so it
   has to come from Claude Code reporting on itself.
+
+## 2026-12-22, Chat 2
+
+Work ran 22 December 2026 and is complete.  This section was written on
+31 December, after `kgm-project-state` existed.  It predates the 26 to 27 December
+work recorded above, and is placed below it because sections run newest first.
+
+**Done.**
+
+- Confirmed that the claude.ai account-wide Instructions field, reached at Settings
+  then Your Claude, does not reach the Claude Code command line interface.  The
+  Claude Code documentation lists four instruction scopes, being managed policy,
+  user at `~/.claude/CLAUDE.md`, project, and local, plus auto memory.  No
+  claude.ai account setting appears among them.  A feature request against the
+  Claude Code repository states the same for cloud sessions.  The two
+  configurations never load together, so there is no duplication and nothing to
+  remove from the claude.ai side.
+- Drafted a machine-level instruction file of 117 lines, carrying the account-wide
+  Instructions text re-scoped for a coding surface, alongside two path-scoped rules
+  files for prose and for workbooks.
+- Cut that draft to 31 content lines after Garrett asked whether it was adding real
+  value.  The two rules files were dropped at the same point, neither having been
+  installed.
+- Scanned all six repositories under `C:\github` and found a consistent structure
+  already in place: every repository carries an `AGENTS.md` of 3.2 KB to 32 KB plus
+  a `CLAUDE.md` of 150 to 487 bytes, the latter opening with an `@AGENTS.md` import
+  and then a short Claude Code specific section.  Token accounting confirmed the
+  import does not double-load.
+- Cut the draft a second time on that evidence, to 25 content lines and 1,503
+  bytes, and installed it at `C:\Users\garre\.claude\CLAUDE.md`.  It carries
+  pushback and proposal review, a session-start check for uncommitted and unpushed
+  work, question-first before making changes, and an instruction to ask for the
+  constraints when working in a directory that has no `AGENTS.md`.  It opens by
+  stating that `AGENTS.md` is authoritative and that nothing at machine level
+  restates a repository rule.
+- Confirmed installation with `/context all`, which reported the file under Memory
+  files at 561 tokens, and later reported the repository layer as well, being
+  `CLAUDE.md` at 97 tokens and `AGENTS.md` at 2.6 KB in
+  `hover-controls-scenario-db`.
+
+**Tried and not kept.**
+
+- Two drafted rules that contradicted rules already in the repositories.  "Never
+  write project work into a synced folder" is wrong for `hover-engineering-index`,
+  whose purpose is indexing a SharePoint-synced tree, and for `hover-vawt-aero`,
+  whose run outputs belong in the SharePoint results folders.  "When a file needs a
+  dated name, the convention is date, version, descriptor" is forbidden outright in
+  `hover-vawt-aero`, which gives `20261203_v18_19_Vortex_model.py` as the example
+  not to create.  Both were removed.
+- Justifying the trim partly on context cost.  The installed file measured 561
+  tokens, which is 0.86 percent of the 64.9 KB then loaded and 0.14 percent of the
+  400 KB window, against 35.5 KB for MCP tools, MCP server instructions, and skills
+  combined.  The adherence argument for a short instruction file survived; the
+  token-cost argument did not.
+- Copying `hover-digital-twin/AGENTS.md` into the other five repositories, so that
+  they would carry its accumulated lessons.  Raised as a question and declined.  Of
+  its 585 lines roughly 40 to 60 are general and the remainder is specific to a
+  rooftop screening tool, and its commit discipline contradicts the database
+  discipline in `hover-controls-scenario-db` and the Excel recalculation discipline
+  in `hover-performance-workbook`.
+- Propagating prose conventions to all six `AGENTS.md` files.  Suggested, then
+  withdrawn after all six were read: the two repositories that produce documents
+  already carry them, and the other four produce code, workbooks, and a database.
+- The claim that the filename rule in `hover-vawt-aero` was ambiguous.  On
+  re-reading, its Versioning section supplies the other half of the rule, so the
+  ambiguity was not there.  Withdrawn.
+
+**Where it stands.**
+
+- Complete.  The machine-level file is installed and no repository file was
+  changed.
+- Decision: no version numbers or dates in the filenames of files tracked in a
+  repository, because the git repository holds one document of truth and the
+  version lives in the tag.
+- Decision: the repository instruction files are left as they are.
+- Decision: repository instruction files are revisited only after a real failure in
+  a first Claude Code session in the repository concerned, rather than on a reading
+  of them.
+- The finding that explains the later effort: as of 22 December, five of the six
+  repositories had never run Claude Code or Codex.  Only `hover-digital-twin` had,
+  which is why its `AGENTS.md` was an order of magnitude larger than any other.
+  The five thin files had been written in anticipation rather than from experience,
+  so there was no common ancestor from which copies could have drifted.  That is
+  the condition the 26 to 27 December review then measured directly.
