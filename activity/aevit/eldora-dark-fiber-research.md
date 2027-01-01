@@ -24,16 +24,37 @@ updated: 2026-12-31
   latency and asymmetry limits that protection schemes impose.
 - Built the FiberLight company profile, and a list of other dark fiber providers
   to approach for estimates.
-- Established the route from the dataroom.  Existing circuit 3124 runs 19.31
-  miles between CenterPoint Energy's Hillje Substation and STP Substation.  The
-  Hickl Road switchyard cuts in 12.81 miles from Hillje, creating circuit 3138 at
-  12.81 miles to Hillje and circuit 3124 at 6.89 miles to STP.
-- Resolved the coordinates of all three terminals on 15 December.  Hillje at
-  29.0273 N, 96.2354 W.  Hickl Road 3140 bay at 28.880926 N, 96.114628 W, and
-  3124 bay at 28.880651 N, 96.114627 W.  STP at 28.8019 N, 96.0510 W.  Taken
-  from the 2 October 2026 PLS-CADD model and the project Power Lines GIS layer,
-  cross-checked against the Facility Study segment lengths and agreeing within a
-  quarter mile on every segment.
+- Established the route from the dataroom.  The Facility Study states that the
+  existing circuit 3124 runs 19.31 miles between CenterPoint Energy's Hillje
+  Substation and STP Substation.  SGIA Exhibit C states that the Hickl Road
+  switchyard cuts in at structure 7-4, creating circuit 3138 at approximately
+  12.81 miles to Hillje and circuit 3124 at approximately 6.89 miles to STP.
+- Those two segments sum to 19.70 miles, which is 0.39 miles longer than the
+  19.31 mile figure for the line before the cut-in.  The difference is accounted
+  for by the cut-in, which lengthens the route.  SGIA Exhibit C puts the cut-in
+  from structure 7-4 to the new switchyard at approximately 0.2 miles, and the
+  Facility Study states that each transmission line extension is approximately
+  0.2 miles in length.  Two extensions at 0.2 miles add 0.4 miles, against the
+  0.39 miles observed.  Every length in both sources is stated as approximate, so
+  the reconciliation is consistent rather than exact.
+- The cost benchmark below uses 19.70 miles, the sum of the two post-cut-in
+  segments, because a communications path would follow the route as built after
+  the cut-in rather than the 19.31 mile route it replaces.
+- Resolved the coordinates of all three terminals on 15 December.  Each figure
+  below is quoted to the precision its source supports, and the sources differ.
+- Hickl Road 3140 bay at 28.880926 N, 96.114628 W, and 3124 bay at 28.880651 N,
+  96.114627 W, from the 2 October 2026 PLS-CADD model.  Six decimal places,
+  roughly 0.1 m, is the design model's own precision.  These are model positions
+  and are not field verified.
+- Hillje at 29.027 N, 96.235 W, and STP at 28.802 N, 96.051 W, from the project
+  Power Lines GIS layer.  Three decimal places, roughly 100 m, is the precision
+  that layer supports.  The layer locates the two substations to within roughly
+  100 to 300 m, and the STP terminal falls within 110 m of the structure the
+  PLS-CADD model labels STP BAY.
+- The GIS layer was cross-checked against the Facility Study segment lengths and
+  agrees within a quarter mile on every segment.  That quarter mile bounds the
+  route length rather than the terminal positions, and is a looser figure than
+  the coordinate precision stated above.
 - Confirmed from the Facility Study that the scheme to be upgraded at Hillje and
   STP is a communication assisted tripping scheme, which is pilot protection and
   not line current differential.
