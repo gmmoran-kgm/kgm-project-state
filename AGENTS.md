@@ -156,8 +156,8 @@ each work session and one effort spans many chats.
 
     ---
     project: AI Stuff
-    effort: Escalation protocol and cross-project state
-    chats: [escalation protocol and cross-project state]
+    effort: <Effort name>
+    chats: [<what this chat contributed>]
     updated: 2026-12-28
     ---
 
@@ -179,7 +179,7 @@ One section per chat, newest first, directly under the front matter.  A chat add
 its own section and never edits another chat's.  Each section is headed with its
 date and a label naming what that chat contributed, and answers three things:
 
-    ## 2026-12-28, escalation protocol and cross-project state
+    ## 2026-12-28, <what this chat contributed>
 
     **Done.**
 

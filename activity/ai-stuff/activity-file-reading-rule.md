@@ -52,8 +52,24 @@ updated: 2027-01-01
 - Reduced all three `KICKOFF.md` copies to pointers at the named subsection, and
   added `AGENTS.md` to the effort continuation routing.
 - Committed as `a0f1208`, two files, `AGENTS.md` and `KICKOFF.md`.  Not pushed.
-- Recorded the review, its findings, and six decisions as
+- Recorded the review, its findings, and the decisions as
   `claude/activity-file-reading-review.md` in the AI Stuff project.
+- Ran the two reader-dependent acceptance criteria as fresh sessions holding none of
+  the reviewing chat's context, each given only the corrected paste message.  Both
+  passed.  Against `escalation-protocol-cross-project-sharing.md` the session applied
+  test 2 to the "Corrections only" first line, took the 2026-12-31 section as the
+  state of the effort with the corrections above it applied, and reported the four
+  out-of-scope open items and thirteen rejected approaches rather than "Nothing".
+  Against the single-section `kelly-email-automation.md`, test 1 ended the read at
+  that one section.  Neither session had `AGENTS.md` loaded for it, so both reached
+  the reading rule through the routing clause added to `KICKOFF.md`.
+- Corrected the illustrative activity file example in `AGENTS.md`, which still
+  carried this effort's pre-rename name, "Escalation protocol and cross-project
+  state", in its front matter, its `chats:` list, and its section heading example,
+  while the real file has read "sharing" since the rename of 31 December 2026.  The
+  example sits immediately above the slug rule warning that a session deriving one
+  name from the other lands on a name that does not exist and starts a second file
+  for an effort that already has one.  The reader test found it.
 
 **Tried and not kept.**
 
@@ -80,11 +96,16 @@ updated: 2027-01-01
 - Retrofitting the existing activity files.  `consulting-board-sweep-ownership.md`
   carries no declaration and is therefore read in full under the new rule, which is
   the correct outcome rather than a defect.
+- Correcting the stale example to the current effort name.  Offered and not taken.
+  Renaming an effort is one `git mv`, so a named example drifts again at the next
+  rename.  The named effort was replaced with placeholders in the style of the
+  `<project-slug>` and `<effort-slug>` line directly above it, which cannot drift.
 
 **Where it stands.**
 
-- `AGENTS.md` and `KICKOFF.md` are committed at `a0f1208` and not pushed.  Garrett
-  pushes.
+- `AGENTS.md` and `KICKOFF.md` were committed at `a0f1208` and this file at
+  `af02fcc`, both pushed.  The example correction and this update to the section are
+  committed together after them and are not pushed.
 - Both checks are unchanged from before the edits:  `check_activity.py` reports 48
   activity files with 0 problems, and `make_index.py --check` reports `INDEX.md`
   matching 6 project files.  No project file was touched.
@@ -93,11 +114,13 @@ updated: 2027-01-01
   stop there" survives inside the 1 January 2027 trap entry as a record of the
   superseded rule.  That is intended, and the criterion was written before the trap
   entry was.
-- The two reader-dependent acceptance criteria have not been run.  They need a fresh
-  chat given only the corrected paste message:  pointed at
-  `escalation-protocol-cross-project-sharing.md` it should report the four
-  out-of-scope open items and should not report that nothing has been rejected, and
-  pointed at a single-section file it should read nothing else.
+- Every acceptance criterion has now been run.  Criteria 2, 3, 4, and 5 pass.
+  Criterion 1 passes in `KICKOFF.md` and fails in `AGENTS.md` as recorded above.
+  Criterion 6 passes in substance:  the session reading the single-section file
+  stopped at that one section and asked for no historical review, but it also read
+  the headings of `mail-automation-version-control.md` to confirm a different effort
+  and three short ranges of `home-lab.md`, both of which the rules invite and the
+  criterion's wording did not anticipate.
 - Whether the `@AGENTS.md` import on `CLAUDE.md` line 1 resolves when this folder is
   attached to a claude.ai chat is still unknown.  It was accepted as non-blocking,
   because the routing paragraph now names `AGENTS.md` directly.
