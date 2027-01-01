@@ -373,8 +373,11 @@ Updated: 2027-01-01
   usually sent from Outlook.  Granola holds the meeting notes under
   `garrett.moran@kgmconsultants.com`.  Aevit and KGM Consultants do not use Slack.
 - This project's claude.ai memory holds `index.md`, `preferences.md`,
-  `areas/consulting-todo.md`, `areas/project-eldora.md`,
-  `areas/tres-rios-epc-rfp.md`, and `topics/tools.md`.
+  `areas/consulting-todo.md`, `areas/modal-power-om-rfp.md`,
+  `areas/northern-lights.md`, `areas/project-eldora.md`,
+  `areas/tres-rios-epc-rfp.md`, and `topics/tools.md`.  The Modal file is a
+  one-line pointer to this file and the Modal activity file, added on 1 January
+  2027.
 - Account-level memory holds Eldora files written on 16 October 2026 that this
   file now supersedes on current status.
 
