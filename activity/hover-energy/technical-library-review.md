@@ -70,6 +70,24 @@ updated: 2027-01-01
   unblocks A9; and `claude/library-control-points-for-controls-chat.md`, task C10.
 - Brought the findings register, the capability register, the handover, and the process record
   current, including the counts in the findings register, which were a library of 248 behind.
+- **Verified the SharePoint chat's four-point report of the same evening, all four at their
+  sources**, under a read-only grant on `C:\github\hover-engineering-index`.  **Nothing in it
+  needed correcting, which is the first time that has happened in this chat.**  E2's numbers
+  were reproduced from `joined_register.jsonl` rather than taken from its report (1,758 and 255
+  joining to 2,013; page kinds 38,876 number, 6,822 none, 2,154 sheet against 39,383 all
+  number), and two things were checked beyond what it reported: the join script writes only
+  inside the index repository, and its 43 MB output is gitignored, so it crosses no write
+  boundary into `hover-technical-library`.  **E1 closed and A3 unblocked**, taking startable
+  tasks to 6 and blocked to 10 with the open count unchanged at 16.
+- **Transcribed the eight answers to questions 74 to 81** from the committed workbook into
+  `claude/questions-for-garrett-library-additions.md`, whose header had said they were
+  unanswered.  **Seven are "I do not know, keep as an open item,"** which is a confirmed gap
+  needing an owner rather than an unread question, and **one of those seven is question 80, the
+  largest safety finding the library produced.**  The eighth, question 74, is a substantive
+  answer not previously held here: the CPP tunnel model's blades are 3D printed and no surface
+  finish was specified or verified.  **The answer does not say which model**, the one already
+  tested or the Q1 2027 model, and that decides whether it is an uncontrolled variable in every
+  CPP figure held or a specification gap still open.  Part 6 carries it.
 
 **Tried and not kept.**
 
@@ -90,15 +108,28 @@ updated: 2027-01-01
   was written, committed, and corrected the same day, commit `61a47c9`.  A later chat should
   read the record before judging a grouping: titles and authors answer whether two files are
   the same work, not whether one contains the other.
+- **Stating that answer 26 settles the torque ripple definition.**  Written into synthesis part
+  6, the findings register, the additions document, and a note in the SharePoint chat's
+  `claude/questions-for-garrett.md` on the afternoon of 1 January, then withdrawn from all four
+  the same evening.  **Question 81 of the same workbook asks the same question and answers it "I
+  do not know, keep as an open item,"** and the SharePoint chat had already recorded the pair as
+  an unresolved disagreement.  **The HE4.5 requirements have no agreed ripple definition to
+  carry.**  The same round also established that the Sandia definition and the Sandia 34 m
+  machine's 11 percent, both quoted in those notes, have no source in the 255 records.
 - Resolving the remaining 315 `library_answerable` questions in chat.  At the standard the
   first 47 were done to, each needs its record read and often its page rendered, so it went to
   Claude Code as a task instead.
 
 **Where it stands.**
 
-- **16 open tasks, 11 blocked, 5 able to start now**, down from 29 at the start of this
-  session.  **Four of the five are Garrett's**, being A6, A7, A8, and A9, and the fifth is D2,
-  which is with Claude Code.  **Every task that needs no decision from him is finished.**
+- **16 open tasks, 10 blocked, 6 able to start now**, down from 29 at the start of this
+  session.  **Five of the six are Garrett's**, being A3, A6, A7, A8, and A9, and the sixth is
+  D2, which is with Claude Code.  **Every task that needs no decision from him is finished.**
+- **A6, A7, and A8 had never been put to him as questions.**  They existed only as task rows,
+  so they carried no answer column.  They are numbered 94, 95, and 96 and issued in a workbook
+  on the pattern of `answers/20261225_Full_List_Questions_for_Garrett.xlsx`, with A3's 21
+  values on its second sheet now that section 11 of `RESPONSES_TO_ANSWERS_LOG.md` supplies the
+  detail he asked for at question 73.
 - Waiting on Garrett: A6, which of the 284 proposed corrections are made; A7, whether the 95
   register defects are corrected in the records as well as the prose; and A8, whether task C4
   is dropped.  A4 follows from A6 and A7, and B3, C8, D8, E2, E3, F1, and F2 follow from
