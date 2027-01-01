@@ -49,7 +49,10 @@ updated: 2026-12-31
 - Produced v4 tracked-change files for both documents, authored as "Claude" so
   Garrett could distinguish them from Garrett Moran's existing tracked changes.
   Delivered as `260514_ELD_EPCRFP_v4_Draft.docx` and
-  `260514_ELD_EPCRFP_CoverLetter_v4_Draft.docx`.
+  `260514_ELD_EPCRFP_CoverLetter_v4_Draft.docx`.  The `260514` prefix on these
+  file names was carried over from the v3 baseline that Garrett uploaded and does
+  not reflect the v4 delivery date.  Delivery was on 15 May 2026, the same day
+  the chat ran.
 - v4 RFP body carried six text edits.  Deleted the stranded period in Section 2
   before "Solar pricing."  Deleted the stranded trailing period in Section 3
   Capacity.  Changed Section 6 Owner's Scope "Discretionary permits filed where
@@ -88,9 +91,6 @@ updated: 2026-12-31
   Section 4.N bidder required information, a new Section 4 sub-section stating
   the Owner's PWA compliance expectation, or cross-reference from the form of
   EPC agreement.
-- Attempting the `mcp__remote-devices__device_request_folder_access` call for
-  `C:\github\kgm-project-state` in a prior message.  The tool call returned
-  "NOT RUN" with no result.  It was re-invoked successfully on the next turn.
 
 **Where it stands.**
 
