@@ -329,3 +329,31 @@ heading carries the date the section was written, 1 January 2027, as the format 
 - **Lesson.  A report's cross-reference is not evidence.**  The S-11 report named finding 89 as
   making a claim it does not make, and acting on that pointer would have changed a safety finding on
   a bad reference.  Reading the page settled in minutes what the report could not.
+- **All four follow-on tasks done, 1 January 2027.**
+  - **A, the gap map**, `register/reports/gap_map.md`.  **76 of the 105 gap topics are already held**
+    by a contradiction, a question, a decision register entry, or the updates list, and **29 are
+    new**.  Four of the 29 are safety items that appear in no risk register, requirement, or
+    contradiction: who verifies the safety functions, the failure mode and effects analysis, wind
+    speed limits for work at height, and the guard mesh openings.
+  - **B, the undetermined findings**, `register/reports/undetermined_findings.md`.  380 findings
+    across 154 records mark something undetermined.  **The 98 in folder 17 were read in full; the
+    other 282 were read by statistics and subject, not line by line**, and the report states that
+    limit.  **The finding that matters most: VAWT-QA-005 requires every TBD to carry an owner and a
+    closure plan, and section 21 of the same document provides neither.**  Also: the power panel
+    draft carries a dozen unvalued protection setpoints at once, and section 21's own count is 12 by
+    one reading against the Phase 6 report's 14, with neither printed in the document.
+  - **C, the folder structure**, `register/reports/folder_structure.md`.  One plain error, the
+    misspelled folder 24.  Six pairs holding one subject under two names, with the 00, 04, and 05
+    data-dump triple recommended to stay because it records provenance rather than subject.  Two
+    folders named after people.  A recommendation to leave the numbering alone, since it is embedded
+    in 1,770 paths for a gain that is only tidiness.
+  - **D, the `G6` reconciliation**, appended to `open_questions_sorted.md` as section 4.  **The rule
+    path closes on the report's own figures**: 705 by rule, plus 1,064 that stayed, plus 3,829 from
+    the no-rule group, making 5,598.  **The 4,737 does not close** and cannot be derived, because
+    that intermediate state was not persisted.
+- **Garrett overrode the effort flag on B.**  It was flagged as warranting Extra high effort in a
+  fresh session, and he asked for it here.  The report carries the consequence as a stated scope
+  limit rather than as a silent one: folder 17 read in full, the other 282 not.
+- **Lesson.  A structural finding can subsume a list.**  B set out to find gaps and the most useful
+  thing it found was a requirement the document sets for itself and does not meet.  Closing
+  VAWT-QA-005 would do more than deciding any single item inside section 21.
