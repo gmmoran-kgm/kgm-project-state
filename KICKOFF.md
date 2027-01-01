@@ -121,8 +121,10 @@ owns repositories under `C:\github`, and it changes four things.
   alone.  Anything committed is recoverable; anything untracked is not.
 - **More than one repository is in reach.**  Confirm which one you are in before
   staging or committing.
-- **The freshness check works.**  Run it and report what it actually says, rather
-  than the "path not found" case described under "The freshness check".
+- **The freshness check still does not run.**  It resolves the literal
+  `C:\github\...` paths recorded in the front matter, and a chat session reaches
+  those folders at a different spelling, so every repository reports "path not
+  found from here."  Mounting the whole tree does not change that.
 
 ## 5.  What was built on 28 December 2026
 
@@ -196,13 +198,14 @@ What it is for: a project file that says one thing while its repositories have
 moved on twenty commits is probably behind.  The check cannot tell you whether a
 file is true, only whether the work has moved since the file was written.
 
-**Whether it runs depends on what is mounted.**  With
-`C:\github\kgm-project-state` attached alone, the repositories it needs are out of
-reach and every path reports "path not found from here."  That is correct behavior
-rather than a fault.  With the whole of `C:\github` mounted, it runs and reports
-real figures.
+**It does not run from a chat session, whatever is mounted.**  It resolves the
+literal `C:\github\...` paths recorded in the front matter.  A chat session reaches
+those same folders at a different spelling, so every repository reports "path not
+found from here," including `kgm-project-state` itself.  Mounting the whole of
+`C:\github` does not change that.  The check runs from Claude Code or from
+PowerShell, where those paths resolve.
 
-Run it either way, as the last step, and report the result:
+Run it as the last step regardless, and report the result:
 
 - If it reports commit counts, read them and say whether anything looks stale.
 - If it reports every path as not found, say so plainly in your closing message to

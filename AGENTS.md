@@ -223,9 +223,10 @@ files are current.
 
 Reports, for each project file, the newest commit in each repository it names and
 the number of commits made since that file's newest section date.  It always exits
-zero and never blocks anything.  It reads `.git` in every repository under
-`C:\github`, so it runs from Claude Code or PowerShell.  A chat session holding
-only this folder cannot run it, and will report no repositories found.
+zero and never blocks anything.  It resolves the literal `C:\github\...` paths
+recorded in each project file, so it runs from Claude Code or PowerShell.  No chat
+session can run it, whatever is mounted, because a chat session reaches those
+folders at a different spelling and every path reports as not found.
 
     python tools/check_terms.py
 
@@ -250,6 +251,12 @@ None of these checks can tell whether a project file is true.  Only reading it c
   instructions.  The placeholder `CLAUDE.md` copied here on creation appeared in
   the session's instruction set before it was filled in.  Fill both files before
   working in a new repository, and do not commit a template.
+- 31 December 2026.  `check_freshness.py` cannot run from a chat session, and
+  mounting more folders does not help.  It resolves the literal `C:\github\...`
+  paths from the front matter, which a chat session reaches at a different
+  spelling, so every repository reports "path not found from here," including this
+  one.  The first reading of that output blamed reachability, which was wrong and
+  put a false statement into `KICKOFF.md` for two days.
 
 ## Committing
 
