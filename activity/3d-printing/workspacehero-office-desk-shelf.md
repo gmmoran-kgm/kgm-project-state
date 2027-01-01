@@ -130,7 +130,8 @@ updated: 2026-12-31
   and caps.
 - The desk carries no direct sun at any part of the day, confirmed by Garrett on 31
   December 2026, which removes the only real argument for PETG on these parts.
-- The statement in `3d-printing.md` that the practical flat print area is roughly
-  250 mm square once exclusion zones apply is not accurate for this machine.  The
-  X2D has no exclusion zone and extruder 1 reaches the full 256 by 256 mm.  A delta
-  for that section was given to Garrett in this chat and has not been applied.
+- `3d-printing.md` stated that the practical flat print area is roughly 250 mm
+  square once exclusion zones apply.  That is not accurate for this machine: the
+  X2D has no exclusion zone, extruder 1 reaches the full 256 by 256 mm, and
+  printable height is 261 mm.  Corrected in the cross-project section of that file
+  on 31 December 2026 at Garrett's instruction, commit 9377502.
