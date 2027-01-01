@@ -11,7 +11,7 @@ updated: 2027-01-01
 
 This effort is separate from the HE4.5 technical library review.  That effort has
 its own activity file at `activity/hover-energy/technical-library-review.md` and
-its own repository.  The reading list built here is not part of the HE4.5
+its own repository.  The reading list built here is not yet part of the HE4.5
 technical library register, and no paper in it has been entered in that register.
 A later chat should not treat the two efforts as one.
 
@@ -112,9 +112,9 @@ in the effort so far.
   regimes and tip speed ratio choice), F3 (Emejeamara and Tomlin 2020, urban
   turbulence carried into a VAWT DMST model), and A18 (Battisti et al. 2018,
   measured inertia of commercial small turbines).
-- Open question for Garrett, not yet answered: whether this reading list is folded
-  into the HE4.5 technical library register or kept as a separate reading list.  No
-  decision has been made.
+- Decision by Garrett, 1 January 2027 (UTC): the reading list is kept separate from
+  the HE4.5 technical library register for now, and will be rolled into that
+  register later.  No date or method for the roll-in has been set.
 - Open question, not yet answered: a comment left in the Claude Doc asked whether a
   further pass should first retrieve the McIntosh, Babinsky, Bertenyi gust-tracking
   papers and the Wright and Wood small HAWT yaw measurements, or look for more
