@@ -265,3 +265,38 @@ heading carries the date the section was written, 1 January 2027, as the format 
   sets, 32 shared with none unique to either, and identical finding keys.  The join itself still waits
   on R7, which has not come and which that chat's own task B3 blocks, but the script can be written and
   dry-run against today's registers so the join is one run when R7 lands.
+- **Phase 6 step 1 run by Claude Code and checked here, 1 January 2027.**  Commits `db8b7a2` and
+  `0593146`.  Three files added and nothing else touched: `scripts/phase6_gather.py`,
+  `register/reports/open_questions_all.csv` at 9,779 rows, and
+  `register/reports/open_questions_sorted.md` at 1,194 lines.  **The deliverable is 105 grouped gap
+  topics drawn from 605 `G1` rows.**
+- **Dispositions of the 9,779 rows:** 605 genuine gaps, 18 answered by another record, 100 answered
+  by a Hover document, 381 for Garrett, 703 for a supplier or other outside party, 5,598 internal to
+  one document, 2,374 repeats.
+- **What was checked here, and passed.**  Counts recounted independently from the register: 9,832
+  open questions, 53 in folder 32, 9,779 expected and 9,779 present.  Every level reconciles: 2,374
+  repeats against 7,405 distinct; `G1` to `G6` summing to 7,405 and `G7` bringing the total to 9,779;
+  6,700 read in full plus 705 by rule; `G6` of 5,598 being 4,893 read plus 705 by rule.  Nothing
+  barred was changed, confirmed by diff against `register/*.jsonl`, `manifest/`, `mirror/`, `corpus/`,
+  `summaries/`, and the four existing scripts.  The validator is unchanged at 1,769 records and 0
+  failed.  **All 9,779 question ids resolve to their own question text**, zero malformed and zero
+  mismatched, so the identifiers are stable as the brief required.  A 12-row sample of the gaps
+  traces verbatim to its records with matching paths.
+- **The report states that the gap set is not complete**, as the brief required, and its Limits
+  section names a gap its own method misses: the safety containment design basis of item 1347 section
+  21, which no question asks about on its own.  It also records that drawing and picture text is not
+  extracted and that this sweep did not read the findings field.
+- **Two traceability gaps, neither a data error, reported back.**  First, the narrative's "a rule
+  marked 1,881 distinct rows as `G6`" and "the agents called 4,737 rows internal" do not connect to
+  the final `G6` of 5,598 from anything the report states; the CSV reconciles, the prose does not show
+  how those intermediate figures reach it, and the brief required each count to reconcile with the one
+  before it.  Second, the 112 reclassifications out of `G6`, being 67 to `G5`, 27 to `G1`, 16 to `G4`,
+  and 2 to `G3`, are asserted in prose but recorded on no row: a search of the note field finds one
+  row mentioning internal classification, so the claim cannot be checked against the data.
+- **Corroboration worth noting.**  The gap topics line up with findings reached by other routes: gap
+  11, no stop time, is contradiction C-14 and the EN 61400-2 finding; gap 20, the blade mounting
+  station, is C-24; gap 49, the rotor speed limit, is D-010 and C-25.  Arriving at the same places from
+  the open-questions field is independent support for both.
+- **A false finding of this chat's, caught before it was reported.**  A first trace of the gap sample
+  showed every qid failing an index check.  The qid format is `doc_id-N` with zero-based indexing and
+  the check assumed one-based.  Re-run correctly, all 9,779 resolve.
