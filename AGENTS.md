@@ -194,6 +194,14 @@ date and a label naming what that chat contributed, and answers three things:
 
     - The state of the effort at the end of this chat.
 
+A section's date is the date the section was written, not the date of the work.
+Where a section describes work that ran earlier, its first line says so and gives
+the period the work covered.  A writing date is always knowable and never becomes
+wrong, while a work date in a heading cannot carry a range and cannot be recovered
+once the session that did the work is old.  The distinction is not cosmetic: the
+Garrett Gazette rename of 25 December 2026 was recorded under a 28 December
+heading, and another project read the heading as the date of the rename.
+
 The newest section is by definition the current state, so a chat picking an effort
 up reads the top of the file and can stop there.
 
@@ -241,6 +249,8 @@ Renaming an effort is one `git mv`.
   repositories it names.
 - `tools/check_terms.py` - reports terms that more than one project file uses and
   `GLOSSARY.md` does not define.
+- `tools/check_activity.py` - reports activity files that do not meet the format
+  under "Activity files".
 
 ## Verification
 
@@ -267,6 +277,17 @@ defined in `GLOSSARY.md`, with a line of context from each file.  It always exit
 zero and never blocks anything.  A candidate is not necessarily a glossary term,
 because two files can use one token for different things, which is why the context
 lines are printed.  Lower-case terms are never reported.
+
+    python tools/check_activity.py
+
+Reports activity files that breach the format under "Activity files": a missing
+front matter field, a file name and effort name that do not carry the same
+substantive words, sections out of newest-first order, an `updated:` field that
+does not match the newest section, or a section missing one of its three headings.
+It always exits zero and never blocks anything.  It cannot tell whether a section
+is true, whether a label describes what that chat contributed, or whether the
+`chats:` list holds one entry per chat, because nothing in a file identifies which
+chat wrote a section.
 
 None of these checks can tell whether a project file is true.  Only reading it can.
 

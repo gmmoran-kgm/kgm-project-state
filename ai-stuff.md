@@ -138,6 +138,23 @@ Updated: 2026-12-28
 ## Decisions made and their dates
 Updated: 2027-01-01
 
+- 2027-01-01.  A section heading in an activity file carries the date the section
+  was written, not the date of the work.  A section describing earlier work states
+  the period in its first line.  Recorded in `AGENTS.md` under "What goes in the
+  body".  The ambiguity this removes had already cost something: the Garrett
+  Gazette rename of 25 December 2026 sat under a 28 December heading, and the Home
+  Lab project read the heading as the rename date and reported it across the
+  project boundary.
+- 2027-01-01.  `tools/check_activity.py` is added beside the index generator, the
+  freshness check, and the terms check.  It reports activity files that breach the
+  format in `AGENTS.md` on four counts: a missing front matter field, a file name
+  and effort name that do not carry the same substantive words, sections out of
+  order or an `updated:` field that does not match the newest one, and a section
+  missing one of its three headings.  It reports and never gates.  The reason is
+  that three findings on 1 January were the same shape, a rule that was real and
+  unwritten so nothing could check it, and nine slug mismatches had accumulated
+  across two projects before a person read the files and found them.  Its first run
+  returned 48 files checked and none with problems.
 - 2027-01-01.  Every date written in `kgm-project-state` is UTC, recorded as a
   ground rule in `AGENTS.md`.  This closes the question the escalation effort's
   activity file left open, which was whether a section date was local or UTC.
