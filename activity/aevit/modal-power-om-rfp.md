@@ -2,10 +2,99 @@
 project: Aevit
 effort: Modal Power O&M RFP
 chats: [Modal OM RFP package]
-updated: 2026-12-28
+updated: 2027-01-01
 ---
 
 # Modal Power O&M RFP
+
+## 2027-01-01, records brought current for the BAFO review handoff
+
+**Done.**
+
+- Written 1 January 2027.  Covers 22 December 2026 to 1 January 2027, after the
+  package was issued.  No document in the package changed in that period.
+- Read the Aevit Gmail and Granola for Modal activity after issue and recorded it
+  under "Where it stands".
+- On 31 December, corrected the 28 December section below: it now covers the
+  whole chat from 19 October, the 11 December bidder notices, and the
+  operating-project count.
+- Brought the Modal lines of `aevit.md` current, corrected Sections 6.5 and 6.6
+  of the 19 December knowledge transfer document and pointed it at this file, and
+  added a pointer to this file in the claude.ai project memory.
+- Drafted the handoff message for the continuation chat that will run the BAFO
+  review.
+
+**Tried and not kept.**
+
+- Searching this chat's own history by keyword.  The conversation search tool
+  does not search inside the current chat, and paging through it returns one turn
+  per page.  The record was rebuilt from the working files, Gmail, Granola, and
+  the knowledge transfer document instead.
+- Stating on 31 December that Section 6.1 of the knowledge transfer document
+  still said sixteen.  Another chat had corrected it to nineteen earlier that day.
+
+**Where it stands.**
+
+- The RFP covers 19 operating solar projects of approximately 1,673 MWdc, to be
+  awarded to a single contractor.  ACT Power Services is the incumbent.
+- The BAFO package went out on 22 December 2026.  Garrett sent it to NovaSource
+  (Nico Rossel), QE Solar (Mike Yellin), and RES (Justin Myshak).  Gill
+  Howard-Larsen sent it to ACT (Kyle Cooper).  It holds the Term Sheet with
+  Appendix A, the Scope of Work, Exhibit J (Contractor HSSE obligations),
+  Exhibit K (ABC policy), and Exhibit L (six IT, OT, and cybersecurity policy
+  PDFs).
+- The issued files are in
+  `OneDrive\Documents\4_Aevit Solutions\202609_ModalO&M\document_updates\12_dec22_final_updated_versions\`,
+  with the superseded pre-fix copies of the two Word files in its
+  `older_new_versions` subfolder.
+- BAFOs are due Friday, 15 January 2027.  Each is to include a completed Bidder
+  Response column in the Term Sheet and updated pricing against the issued Scope
+  of Work.  Any term that would raise price is to be struck through in tracked
+  changes with alternative wording; anything not marked up is treated as accepted;
+  no material change is accepted after the BAFO.  All communications go to
+  Garrett, and Tomas Hayes is not a direct recipient.
+- Execution is targeted for the end of February 2027.
+- Bidder contact since issue:
+  - RES acknowledged on 23 December and will submit by 15 January.
+  - QE Solar, 23 December, will submit by the 15th and asked whether the monthly
+    activities (fence and vegetation inspection) could be reduced on sites under
+    50 MW.  Garrett forwarded it to Gill on 28 December.  Gill answered on
+    30 December (Mountain time) that the answer is no, because theft and vandalism
+    have occurred on smaller projects and the monthly fence inspection is
+    critical.  No reply to QE Solar has been sent.
+  - Nothing further from ACT or NovaSource after issue was found.
+- Not advancing, notified 11 December: CES, CAMS, Deriva, Pearce, RNWBL, and
+  SOLV.  Pearce asked for a feedback meeting, agreed by email on 17 December for
+  Wednesday, 6 January 2027, in the 9:30 am to noon Mountain window.  The exact
+  time and invite are not recorded here.
+- No decision has been made on where the BAFO responses will be saved (Garrett,
+  1 January 2027).  The continuation chat asks before filing anything.
+- No decision is recorded on how the BAFOs will be evaluated.  The tools from the
+  initial round are on the laptop:
+  - `consolidate_om_bids.py` and the comparison workbook
+    `20261109_ModalPower_OM_Bid_Comparisons_v13.xlsx`, in
+    `202609_ModalO&M\O&M Bids Comparisons\working_folder\`, holding every
+    initial bid against ACT's current contract.
+  - `20261109_Brookfield_Requested_Tables.xlsx` and
+    `20261109_OM_RFP_Comp_Matrix-GHL_v13.xlsx` in the same folder.
+  - The initial bid files, one folder per bidder, in `O&M Bids Comparisons\`.
+  - The RFP, bidder response workbook, question-and-answer logs, and NDAs in
+    `202609_ModalO&M\K-Modal O&M RFP\`.
+- The scripts used to edit the Word files in this chat ran in a temporary cloud
+  workspace and are gone.
+- Open, with no decision recorded:
+  - Item 37 (7.01) was not changed to the Limewood guarantee wording Gill asked
+    for.  Item 31(ix) still refers to a letter of credit under Section 7.01,
+    which no longer requires one.
+  - Three points held for Gill: the Brookfield wording in the HSSE document, the
+    internal title field of the Data Governance PDF, and the "which Owner will
+    provide" wording in Exhibits J to L.
+  - Square brackets remain: 8 in the Term Sheet and 1 in the Scope of Work.
+  - The footers still read "Draft for discussion only."
+  - Whether the 10 percent non-covered services allowance in Term Sheet Section
+    1.05(d) is kept, Porter lender consent to replace the current agreement, and
+    the Old Hayneville acreage (713.40 or 2,010.80 acres in the question-and-answer
+    log), all carried from `aevit.md`.
 
 ## 2026-12-28, Chat 1
 
@@ -124,7 +213,7 @@ updated: 2026-12-28
   operation in the fourth quarter of 2026, which is why earlier records said
   sixteen.  `aevit.md`, Current state, was corrected to nineteen on 31 December
   2026.  Section 6.1 of the 19 December knowledge transfer document in the
-  claude.ai project still says sixteen and is stale.
+  claude.ai project was corrected to nineteen the same day.
 - Final files:
   `OneDrive\Documents\4_Aevit Solutions\202609_ModalO&M\document_updates\12_dec22_final_updated_versions\`.
   Earlier rounds are in folders 1 to 11 beside it.
