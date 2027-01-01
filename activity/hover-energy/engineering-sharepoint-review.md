@@ -1,13 +1,16 @@
 ---
 project: Hover Energy
 effort: Engineering SharePoint review
-chats: [Chat 1 - Phase 5 folder summaries and the answers log]
+chats: [phase 5 summaries, the answers log, and the batch 9 and library close-outs]
 updated: 2027-01-01
 ---
 
 # Engineering SharePoint review
 
-## 2026-12-30 to 2027-01-01, Chat 1
+## 2027-01-01, phase 5 summaries, the answers log, and the batch 9 and library close-outs
+
+The work recorded in this section ran from 30 December 2026 through 1 January 2027.  The
+heading carries the date the section was written, 1 January 2027, as the format requires.
 
 **Done.**
 
