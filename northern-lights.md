@@ -47,7 +47,7 @@ Updated: 2026-12-28
 - The rules drafted from those two engagements have not been signed off as a set.
 
 ## Decisions made and their dates
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 - 2026-12-21.  Recording data is not required in the workbook.  Entry numbers, book
   and page, recording dates, and assessor parcel numbers carry no column.
@@ -80,6 +80,11 @@ Updated: 2026-12-28
   in the workbook and excluded from the report summary tables and narrative on the
   Cove Mountain, Red Horse, and Hunter portfolio.
 - 2026-12-28.  Client and facility names may be recorded in this file.
+- 2026-12-31.  A repository for site control tooling is deferred until the next
+  engagement produces a script worth keeping.  The review procedure itself stays a
+  Project doc rather than moving into a repository, because folder grants are per
+  session and a repository-resident procedure would require a grant at the start of
+  every work session.
 
 ## Open questions
 Updated: 2026-12-28
