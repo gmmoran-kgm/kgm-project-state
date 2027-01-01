@@ -138,6 +138,11 @@ Updated: 2026-12-28
 ## Decisions made and their dates
 Updated: 2026-12-31
 
+- 2026-12-31.  The model and effort flagging rule is adopted at account level
+  rather than in this project, because the work that triggers it lives in the
+  Hover Energy and consulting projects while this project is scoped to uses of
+  AI additional to theirs.  The wording is kept in account settings;  no copy is
+  held in this repository or in the project documents.
 - 2026-12-31.  Obsidian is tabled.  Evaluated for the Hover Engineering
   SharePoint indexing effort and rejected there: it is a viewer rather than an
   indexer, a vault over SharePoint-synced files cuts against keeping
