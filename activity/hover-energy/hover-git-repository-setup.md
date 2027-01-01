@@ -1,7 +1,7 @@
 ---
 project: Hover Energy
 effort: Git and GitHub repository setup
-chats: [repository migration and codex cross-check]
+chats: [repository migration and codex cross-check, hover energy project handoff]
 updated: 2027-01-01
 ---
 
