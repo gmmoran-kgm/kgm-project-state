@@ -103,7 +103,7 @@ Updated: 2026-12-28
 - No SharePoint path for this project's official company copies is recorded.
 
 ## Where the work lives
-Updated: 2026-12-28
+Updated: 2026-12-31
 
 - The project has no repository.  The front matter repositories list is empty, so
   `tools/check_freshness.py` has nothing to check and the section dates are the only
@@ -123,6 +123,8 @@ Updated: 2026-12-28
   Project, then Land, then Real Estate, then counterparty, then instrument type, then
   the document.  Shared facility agreements may sit outside the Land folders and are
   located separately.
+- The effort record is `activity/northern-lights/site-control-review-training.md`
+  in `kgm-project-state`.
 
 ## What other projects need to know about this one
 Updated: 2026-12-28
