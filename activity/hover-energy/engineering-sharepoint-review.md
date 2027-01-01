@@ -300,3 +300,32 @@ heading carries the date the section was written, 1 January 2027, as the format 
 - **A false finding of this chat's, caught before it was reported.**  A first trace of the gap sample
   showed every qid failing an index check.  The qid format is `doc_id-N` with zero-based indexing and
   the check assumed one-based.  Re-run correctly, all 9,779 resolve.
+- **The four unblocked tasks done, 1 January 2027.**
+  1. **S-11 disagreement 3 resolved by reading pages 650 and 651, and it was not a disagreement.**
+     Page 651 states that the p9652 timer is implemented with two channels while deceleration along
+     the OFF3 ramp is only one channel.  **No finding of that record carried the sentence**, and a
+     search of all 2,589 findings for any channel count found seven, none of them this one.  So the
+     second reading was right on substance, the first wrong on one word, implemented against
+     monitored, and the register was silent.  One finding added at page 651 quoting the sentence;
+     nothing retired, because nothing said the wrong thing.  Validator 1,769 records, 0 failed,
+     text findings 35,377 from 35,376.  **The safety consequence**, that a single-channel
+     deceleration leaves no controlled braking if that channel faults, goes with the two S120
+     points already drafted for the controls chat under question 19.
+  2. **The "Files cited" check passes.**  32 of the 36 folder summaries carry the table, 137 item
+     citations in all, and every one resolves to a queue row with a register record and a matching
+     file name.  The four without a table are explained: 15, 27, and 33 carry no source marks by
+     design, and `20. CPP` predates the source-mark convention.
+  3. The Windows Task Scheduler steps for `scripts/phase7_weekly.ps1` were written for Garrett,
+     who creates the task, since this shell cannot.
+  4. A message to the Lit Review chat: E1 is closed and their row is stale, the header of their
+     additions document wrongly says questions 74 to 81 are unanswered, **A3 is not blocked because
+     the detail sheet it waits on is section 11 of `RESPONSES_TO_ANSWERS_LOG.md`**, E2 is ready to
+     run the moment D8 lands, and the `doc_type` vocabulary difference does not affect the join.
+- **Two false findings of this chat's in the "Files cited" check, both caught before reporting.**
+  The first run said 12 of 12 citations had no record, because it looked for an `item` field that
+  register records do not carry; item numbers live in `manifest/phase3_queue.csv`.  The same run said
+  only 1 of 85 summaries had a table, because the regex demanded an exact header layout.  Corrected,
+  the answer is 32 tables and 137 citations, all resolving.
+- **Lesson.  A report's cross-reference is not evidence.**  The S-11 report named finding 89 as
+  making a claim it does not make, and acting on that pointer would have changed a safety finding on
+  a bad reference.  Reading the page settled in minutes what the report could not.
