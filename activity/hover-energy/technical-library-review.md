@@ -54,6 +54,22 @@ updated: 2027-01-01
 - Brought the documents current: `PHASE3_HANDOFF.md` in commit `fbb261c`, `ANSWERS.md` in
   `91d78cc`, `claude/library-remaining-tasks.md`, `claude/lit-review-handover.md`, and
   synthesis parts 2, 4, 7, and the index.
+- **Thirteen close-out tasks finished in all: B8, C9, C10, D9, D10, D11, D12, D13, D14, D15,
+  D16, D17, and D18.**  B8 was checked here against all five of its acceptance conditions
+  rather than taken from its report; the diff was 217 insertions and 0 deletions, so no
+  existing row changed.  **Four of the thirteen changed a conclusion rather than confirming
+  one.**  D17 found that Migliore's virtual incidence and Fiedler's equivalent preset are one
+  quantity, so flow curvature adds no second nose-in effect and the aero repository's 6.8
+  degrees disagrees with the founding source by a factor of 2.9 at the CAD station.  D10 found
+  that item 188's blockage insensitivity at tip speed ratio 2 is a near-zero-denominator
+  artifact, the value being minus 0.08.  D12 found that the Sandia torque-ripple definition and
+  its 11 percent appear in none of the 255 records.  D9 found that the duplicate-group rule
+  needs four cases rather than one and that two documents carry independence lists that
+  disagree.
+- Wrote `claude/library-question-detail-88-89-90-92.md`, all four detail packages, which
+  unblocks A9; and `claude/library-control-points-for-controls-chat.md`, task C10.
+- Brought the findings register, the capability register, the handover, and the process record
+  current, including the counts in the findings register, which were a library of 248 behind.
 
 **Tried and not kept.**
 
@@ -67,11 +83,22 @@ updated: 2027-01-01
   represents the inflow the rotor sees.
 - Propagating the wake-ratio finding into synthesis part 06 and task D11.  Proposed twice and
   declined both times.  One line in each of two places was taken instead.
+- **Calling group 3 of the duplicate list an error.**  Item 36 is Zhang, Lien, and Yee at
+  Waterloo and item 76 is an MDPI edited volume by other authors, so the two looked unrelated
+  on their metadata.  **Item 76 is a book reprinting the Energies special issue that contains
+  that paper, at its pages 100 to 121, and its own record says so in 93 findings.**  The claim
+  was written, committed, and corrected the same day, commit `61a47c9`.  A later chat should
+  read the record before judging a grouping: titles and authors answer whether two files are
+  the same work, not whether one contains the other.
+- Resolving the remaining 315 `library_answerable` questions in chat.  At the standard the
+  first 47 were done to, each needs its record read and often its page rendered, so it went to
+  Claude Code as a task instead.
 
 **Where it stands.**
 
-- **29 open tasks, 12 blocked, 17 able to start now**, unchanged in count by this session.
-  Fourteen of the 17 need no decision from Garrett.
+- **16 open tasks, 11 blocked, 5 able to start now**, down from 29 at the start of this
+  session.  **Four of the five are Garrett's**, being A6, A7, A8, and A9, and the fifth is D2,
+  which is with Claude Code.  **Every task that needs no decision from him is finished.**
 - Waiting on Garrett: A6, which of the 284 proposed corrections are made; A7, whether the 95
   register defects are corrected in the records as well as the prose; and A8, whether task C4
   is dropped.  A4 follows from A6 and A7, and B3, C8, D8, E2, E3, F1, and F2 follow from
