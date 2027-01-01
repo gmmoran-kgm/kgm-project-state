@@ -1,22 +1,24 @@
 ---
 project: AI Stuff
 effort: Claude Code workflow build-out
-chats: [Chat 1 - Claude Code workflow build-out]
+chats: [workflow build-out and spin-off chat plan]
 updated: 2026-12-31
 ---
 
 # Claude Code workflow build-out
 
-## 2026-12-31, Chat 1
+## 2026-12-31, workflow build-out and spin-off chat plan
 
 One chat, run across 26 to 31 December 2026.  Its substantive work was done on 27
 and 28 December;  this section was written on 31 December.
 
-**A numbering warning, because this file contains two unrelated numberings.**  This
-section is Chat 1 of this effort, in the sense `AGENTS.md` uses.  The effort's
-output is a set of six spin-off chats, also numbered 1 through 6.  Those six are
-the deliverable, not sections of this file.  Spin-off Chat 1 has its own activity
-file at `activity/ai-stuff/escalation-protocol-cross-project-sharing.md`.
+**A numbering warning.**  The numbers in this file all refer to one thing: the six
+spin-off chats that are this effort's output, numbered 1 through 6.  They are the
+deliverable rather than sections of this file, and each is written as "spin-off
+chat N" so it cannot be read as a section label.  Sections of this file are
+labeled by what they contributed, never by an ordinal, per `AGENTS.md`.  Spin-off
+chat 1 has its own activity file at
+`activity/ai-stuff/escalation-protocol-cross-project-sharing.md`.
 
 **Done.**
 
@@ -44,7 +46,7 @@ file at `activity/ai-stuff/escalation-protocol-cross-project-sharing.md`.
   escalation protocol, no compaction instructions anywhere (a search for "compact"
   returned nothing across all seventeen instruction files), and no cross-project
   state for the four projects owning no repository.  The first and third became
-  spin-off Chat 1 and are now closed.
+  spin-off chat 1 and are now closed.
 - Produced two deliverables, both held in the AI Stuff project rather than in a
   repository: `claude-workflow-build-out.md`, carrying the corrections and the
   answers behind them, and `new-chat-kickoff-messages.md`, carrying six
@@ -52,8 +54,8 @@ file at `activity/ai-stuff/escalation-protocol-cross-project-sharing.md`.
 - Scoped the work into six spin-off chats so that each starts with its own reading
   list rather than inheriting this chat's context.
 - Revised the four downstream kickoff messages on 28 December, after spin-off
-  Chat 1 closed, so that each asks for the named repositories it needs rather than
-  all of `C:\github`.  Spin-off Chat 2 was deliberately left asking for the whole
+  chat 1 closed, so that each asks for the named repositories it needs rather than
+  all of `C:\github`.  Spin-off chat 2 was deliberately left asking for the whole
   tree read-only, because its instruction-file audit spans every repository, with
   an instruction to state that reason when it asks.
 
@@ -128,7 +130,7 @@ The remainder were ruled out or paused rather than corrected.
 - **Treating a fresh-context subagent as an independent reviewer.**  A `rule-check`
   subagent was recommended here for checking a proposed change against the
   repository rules.  Its limit was not stated at the time and was added to the
-  spin-off Chat 2 message afterward: a subagent is the same model as the session
+  spin-off chat 2 message afterward: a subagent is the same model as the session
   that spawned it, so running several and taking their agreement is a consensus
   filter rather than an independence filter.  What it buys is a context that has
   not seen the argument producing the change.  It does not replace the Codex
@@ -138,29 +140,29 @@ The remainder were ruled out or paused rather than corrected.
 
 - The effort is not finished, so no project-file milestone has fired and
   `ai-stuff.md` was not touched by this chat.
-- Spin-off Chat 1, the escalation protocol and cross-project state, is complete as
+- Spin-off chat 1, the escalation protocol and cross-project state, is complete as
   of 28 December 2026.  Its record is
   `activity/ai-stuff/escalation-protocol-cross-project-sharing.md`, and this
   repository is its output.
-- Spin-off Chat 2, hooks and subagents, was started on 28 December 2026.  Its
+- Spin-off chat 2, hooks and subagents, was started on 28 December 2026.  Its
   current state is not known to this chat and is not recorded here.
-- Spin-off Chats 3, 4, and 5 have not been started.  Chat 3 covers moving content
-  out of `hover-digital-twin/AGENTS.md` into skills, Chat 4 covers the technical
-  library and the engineering index, and Chat 5 covers the aerodynamic solver
-  capability assessment.
-- Spin-off Chat 6, a local dictation application, is optional and off the critical
+- Spin-off chats 3, 4, and 5 have not been started.  Spin-off chat 3 covers moving
+  content out of `hover-digital-twin/AGENTS.md` into skills, spin-off chat 4 covers
+  the technical library and the engineering index, and spin-off chat 5 covers the
+  aerodynamic solver capability assessment.
+- Spin-off chat 6, a local dictation application, is optional and off the critical
   path.  It is independent of the other five and may never be started.  The same
   subject is recorded as open and gated on pricing the commercial alternatives in
   `activity/ai-stuff/external-ai-tooling-reviews.md`, which is the effort that owns
   it;  this effort holds only the kickoff message.
-- Two findings in this chat were carried into the spin-off Chat 2 message and
+- Two findings in this chat were carried into the spin-off chat 2 message and
   belong to the tooling-reviews effort rather than to this one: the behavior of
   `/doctor` and `/doctor prompt-audit`, and the apparent tension between slimming
   `CLAUDE.md` and the three-level instruction architecture.  The measurements above
   resolve the second for these files.  `standing-instructions.md` at 3,361
   characters sits far below the 40,000-character per-file warning, so the tension
   does not apply to it;  `hover-digital-twin/AGENTS.md` at 31,844 characters is the
-  only file near it, which corroborates the Chat 3 recommendation independently.
+  only file near it, which corroborates the spin-off chat 3 recommendation independently.
 - No recommendation made in this chat has been recorded as a decision.  Every item
   under "Tried and not kept" is either a verified fact, a correction this chat
   issued against itself, or an assessment that was not adopted.

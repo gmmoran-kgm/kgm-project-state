@@ -1,13 +1,13 @@
 ---
 project: AI Stuff
 effort: External AI tooling reviews
-chats: [Chat 1 - external AI tooling reviews, Chat 2 - external AI tooling reviews, Chat 3 - external AI tooling reviews]
+chats: [Obsidian toolkit review, skill repository list review, plugin and technique review]
 updated: 2026-12-31
 ---
 
 # External AI tooling reviews
 
-## 2026-12-31, Chat 3
+## 2026-12-31, plugin and technique review
 
 Six items were reviewed, all sourced from social media: a four-page PDF titled
 "5 Anthropic Engineer Claude Code Techniques" attributed to Studying with Jake;
@@ -62,7 +62,7 @@ dictation application.
   to price Windows voice typing and the commercial dictation tools first, since the
   prompt describes roughly a weekend of work to reach parity with a product costing
   about twenty dollars.
-- Recorded the install-surface caution in the same terms Chat 2 established.
+- Recorded the install-surface caution in the same terms the skill repository list review established.
   Plugins execute hooks and tools on the work laptop, which holds Hover material
   under a non-disclosure agreement, so Anthropic's own marketplace and four
   independently maintained third-party repositories are different risk classes.
@@ -84,7 +84,7 @@ dictation application.
   `hover-digital-twin`.  Substituting same-model fan-out would be a regression.
 - Ponytail.  Benchmarked on web-application-style tasks, which is a poor fit for
   numerical aerodynamics, Excel workbooks, and requirements documents.  This
-  matches Chat 2, which also examined it and adopted nothing.
+  matches the skill repository list review, which also examined it and adopted nothing.
 - Agent Reach.  Its own documentation recommends using a secondary account because
   platforms restrict accounts used for automation, which is sufficient reason to
   leave it alone.
@@ -94,7 +94,7 @@ dictation application.
 - Using Ponytail's star count as corroboration.  The figure read from the
   repository page was 199.0k on a copy dated 26 November 2026, against the guide's
   claim of approximately 220k on 26 December, and that was initially treated as
-  ordinary growth.  Chat 2 had already found the same repository reported at
+  ordinary growth.  The skill repository list review had already found the same repository reported at
   44,190, 124,000, 127,000, and 128,041 across the coverage layer.  The primary
   page and the coverage disagree by a wide margin, so the number carries nothing in
   either direction and should not have been cited as support.
@@ -114,7 +114,7 @@ dictation application.
   with `/doctor` rather than to argue.
 - The dictation application is open, gated on pricing the commercial alternatives
   before any build begins.
-- Chat 2's screening rule held, with two gaps worth naming for a later chat.
+- The screening rule from the skill repository list review held, with two gaps worth naming for a later chat.
   Unslop and Agent Reach were not fetched, so the recommendation against them rests
   on their described behavior rather than on inspection.  No check was made of what
   each recommended plugin writes outside the project, which that rule requires
@@ -123,7 +123,7 @@ dictation application.
   bear on this effort, with the possible exception of Duet.  The rickcodelab reel
   covers the same marketplace ground as the Raille guide.
 
-## 2026-12-31, Chat 2
+## 2026-12-31, skill repository list review
 
 Two social media screenshots were reviewed: a list of ten GitHub repositories
 headed "10 free repos for Claude Code, Codex, Antigravity", posted by an account
@@ -205,7 +205,7 @@ self-hosted home lab applications showing Nginx Proxy Manager at number four.
   project.  It is recorded here only because it arose in a review that started in
   this effort.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, Obsidian toolkit review
 
 Reviews of AI tooling encountered outside the work itself, typically from social
 media, assessed for whether it is real and whether it earns a place in the

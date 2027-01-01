@@ -138,6 +138,13 @@ Updated: 2026-12-28
 ## Decisions made and their dates
 Updated: 2026-12-31
 
+- 2026-12-31.  A chat's section in an activity file is labeled by what that chat
+  contributed, never by an ordinal.  `Chat 1`, `Chat 2`, and every other sequence
+  number are barred from a section heading and from the `chats:` list, because the
+  same words number a planned sequence of chats outside this repository and an
+  ordinal therefore carried two meanings.  `AGENTS.md` gained a "How a chat is
+  labeled" subsection, and the eight AI Stuff activity files were rewritten to it.
+  The other projects' files keep the old form until each project changes its own.
 - 2026-12-31.  The model and effort flagging rule is adopted at account level
   rather than in this project, because the work that triggers it lives in the
   Hover Energy and consulting projects while this project is scoped to uses of

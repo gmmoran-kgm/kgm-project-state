@@ -1,13 +1,13 @@
 ---
 project: AI Stuff
 effort: Consulting board and sweep ownership
-chats: [Chat 1 - consulting board and sweep ownership]
+chats: [board and sweep ownership move]
 updated: 2026-12-28
 ---
 
 # Consulting board and sweep ownership
 
-## 2026-12-28, Chat 1
+## 2026-12-28, board and sweep ownership move
 
 Worked the evening of 28 December and recorded on 31 December from the same chat.
 The twelve commits carry git dates of 2026-12-29 because they were made after

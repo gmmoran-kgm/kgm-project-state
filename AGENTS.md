@@ -151,7 +151,7 @@ each work session and one effort spans many chats.
     ---
     project: AI Stuff
     effort: Escalation protocol and cross-project state
-    chats: [Chat 1 - escalation protocol and cross-project state]
+    chats: [escalation protocol and cross-project state]
     updated: 2026-12-28
     ---
 
@@ -165,9 +165,9 @@ already exists, that file is opened rather than a second one created.
 
 One section per chat, newest first, directly under the front matter.  A chat adds
 its own section and never edits another chat's.  Each section is headed with its
-date and its chat, and answers three things:
+date and a label naming what that chat contributed, and answers three things:
 
-    ## 2026-12-28, Chat 1
+    ## 2026-12-28, escalation protocol and cross-project state
 
     **Done.**
 
@@ -185,8 +185,27 @@ date and its chat, and answers three things:
 The newest section is by definition the current state, so a chat picking an effort
 up reads the top of the file and can stop there.
 
-Add the chat to the `chats:` list in the front matter and move `updated:` to the
-date of the new section.
+### How a chat is labeled
+
+The label is a short description of what that chat contributed to the effort,
+lower case, no ordinal.  `Chat 1`, `Chat 2`, `Session 3`, and every other sequence
+number are barred from a section heading and from the `chats:` list.  The reason
+is that the same words are used outside this repository to number a planned
+sequence of chats, so an ordinal here carries two meanings and states neither.  A
+description also stays readable where one file holds several sections written on
+the same date, which an ordinal does not.
+
+Where a chat's title in the Claude chat list carries such a number, take the
+description out of that title and leave the number behind.  A numbered sequence of
+chats may still be named in the body of a section, where that sequence is itself
+the subject being recorded, provided each mention says which sequence it means.
+
+One entry in `chats:` per chat, not per section, in the order the chats joined the
+effort, oldest first.  A chat returning to an effort is already listed and is not
+added again;  its new section carries its own label describing the later work.
+
+Add the chat to the `chats:` list in the front matter, unless it is already
+listed, and move `updated:` to the date of the new section.
 
 Activity files do not roll off.  Nothing deletes them and the directory grows.
 That is deliberate as of 28 December 2026, to be revisited once the repository has

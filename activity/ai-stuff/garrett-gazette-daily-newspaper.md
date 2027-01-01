@@ -1,13 +1,13 @@
 ---
 project: AI Stuff
 effort: Garrett Gazette daily newspaper
-chats: [Chat 1 - newsletter sources, section structure, and the Gazette rename]
+chats: [newsletter sources and the Gazette rename]
 updated: 2026-12-28
 ---
 
 # Garrett Gazette daily newspaper
 
-## 2026-12-28, Chat 1
+## 2026-12-28, newsletter sources and the Gazette rename
 
 **Done.**
 

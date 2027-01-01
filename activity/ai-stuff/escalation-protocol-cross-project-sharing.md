@@ -1,13 +1,13 @@
 ---
 project: AI Stuff
 effort: Escalation protocol and cross-project state
-chats: [Chat 1 - escalation protocol and cross-project state]
+chats: [escalation protocol and cross-project state]
 updated: 2026-12-31
 ---
 
 # Escalation protocol and cross-project state
 
-## 2026-12-31, Chat 1 continued
+## 2026-12-31, KICKOFF and freshness check follow-on
 
 The same chat, carried on across 28, 30, and 31 December after the section below
 was closed.  Not a second chat, so the `chats:` list is unchanged.
@@ -61,7 +61,7 @@ was closed.  Not a second chat, so the `chats:` list is unchanged.
   escalation edits, the hook session, where subagent definitions live, and
   `settings.json` being unversioned.
 
-## 2026-12-28, Chat 1
+## 2026-12-28, escalation protocol and cross-project state
 
 **Done.**
 

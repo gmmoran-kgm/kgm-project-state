@@ -1,15 +1,15 @@
 ---
 project: AI Stuff
 effort: AI use case catalog and classification
-chats: [Chat 1 - AI experiments, Chat 2 - fuller use of Claude and ChatGPT]
+chats: [catalog build and classification, fuller use of Claude and ChatGPT]
 updated: 2026-12-31
 ---
 
 # AI use case catalog and classification
 
-## 2026-12-31, Chat 2
+## 2026-12-31, fuller use of Claude and ChatGPT
 
-Work ran on 19 December 2026, in parallel with Chat 1.  This section was written on
+Work ran on 19 December 2026, in parallel with the catalog build and classification section.  This section was written on
 31 December, after `kgm-project-state` existed.
 
 **Done.**
@@ -79,7 +79,7 @@ Work ran on 19 December 2026, in parallel with Chat 1.  This section was written
   repository because version control there is manual by the nature of the
   engagements, and one was completed as the document cleanup above.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, catalog build and classification
 
 Work ran 19 to 27 December 2026.  This section was written on 31 December, after
 `kgm-project-state` existed.

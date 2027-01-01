@@ -1,27 +1,27 @@
 ---
 project: AI Stuff
 effort: Model and effort selection
-chats: [Chat 1 - model and effort selection, Chat 2 - account-level placement and rule wording]
+chats: [model and effort guide, account-level placement and rule wording]
 updated: 2026-12-31
 ---
 
 # Model and effort selection
 
-## 2026-12-31, Chat 2
+## 2026-12-31, account-level placement and rule wording
 
 Work done on 22 December 2026.  This section written on 31 December.
 
 **Done.**
 
 - Reversed the placement conclusion reached in the third draft recorded in the
-  Chat 1 section.  The rule belongs in account-level instructions rather than in
+  model and effort guide section.  The rule belongs in account-level instructions rather than in
   the AI Stuff project, because almost none of the work that triggers it happens
   in this project.  Claim construction, scenario register coverage, standards
   cross-mapping, and solver discrepancy attribution all live in the Hover Energy
   and consulting projects, while AI Stuff is scoped to uses of AI additional to
   the work those projects own.  A project-scoped rule would sit where the subject
   is studied and be absent wherever it fires.
-- Narrowed the solver carve-out, which the Chat 1 section records as a blanket
+- Narrowed the solver carve-out, which the model and effort guide section records as a blanket
   exclusion of solver validity questions.  That exclusion conflates two questions.
   Whether a solver is accurate against reality is bounded by measurement data and
   stays excluded, because no depth of reasoning manufactures validation data.
@@ -91,11 +91,11 @@ Work done on 22 December 2026.  This section written on 31 December.
   as current and Opus 5 as the more expensive legacy selection, and the session's
   own product information named Opus 5.6 and did not list Opus 5.5 at all.  One
   of those sources is stale and the discrepancy was not resolved.
-- The effort is closed, as the Chat 1 section records.  This section is a
+- The effort is closed, as the model and effort guide section records.  This section is a
   retrospective record of a chat that ran on 22 December and was not captured at
   the time.
 
-## 2026-12-31, Chat 1
+## 2026-12-31, model and effort guide
 
 Work done on 21 and 22 December 2026.  This section written on 31 December.
 

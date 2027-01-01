@@ -1,13 +1,13 @@
 ---
 project: AI Stuff
 effort: Agent rule file consolidation
-chats: [Chat 1 - AI experiments, Chat 2 - Claude Code configuration and hooks]
+chats: [rule file consolidation and deployment, machine-level rule file installation]
 updated: 2026-12-31
 ---
 
 # Agent rule file consolidation
 
-## 2026-12-31, Chat 1
+## 2026-12-31, rule file consolidation and deployment
 
 Work ran 26 to 27 December 2026 and is complete.  This section was written on
 31 December, after `kgm-project-state` existed.  This effort created
@@ -89,7 +89,7 @@ then built on.
   styles, and the skills' full text.  A chat session cannot read that folder, so it
   has to come from Claude Code reporting on itself.
 
-## 2026-12-22, Chat 2
+## 2026-12-22, machine-level rule file installation
 
 Work ran 22 December 2026 and is complete.  This section was written on
 31 December, after `kgm-project-state` existed.  It predates the 26 to 27 December
