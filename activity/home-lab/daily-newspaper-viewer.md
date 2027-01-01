@@ -12,7 +12,7 @@ reads it, how the edition reaches that device, and how it is refreshed.  The
 generator runs in the AI Stuff project and is not covered here; where this
 project and AI Stuff disagree about how an edition is produced, AI Stuff is
 correct.  Detail lives in `claude/HomeLab_NewspaperViewer.md`.  The closeout of
-28 December is recorded in `home-lab-state-todo-review.md`, which is the section
+28 December is recorded in `home-lab-state-to-do-review.md`, which is the section
 to read for how the effort ended.
 
 ## 2026-12-31, Chat 1
@@ -110,7 +110,7 @@ activity file even though its closeout did.
 
 - The effort is complete.  Garrett declared The Garrett Gazette done on
   28 December, and the closeout, including what was and was not recorded as
-  confirmed, is in `home-lab-state-todo-review.md`.
+  confirmed, is in `home-lab-state-to-do-review.md`.
 - Nothing in this project now watches the generator, which runs in AI Stuff.  A
   generator change that dropped the viewport or safe-area template changes would
   not be caught here, and the 26 December masthead check was the last

@@ -58,7 +58,7 @@ recorded in an activity file at the time; this one was not.
 
 - `home-lab.md` is complete and pushed.  Its Current state and Decisions sections
   were later moved to 31 December by the newspaper viewer closeout, recorded in
-  `home-lab-state-todo-review.md`.
+  `home-lab-state-to-do-review.md`.
 - The file is 381 lines, past the 200-line review trigger in `AGENTS.md`.  That
   trigger is a read trigger rather than a cap, and the file has not yet been read
   for logged progress.
