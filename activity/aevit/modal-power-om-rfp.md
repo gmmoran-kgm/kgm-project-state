@@ -11,10 +11,58 @@ updated: 2026-12-28
 
 **Done.**
 
-- Work in this chat ran from 18 to 22 December 2026, on the best and final offer
-  (BAFO) package for the 19-project Modal Power solar portfolio O&M RFP.  Earlier
-  work on this RFP, including the bidder evaluation and the 11 December shortlist
-  emails, happened in other chats and is not recorded here.
+- Work in this chat ran from 19 October to 22 December 2026, on the 19-project
+  Modal Power solar portfolio O&M RFP, from bid consolidation through the best and
+  final offer (BAFO) package.  The RFP itself and its bidder response workbook,
+  dated 18 September 2026, predate this chat and were not drafted in it.
+- Built `consolidate_om_bids.py`, which reads each bidder response workbook into a
+  single comparison workbook whose main tab, "Comparison vs ACT", compares every
+  bid with ACT's current contract, vegetation management included.  Blue text is a
+  value copied from a bid; black text is calculated.
+- Consolidated the bid workbooks from ACT, NovaSource, RES, QE Solar, CAMS (with
+  CSS and Servist), Pearce, RNWBL, and SOLV.  ACT's September 2026 reprice proposal
+  was transcribed from its PDF, and ACT's own workbook of 27 October added two ACT
+  proposals.  SOLV priced only its three Texas projects.  CES and Deriva were also
+  loaded; Deriva submitted a remote operations center proposal, not a full-scope
+  bid.  The NovaSource, RES, and QE Solar vegetation options of 2 to 6 November
+  were added as separate columns.
+- The comparison workbook ran from v1 (19 October) to v13,
+  `20261109_ModalPower_OM_Bid_Comparisons_v13.xlsx`, in
+  `O&M Bids Comparisons\working_folder\`.  Hand edits were kept exactly as entered
+  and listed on its Hand Edits tab.
+- Built the Brookfield Request workbook,
+  `20261109_Brookfield_Requested_Tables.xlsx`: year-1 base fee and year-1
+  vegetation fee for each of the 19 projects, by bid, net of each bidder's
+  portfolio discount.
+- Built the GHL workbook, `20261109_OM_RFP_Comp_Matrix-GHL_v13.xlsx`: one row per
+  bid option, giving year-1 base fee, vegetation fee, mobilization, total, fee
+  against the current contract, escalator, dedicated headcount, availability
+  warranty, installed base, and material exclusions.
+- Copies of the comparison, Brookfield, and GHL workbooks in
+  `K-Modal O&M RFP\RFP Docs\O&M Bids\` carry their own version numbers (v11, v9,
+  and v9), which do not match the working folder.
+- 7 December: Gill Howard-Larsen sent the two Porter agreements to draft from.
+  The 2022 Pine Gate O&M agreement (PGR 2022 Fund 8, 26 October 2022), assigned to
+  ACT Power Services out of the PGR bankruptcy and lender approved, is the template
+  for the Term Sheet.  The 2023 ACT Power Services and Pine Gate O&M agreement
+  (13 December 2023), no longer in place, is the template for the Scope of Work,
+  with every 2022 scope item kept and the RFP scope added.
+- Drafted the Term Sheet to follow the 2022 agreement section by section, and the
+  Scope of Work to follow the 2023 Exhibit B-1 numbering and layout.  RFP and
+  question-and-answer log data supersede the template text where they apply.  An
+  INTERNAL Sources copy of the Term Sheet and an Internal Note recorded where each
+  term came from.
+- 9 December: first drafts sent to Gill (Term Sheet v5, Scope of Work v6, Internal
+  Note v8).  15 December: the baseline set (Term Sheet v6 with its INTERNAL Sources
+  copy, Scope of Work v7, Internal Note v10), held in
+  `document_updates\1_current_versions\`.
+- Drafted the two bidder notice emails, one for bidders not advancing and one for
+  bidders advancing to the BAFO stage.  Circulated 10 December to Gill, Mark
+  Reusser, and Tomas Hayes; Mark and Gill had no comments.
+- 11 December: Garrett sent the not-advancing notice to CES, CAMS, Deriva, Pearce,
+  RNWBL, and SOLV, with SOLV confirmed out by Gill that morning.  Garrett sent the
+  shortlist notice to NovaSource, QE Solar, and RES.  Gill notified ACT (Kyle
+  Cooper) the same day.
 - Revised the Term Sheet with Appendix A (Energy-Based Availability Warranty)
   through v26, and Appendix B (Scope of Work) through v20, across review rounds
   from Gill Howard-Larsen and Tomas Hayes on 18, 20, 21, and 22 December.
@@ -66,11 +114,9 @@ updated: 2026-12-28
 
 - The package went to the shortlisted bidders on 22 December 2026.  The effort is
   paused until bidder responses or new client feedback arrive.
-- Gill's 22 December email names ACT, NovaSource, QE Solar, and RES as recipients.
-  QE Solar was not on the 11 December shortlist sends.  Who sent to ACT and QE
-  Solar is not recorded here.
-- The draft cover email asked for best and final offers by Friday, 15 January
-  2027.  Whether the sent emails kept that date is not recorded here.
+- On 22 December Garrett sent the package to NovaSource, QE Solar, and RES, and
+  Gill sent it to ACT (Kyle Cooper).
+- The sent emails ask for best and final offers by Friday, 15 January 2027.
 - Final files:
   `OneDrive\Documents\4_Aevit Solutions\202609_ModalO&M\document_updates\12_dec22_final_updated_versions\`.
   Earlier rounds are in folders 1 to 11 beside it.
@@ -79,10 +125,16 @@ updated: 2026-12-28
     comment was removed from the sent file, but the wording was not changed.
   - Item 31(ix) still refers to a letter of credit under Section 7.01, which no
     longer requires one.
-  - Four points held for Gill: the Brookfield wording in the HSSE document, the
-    internal title field of the Data Governance PDF, the "which Owner will
-    provide" wording in Exhibits J to L, and who sends to ACT and QE Solar.
+  - Three points held for Gill: the Brookfield wording in the HSSE document, the
+    internal title field of the Data Governance PDF, and the "which Owner will
+    provide" wording in Exhibits J to L.
   - Square brackets remain: 8 in the Term Sheet and 1 in the Scope of Work.
   - The footers still read "Draft for discussion only."
+  - How many of the 19 projects are operating.  `aevit.md`, Current state, says
+    sixteen, as does Section 6.1 of the 19 December knowledge transfer document
+    in the claude.ai project.  The Term Sheet sent on 22 December, item 1 (d),
+    says "All nineteen Projects are operating," with Limewood, Rio Lago, and Old
+    Hayneville reaching commercial operation in the fourth quarter of 2026.  No
+    decision has been made on which is correct.
 - The build scripts used in this chat lived in a temporary cloud workspace and are
   not kept.
