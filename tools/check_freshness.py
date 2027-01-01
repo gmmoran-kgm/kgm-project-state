@@ -4,10 +4,13 @@ For each project file, reads the `repositories` list from its front matter and
 the newest `Updated:` date from its sections, then reports each repository's most
 recent commit and how many commits were made after that date.
 
-This is a report and not a gate.  It always exits zero.  It reads `.git` in each
-repository named, so it runs where those repositories are visible, which means
-Claude Code or PowerShell.  A chat session holding only this folder will see every
-path reported as not found.
+This is a report and not a gate.  It always exits zero.
+
+Each repository is looked for at the path recorded in the front matter.  Where that
+path does not resolve, which is every path in a chat session because a chat reaches
+the same folders at a different spelling, the repository's own name is looked for
+beside this repository instead, and the path actually used is printed.  A
+repository that is not reachable either way reports as not found.
 
 Usage:
     python tools/check_freshness.py
@@ -35,6 +38,33 @@ def git(repo, *args):
     if done.returncode != 0:
         return None
     return done.stdout.strip()
+
+
+def resolve(repo):
+    """Find a repository named in the front matter.
+
+    Returns (path, used) where used is the path actually searched when it is not
+    the recorded one, so a wrong match is visible rather than silent.
+    """
+    recorded = Path(repo)
+    try:
+        if recorded.is_dir():
+            return recorded, None
+    except OSError:
+        pass
+    # The recorded path is a Windows path.  A chat session reaches the same folder
+    # under a different root, so fall back to the repository's own name beside this
+    # one.  Split on both separators, since a backslash is an ordinary character
+    # outside Windows.
+    name = repo.replace("\\", "/").rstrip("/").rsplit("/", 1)[-1]
+    if name:
+        beside = ROOT.parent / name
+        try:
+            if beside.is_dir():
+                return beside, beside
+        except OSError:
+            pass
+    return None, None
 
 
 def main():
@@ -73,22 +103,18 @@ def main():
             print()
             continue
         for repo in repos:
-            p = Path(repo)
-            try:
-                readable = p.is_dir()
-            except OSError:
-                readable = False
-            if not readable:
-                print(f"  {repo}")
+            print(f"  {repo}")
+            p, used = resolve(repo)
+            if p is None:
                 print("    path not found from here")
                 continue
+            if used is not None:
+                print(f"    found at {used}")
             last = git(p, "log", "-1", "--format=%cI")
             if last is None:
-                print(f"  {repo}")
                 print("    not a readable git repository")
                 continue
             since = git(p, "rev-list", "--count", f"--since={newest}", "HEAD")
-            print(f"  {repo}")
             print(f"    last commit {last[:10]}, {since or '?'} commit(s) after {newest}")
         print()
 

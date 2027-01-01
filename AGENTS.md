@@ -223,10 +223,11 @@ files are current.
 
 Reports, for each project file, the newest commit in each repository it names and
 the number of commits made since that file's newest section date.  It always exits
-zero and never blocks anything.  It resolves the literal `C:\github\...` paths
-recorded in each project file, so it runs from Claude Code or PowerShell.  No chat
-session can run it, whatever is mounted, because a chat session reaches those
-folders at a different spelling and every path reports as not found.
+zero and never blocks anything.  Each repository is looked for at the path recorded
+in the project file, and where that does not resolve, by its own name beside this
+repository.  So it reports on every repository from Claude Code or PowerShell, and
+from a chat session on whichever repositories are mounted.  Where the path used is
+not the recorded one it is printed, so a wrong match is visible.
 
     python tools/check_terms.py
 
@@ -256,7 +257,9 @@ None of these checks can tell whether a project file is true.  Only reading it c
   paths from the front matter, which a chat session reaches at a different
   spelling, so every repository reports "path not found from here," including this
   one.  The first reading of that output blamed reachability, which was wrong and
-  put a false statement into `KICKOFF.md` for two days.
+  put a false statement into `KICKOFF.md` for two days.  The script now falls back
+  to the repository's own name beside this one, so a chat session does report on
+  whatever is mounted.
 
 ## Committing
 

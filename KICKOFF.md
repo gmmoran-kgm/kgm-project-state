@@ -121,10 +121,10 @@ owns repositories under `C:\github`, and it changes four things.
   alone.  Anything committed is recoverable; anything untracked is not.
 - **More than one repository is in reach.**  Confirm which one you are in before
   staging or committing.
-- **The freshness check still does not run.**  It resolves the literal
-  `C:\github\...` paths recorded in the front matter, and a chat session reaches
-  those folders at a different spelling, so every repository reports "path not
-  found from here."  Mounting the whole tree does not change that.
+- **The freshness check reports on everything.**  It falls back to finding each
+  repository by its own name beside this one, so a full mount resolves all of them.
+  A session with only this folder mounted resolves none, which is correct rather
+  than broken.
 
 ## 5.  What was built on 28 December 2026
 
@@ -198,12 +198,13 @@ What it is for: a project file that says one thing while its repositories have
 moved on twenty commits is probably behind.  The check cannot tell you whether a
 file is true, only whether the work has moved since the file was written.
 
-**It does not run from a chat session, whatever is mounted.**  It resolves the
-literal `C:\github\...` paths recorded in the front matter.  A chat session reaches
-those same folders at a different spelling, so every repository reports "path not
-found from here," including `kgm-project-state` itself.  Mounting the whole of
-`C:\github` does not change that.  The check runs from Claude Code or from
-PowerShell, where those paths resolve.
+**What it can see depends on what is mounted.**  Each repository is looked for at
+the recorded `C:\github\...` path first.  A chat session reaches those folders at a
+different spelling, so the recorded path never resolves there, and the check then
+looks for the repository by its own name beside this one.  A repository that is
+mounted is found that way, and the path actually used is printed.  One that is not
+mounted reports "path not found from here."  From Claude Code or PowerShell the
+recorded path resolves directly and every repository is reported.
 
 Run it as the last step regardless, and report the result:
 
