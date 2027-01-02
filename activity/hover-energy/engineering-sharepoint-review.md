@@ -435,3 +435,15 @@ heading carries the date the section was written, 1 January 2027, as the format 
   and is now recommended down to 3 by reading them again.  **Escalating a row because its category
   sounds like a judgment is not the same as checking whether it is one.**  The cost of the first framing
   would have been 20 decisions of Garrett's time where 3 were owed.
+- **Question 6.5 decided by Garrett, 1 January 2027: fold them in.**  The 18 remaining escalated rows go
+  into the 6.3 verification pass rather than to him.  **That pass now covers a random 10 of the 56 value
+  fails plus all 18 escalated rows, 28 rows in total, each read at the mirror page before any of the 284
+  corrections is applied.**
+- **A6 and A7 are fully settled and nothing in either waits on Garrett.**  6.1 all 284 made; 6.2 approved
+  by category; 6.3 verification first; 6.4 items 126 and 79 confirmed and item 3 passing; 6.5 the 18
+  folded in; 7.1a records and prose together under the binding rule.
+- **The relay message went to the Lit Review chat on 1 January 2027.**  It carries both decisions, the
+  binding rule, the three page readings with their evidence, the item 244 mathematics, the 115 and 116
+  merge, the Du thesis caption defect marked as text-only evidence, and both corrections this chat made
+  to its own counts, so that chat does not inherit them.  **The Lit Review chat now owns the 6.3 brief
+  for Claude Code and then task B3.**
