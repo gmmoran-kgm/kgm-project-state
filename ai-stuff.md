@@ -116,11 +116,14 @@ Updated: 2027-01-02
   panel rather than the `/mcp disable` command, because these carry `Config
   location: claude.ai` and the command reaches only locally configured servers.
   `/doctor` proposed the command, which does not work for them.  Measured with
-  `/context`:  Granola alone cost 12.4k tokens against the 5,500 estimated, and
-  removing the other five took 158 tools out for roughly 0.6k more.  The cost sat
-  in Granola's tool schemas, about 530 tokens each against a 30-token average,
-  rather than in the number of connectors, so a tool count is a poor predictor and
-  the estimates were wrong in both directions.
+  `/context`:  disabling Granola in `hover-engineering-index` took the session
+  from 69.1k to 56.6k, so it cost 12.4k against the 5,500 estimated.  Comparing
+  that session with `hover-technical-library`, where all six are off, the other
+  five account for about 0.6k:  158 fewer tools left the MCP tools category
+  unchanged at about 8k, and only the MCP server instructions fell, from 4.9k to
+  4.1k.  The cost was in Granola's tool schemas, about 530 tokens each against a
+  30-token average, not in the number of connectors.  A tool count is therefore a
+  poor predictor, and the estimates were wrong in both directions.
 - 2027-01-02.  The setting `"permissions": {"defaultMode": "auto"}`, which
   `/doctor` proposed for `settings.json`, is declined.  Terminal and VS Code
   sessions already start in auto mode, so it would change little, and that file
@@ -307,7 +310,7 @@ Updated: 2027-01-02
   names no plugin skill.  Garrett decided on 2027-01-02 to disable the unused
   connectors in Claude Code and to leave the plugins alone until it is known
   whether a `/plugin` toggle is account-wide.  The disabling was done the same
-  day, and the measured result is recorded as a decision below.  Whether a
+  day, and the measured result is recorded as a decision above.  Whether a
   `/plugin` toggle is account-wide is still unknown.
 - `settings.json` is not under version control and has no deploy or sync check.
 - The `autoMode` `environment` list in `settings.json` applies to every repository

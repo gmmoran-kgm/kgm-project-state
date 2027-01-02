@@ -1,7 +1,7 @@
 ---
 project: AI Stuff
 effort: AI Stuff project file review
-chats: [external findings verified and the first corrections applied, full read against the cross-project test]
+chats: [external findings verified, corrections applied, and the Claude Code reports obtained, full read against the cross-project test]
 updated: 2027-01-02
 ---
 
@@ -194,7 +194,7 @@ all of them.
   `hover-energy.md` was last committed that day by an edit that left those three
   sections alone.
 
-## 2027-01-02, external findings verified and the first corrections applied
+## 2027-01-02, external findings verified, corrections applied, and the Claude Code reports obtained
 
 An external read-only review of `ai-stuff.md` was carried out in ChatGPT against
 commit `28fae46` and handed over as eight findings.  This chat verified each
@@ -245,6 +245,9 @@ second stage and has not been run.
   records.  Corrected its release routine to name the file being staged, removed
   the clause in its scenario-db paragraph that claimed a difference no longer
   present, and noted the amendment in its header.
+- Guided and measured the connector disabling that `/doctor` prompted, in both
+  repositories Claude Code is used in, and established that `/mcp disable` does not
+  reach a connector whose `Config location` is `claude.ai`.
 - Checked the four machine-wide rules that document carries against
   `standing-instructions.md`.  One is present, one has an adequate Claude Code
   form, and two are chat-side candidates now recorded as an open question.  No edit
