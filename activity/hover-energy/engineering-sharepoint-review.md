@@ -633,3 +633,13 @@ heading carries the date the section was written, 1 January 2027, as the format 
   **Their own parse had the fault; this chat's indexing is what avoided it.**
 - **Lesson.  A caution about method deserves the same check as a caution about a number.**  The right
   answer was to re-run the parse both ways and compare, not to argue from how the code was written.
+- **Question 6.9 decided by Garrett, 1 January 2027: 6.9c.**  A follow-on pass of 27 page renders after
+  B9 lands, then the 27 R3 rows apply under category approval.  **The protection is not free, as he was
+  wrongly told at 6.7, but it is cheap in the right currency**: 27 page renders is roughly a third of B9,
+  where 27 decisions is an evening of his time.  Category approval from 6.2 is kept and the rows where the
+  register holds nothing behind the statement still get checked.
+- **A6 and A7 are now closed for the second time, and this time nothing is misstated.**  6.1 all
+  corrections made; 6.2 by category; 6.3 verification first; 6.4 items 126 and 79 confirmed and item 3
+  passing; 6.5 the 18 escalated rows folded in; 6.6 the convention narrowed to two pages; 6.7 category
+  approval governing the R3 rows; 6.8 the fourth blockage entry approved; 6.9c the 27 checked in a
+  follow-on pass.  **Scope: 273 rows and 285 to 289 summary lines.**
