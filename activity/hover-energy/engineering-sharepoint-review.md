@@ -603,3 +603,17 @@ heading carries the date the section was written, 1 January 2027, as the format 
   records at 18:07.
 - **Lesson.  When a row belongs to another chat's register, ask before concluding it was misrecorded.**
   This chat came within one message of telling Garrett that his own decision had been invented.
+- **Questions 6.7 and 6.8 decided by Garrett, 1 January 2027, settling the two-framing conflict.**
+  - **6.7: category approval governs the 34 R3 rows.**  The per-item gate from question 94 option 3 is
+    replaced by a requirement that the verification pass report every R3 row whose statement it cannot
+    support at the page.  He took category approval at 6.2 so as not to spend decisions row by row, and
+    the gate spent 27; the protection it existed for comes from a pass already rendering those pages.
+  - **6.8: the fourth blockage entry, item 129 line 147, is approved with the other three.**  It had no
+    approval under either framing, and it states that the HE4.5 model test has no recorded blockage,
+    which is false on Hover's own `ANSWERS.md`.
+- **The scope is settled: 273 rows, and 285 to 289 summary lines.**  Nothing in A6 or A7 now waits on
+  Garrett, and no rows are gated.
+- **The figure moved five times and every move came from reading further into one document**, not from
+  new information: 284 table rows, 263 on clearing all page-only rows, 272 from this chat parsing the
+  table and never reading the prose between tables, 273 once the fourth blockage entry in that prose was
+  found, and then the separate line count once the dependent-lines section was read.
