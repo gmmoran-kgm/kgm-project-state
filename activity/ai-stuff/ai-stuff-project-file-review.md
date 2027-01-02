@@ -71,19 +71,21 @@ all of them.
 
 - Stage two is applied.  The file remains above 200 lines, and what remains is
   decisions, open items, and locations rather than logged progress.
-- Three further items are put to Garrett and none is applied.  Item 46 is the
-  "Current state" entry on the four machine-wide rules, which is a dated result.
-  Item 47 is two inaccurate references in the open question on two chat-side rules.
-  Item 48 is `git push origin master` in `claude/github-repo-conventions.md`
-  section 7, for a repository renamed to `main` on 27 December 2026.
-- Six faults were found outside `ai-stuff.md` and left alone.  The sweep's live prompt
-  still states the two superseded coverage gaps.  `AGENTS.md` under "Verification"
-  omits the fifth rule of `check_activity.py`.  `CLAUDE.md` says a chat session cannot
-  run `check_freshness.py`, and it can.  `claude/consulting-board-sweep-config.md`
-  describes `sweeplog` as holding pass records only.  `claude-code-workflow-build-out.md`
-  names two documents as held in this project, and neither is there.  `aevit.md`
-  lines 359 to 362 describe the sweep document as it stood before 28 December 2026,
-  which is the Aevit project's to correct.
+- Four further items, 46 to 49, were approved by Garrett and applied afterward,
+  taking `ai-stuff.md` to 409 lines.  The dated check of the four machine-wide
+  rules left "Current state", and the section below holds its result.  The open
+  question on chat-side rules now names one rule rather than two, because
+  `chat-instructions.md` line 56 already states that `C:\github` stays outside the
+  sync clients.  `claude/github-repo-conventions.md` section 7 now pushes `main`
+  rather than `master`.  `AGENTS.md`, `CLAUDE.md`, and
+  `claude/consulting-board-sweep-config.md` were each corrected on one stale
+  statement.
+- Three faults outside `ai-stuff.md` are left alone.  The sweep's live prompt
+  still states the two superseded coverage gaps, and changing it was barred in
+  this stage.  `claude-code-workflow-build-out.md` names two documents as held in
+  this project, and neither is there.  `aevit.md` lines 359 to 362 describe the
+  sweep document as it stood before 28 December 2026, which is the Aevit project's
+  to correct.
 - Not checked:  `hover-digital-twin` and `hover-vawt-aero` for escalation condition 1,
   and `claude/aevit-weekly-summary-automation.md`, because none was reachable here.
 - The three reports asked of Claude Code are still open and are listed in the section

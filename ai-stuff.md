@@ -59,12 +59,6 @@ Updated: 2027-01-02
   not use local AI.
 - No evaluation gate has ever run, because the synthetic test material it needs
   does not exist.
-- The four machine-wide rules carried by `claude/github-repo-conventions.md` were
-  checked against `standing-instructions.md` on 2027-01-02.  The canonical filename
-  and issued-document naming rule is there under "File naming and versions".  The
-  push-before-a-Claude-Code-effort rule is chat-side and has an adequate Claude Code
-  form under "Session start", which checks for unpushed work and asks before
-  proceeding.  The other two are recorded under "Open questions".
 - This project owns the general tooling knowledge and the nine-check verification
   routine, both held in `claude/tooling-knowledge.md`.  They came from the Aevit
   project on 28 December 2026.
@@ -244,16 +238,15 @@ Updated: 2027-01-02
   done rather than something new to learn.
 - Entry 69, patent and invention disclosure drafting, is the fourth failing entry.
   It is independent of the repaired cluster and has never been examined.
-- Two rules that govern every repository sit outside
-  `kgm-agent-rules/chat-instructions.md` and may belong in it:  that `C:\github`
-  sits outside the sync clients, recorded as a decision here and in
-  `claude/new-repo-setup.md`, and that a chat session committing in a connected
-  folder must request file deletion permission first, recorded only in
-  `kgm-project-state/AGENTS.md` and therefore absent for every other repository.
-  Neither is in `standing-instructions.md`, which is correct, because both are
-  chat-side rather than Claude Code rules.  Adding either desynchronizes
-  `chat-instructions.md` from the account settings field until Garrett pastes it
-  across, so both are held.
+- One rule that governs every repository is missing from
+  `kgm-agent-rules/chat-instructions.md` and may belong in it: a chat session
+  committing in a connected folder must request file deletion permission first.
+  It is recorded in `kgm-project-state/AGENTS.md` and `KICKOFF.md`, which cover
+  this repository only, and in section 9 of `claude/github-repo-conventions.md`,
+  which covers the Hover repositories.  It is not in `standing-instructions.md`,
+  which is correct, because it is a chat-side rule rather than a Claude Code one.
+  Adding it desynchronizes `chat-instructions.md` from the account settings field
+  until Garrett pastes it across, so it is held.
 - Whether the three-level instruction architecture conflicts with the guidance to
   trim a large instruction file is not closed.  The architecture moved rules up to
   the machine level on 27 December 2026, on the finding that the defect was
