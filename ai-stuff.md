@@ -109,6 +109,18 @@ Updated: 2027-01-02
 ## Decisions made and their dates
 Updated: 2027-01-02
 
+- 2027-01-02.  Six claude.ai connectors are disabled in Claude Code in the two
+  repositories Garrett uses it in, `hover-engineering-index` and
+  `hover-technical-library`:  Granola, Microsoft 365, Slack, both Gmail accounts,
+  and Google Drive.  The action is per repository and runs through the `/mcp`
+  panel rather than the `/mcp disable` command, because these carry `Config
+  location: claude.ai` and the command reaches only locally configured servers.
+  `/doctor` proposed the command, which does not work for them.  Measured with
+  `/context`:  Granola alone cost 12.4k tokens against the 5,500 estimated, and
+  removing the other five took 158 tools out for roughly 0.6k more.  The cost sat
+  in Granola's tool schemas, about 530 tokens each against a 30-token average,
+  rather than in the number of connectors, so a tool count is a poor predictor and
+  the estimates were wrong in both directions.
 - 2027-01-02.  The setting `"permissions": {"defaultMode": "auto"}`, which
   `/doctor` proposed for `settings.json`, is declined.  Terminal and VS Code
   sessions already start in auto mode, so it would change little, and that file
@@ -279,10 +291,12 @@ Updated: 2027-01-02
 - Unused plugins and connectors load into every Claude Code session.  Over 50
   sessions from 5 December 2026 to 1 January 2027, `/doctor` found nine plugins
   with no use since install and 14 connectors with no use, adding about 12,000
-  tokens per session, of which the Granola connector is about 5,500.  The skill
-  list is already being shortened to fit its limit, which can make Claude pick the
-  wrong skill, so this risks wrong results and not only cost.  Every figure is an
-  estimate, and `/context` gives exact ones.
+  tokens per session, of which the Granola connector is about 5,500.  Those
+  figures are estimates, and two of them were measured wrong on 2027-01-02, as
+  recorded under "Decisions made and their dates".  The skill list is still being
+  shortened to fit its limit, which can make Claude pick the wrong skill, so this
+  risks wrong results and not only cost.  The connector work does not touch that,
+  because skills come from the plugins, which were left alone.
 - The "Remove" verdicts in that run cannot be taken at face value, because the
   window covers Claude Code sessions only.  The task sweep reads Granola,
   Microsoft 365, Slack, and one Gmail account, and the Garrett Gazette reads the
@@ -291,10 +305,10 @@ Updated: 2027-01-02
   `hover-workbook-repo` and marked them "Keep".  The sweep does not depend on the
   `gm-project-board` plugin:  its task lists no enabled plugin and its prompt
   names no plugin skill.  Garrett decided on 2027-01-02 to disable the unused
-  connectors in Claude Code, which the report scopes to the project it ran in,
-  `hover-technical-library`, and to leave the plugins alone until it is known
-  whether a `/plugin` toggle is account-wide.  The disabling is not yet confirmed
-  as done.
+  connectors in Claude Code and to leave the plugins alone until it is known
+  whether a `/plugin` toggle is account-wide.  The disabling was done the same
+  day, and the measured result is recorded as a decision below.  Whether a
+  `/plugin` toggle is account-wide is still unknown.
 - `settings.json` is not under version control and has no deploy or sync check.
 - The `autoMode` `environment` list in `settings.json` applies to every repository
   but was written for `hover-technical-library`.  Its "Source control", "Trusted

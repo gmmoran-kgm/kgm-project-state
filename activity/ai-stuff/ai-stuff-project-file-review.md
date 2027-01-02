@@ -277,12 +277,11 @@ second stage and has not been run.
 
 **Where it stands.**
 
-- Stage one is applied and committed.  Stage two, the read of the whole file
-  against the test of whether another project needs to know each line, has not been
-  run.  No
-  defect is carried into it:  the one staleness defect found while verifying the
-  findings, the tool list at lines 46 to 49, was corrected in stage one.  What stage
-  two needs is Garrett's judgment on what to retain, which is why it was separated.
+- Both stages are done.  Stage one applied the verified factual corrections;  stage
+  two ran in its own chat and read the whole file against the test of whether
+  another project needs to know each line.  The one staleness defect found while
+  verifying the findings, the tool list at lines 46 to 49, was corrected in stage
+  one and carried nothing into stage two.
 - Finding 6 is recorded in `ai-stuff.md` as a decision, and the matching wording is
   applied:  a bullet in `AGENTS.md` under "Ground rules" and a paragraph in
   `KICKOFF.md` section 4, approved by Garrett on 2027-01-02 as option A of three.
@@ -293,6 +292,20 @@ second stage and has not been run.
   an open question, because adding either to `chat-instructions.md` desynchronizes
   that file from the account settings field until Garrett pastes it across.
 - Claude Code is barred from writing here by `KICKOFF.md`, so its part in this
-  effort is limited to three reports a chat cannot produce:  `tools\check-sync.ps1`,
-  `tools\check_freshness.py` across every repository, and a read of
-  `C:\Users\garre\.claude` for the open questions about hooks, settings, and skills.
+  effort was limited to four reports a chat cannot produce:  `tools\check-sync.ps1`,
+  `tools\check_freshness.py` across every repository, a read of
+  `C:\Users\garre\.claude`, and `/doctor`.  All four were returned and are recorded
+  in `ai-stuff.md`.  Two of them were delivered only after the first attempt came
+  back missing three of the four, and one arrived in this chat as another effort's
+  output, so a returned report was checked against what was asked before it was
+  used.
+- The connector work that `/doctor` prompted is done and measured.  The finding
+  worth carrying forward is that `/doctor`'s per-component token estimates are not
+  reliable:  Granola measured 12.4k against 5,500 estimated, and five other
+  connectors carrying 158 tools measured about 0.6k combined.  Measure with
+  `/context` before and after rather than acting on the estimate.
+- Two things are left to the next effort that picks them up, neither belonging to
+  this one:  the `tools/check_freshness.py` fix, whose design choice is recorded as
+  an open question, and whether a `/plugin` toggle is account-wide, which decides
+  whether the 84-skill list can be shortened without losing the board and sweep
+  skills in chat.
