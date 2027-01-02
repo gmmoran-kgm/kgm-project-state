@@ -58,14 +58,26 @@ Updated: 2027-01-02
   plugin, and an `autoMode` block of 2 `soft_deny` and 24 `environment` entries.
   It carries no `permissions` block and no `hooks` key, and no project-level or
   managed settings file on the machine adds a permission rule.
+- `/doctor` ran in Claude Code on 2027-01-02.  It marked the deployed `CLAUDE.md`
+  "Keep" at an estimated 2,189 tokens per session, found nothing in the guidance
+  files it read to remove, trim, or move, and found no contradictions.  It also
+  recognized that an edit to that file belongs in `kgm-agent-rules`.  At the
+  machine level, then, the three-level architecture does not conflict with the
+  guidance to trim a large instruction file.  The architecture moved rules up to
+  that level on 27 December 2026, on the finding that the defect was absence
+  rather than duplication.
+- The same run found Claude Code at version 2.1.358, the latest, with background
+  updates off, so it goes stale unless `claude update` is run.  It found six
+  denied commands, each a different call, so there is nothing to pre-approve.
 - Garrett has written no hooks of his own, but hooks do run in Claude Code on this
   machine.  Codex plugin 1.0.6 supplies three: `SessionStart` and `SessionEnd`,
   which run `session-lifecycle-hook.mjs` with a 5-second timeout, and `Stop`,
   which runs `stop-review-gate-hook.mjs` with a 900-second timeout.  The `Stop`
   hook runs a Codex review and can block Claude from stopping.  On 2027-01-02 its
-  review gate was on in one of five saved workspaces, the one named Desktop.
-  Garrett decided that day to turn it off there, and that is not yet confirmed as
-  done.
+  review gate was off in four of the five workspaces with saved Codex settings and
+  on in the one named Desktop, where a stop could wait up to 900 seconds.  That
+  comes from the configuration and not from timing data.  Garrett decided that day
+  to turn it off there, and that is not yet confirmed as done.
 - `kgm-project-state` has held cross-project state since 28 December 2026.  All
   six project files are filled in.  Its contents are listed in its `AGENTS.md`
   under "Structure".
@@ -263,21 +275,42 @@ Updated: 2027-01-02
   which is correct, because it is a chat-side rule rather than a Claude Code one.
   Adding it desynchronizes `chat-instructions.md` from the account settings field
   until Garrett pastes it across, so it is held.
-- Whether the three-level instruction architecture conflicts with the guidance to
-  trim a large instruction file is not closed.  The architecture moved rules up to
-  the machine level on 27 December 2026, on the finding that the defect was
-  absence rather than duplication.  Anthropic's documentation, read 2027-01-02,
-  gives two measures.  The target is under 200 lines per file, because a longer
-  one uses more context and is followed less reliably.  `/status` warns at 40,000
-  characters per file with a 200K context window, and a separate combined limit
-  exists that the page does not state.  `standing-instructions.md`, which is the
-  deployed `CLAUDE.md`, measured 214 lines and 8,756 characters on 2027-01-02.
-  `kgm-project-state/AGENTS.md` measured 395 lines and 20,137 characters the same
-  day, and the three files that load in that repository total 29,262.
+- Whether two long `AGENTS.md` files should be trimmed is not settled.
+  Anthropic's documentation, read 2027-01-02, gives two measures.  The target is
+  under 200 lines per file, because a longer one uses more context and is followed
+  less reliably.  `/status` warns at 40,000 characters per file with a 200K
+  context window, and a separate combined limit exists that the page does not
+  state.  Three files are over the line target and none trips the per-file
+  warning.  `standing-instructions.md`, which is the deployed `CLAUDE.md`,
+  measured 214 lines and 8,756 characters on 2027-01-02, and `/doctor` marked it
+  "Keep".  `kgm-project-state/AGENTS.md` measured 395 lines and 20,137 characters
+  the same day, and the three files that load in that repository total 29,262.
   `hover-digital-twin/AGENTS.md` measured 579 lines and 31,844 characters in late
-  December 2026.  `standing-instructions.md` and both `AGENTS.md` files are over
-  the line target, and none trips the per-file warning.  `/doctor` has still not
-  been run.
+  December 2026.
+- The `/doctor` run does not appear to have covered either long `AGENTS.md`.  The
+  one it called "Keep, already lean" was estimated at 786 tokens.  At the ratio it
+  used for `CLAUDE.md`, which is four characters to a token, that is a file of
+  about 3,144 characters, while `kgm-project-state/AGENTS.md` would be about 5,034
+  tokens and `hover-digital-twin/AGENTS.md` about 7,961.  A run started in each of
+  those two repositories would settle the question.
+- Unused plugins and connectors load into every Claude Code session.  Over 50
+  sessions from 5 December 2026 to 1 January 2027, `/doctor` found nine plugins
+  with no use since install and 14 connectors with no use, adding about 12,000
+  tokens per session, of which the Granola connector is about 5,500.  The skill
+  list is already being shortened to fit its limit, which can make Claude pick the
+  wrong skill, so this risks wrong results and not only cost.  Every figure is an
+  estimate, and `/context` gives exact ones.
+- The "Remove" verdicts in that run cannot be taken at face value, because the
+  window covers Claude Code sessions only.  The task sweep reads Granola,
+  Microsoft 365, Slack, and one Gmail account, and the Garrett Gazette reads the
+  second Gmail account, all as scheduled chat tasks the window does not see.
+  `/doctor` applied the same reasoning itself to `hover-aero-proposal-check` and
+  `hover-workbook-repo` and marked them "Keep".  The sweep does not depend on the
+  `gm-project-board` plugin:  its task lists no enabled plugin and its prompt
+  names no plugin skill.  Garrett decided on 2027-01-02 to disable the unused
+  connectors in Claude Code, which the report scopes to the project, and to leave
+  the plugins alone until it is known whether a `/plugin` toggle is account-wide.
+  The disabling is not yet confirmed as done.
 - `settings.json` is not under version control and has no deploy or sync check.
 - The `autoMode` environment entries in `settings.json` were written from a
   `hover-technical-library` session, and the "Source control", "Trusted repo", and
@@ -319,6 +352,15 @@ Updated: 2027-01-02
   deployed and verified the way the instruction file is, remain the target.  The
   guards, the deploy tooling, and the deploy are not done.  The effort is in
   progress and has no activity file yet.
+- `/doctor` proposed adding `"permissions": {"defaultMode": "auto"}` to
+  `settings.json`, which applies to every project.  It was declined in that
+  session and not applied, and Garrett has not ruled on it.  It bears on the
+  guards, because that file has no `permissions` block, no version control, and no
+  sync check.  It would change less than it appears to:  the documentation, read
+  2027-01-02, says a terminal or VS Code session already starts in auto mode from
+  version 2.1.283 when no settings file sets a mode.  It also says auto mode by
+  default allows a push to the working repository without a prompt, so until the
+  guards are deployed a no-push rule is text alone.
 - Whether subagent definitions are canonical in `kgm-agent-rules` with a deploy, or
   per repository, is undecided.
 - Escalation condition 1, solver assumptions, was decided to move to the repository
