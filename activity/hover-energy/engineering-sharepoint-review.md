@@ -526,3 +526,24 @@ heading carries the date the section was written, 1 January 2027, as the format 
 - **Lesson.  A negative result is worth as much as a positive one when it is stated with its reach.**  The
   sweep found nothing, and the useful output was learning why the detector cannot work and which corpus
   the class belongs to.
+- **The Lit Review chat's task register checked at Garrett's request, 1 January 2027.  One of the two
+  checks passed and one failed.**
+  - **The 272 is recorded correctly.**  The A6 row, the header, and the scope history all carry it, with
+    the distance measurement and the check-widening point stated plainly, and that chat's three withdrawn
+    claims recorded.
+  - **Task A4 attributes a decision to Garrett that he did not make here.**  It reads that "A6's answer
+    here held back the 34 rows where no finding covers the statement."  **Nothing he answered in this chat
+    held back 34 rows.**  The 34 are the R3 group.  Question 6.1 offered all 284, the 84 fails, or 152,
+    and he took all 284; 6.2 to 6.6 and 7.1 said nothing about R3.
+  - **And the document contradicts itself on it**, stating the scope is 272 and that 34 rows are held
+    back, without reconciling the two.
+  - **The overlap that the A4 row calls unknown is 7, computable without a run.**  Of the 19
+    verify-at-page rows, 11 are R1, 1 is R2, and **7 are R3**: library items 38, 114, 115, 116, 157, 174,
+    and 198.  So **7 of the 34 are already in the verification pass and 27 are not.**
+  - **The coordination hazard behind it: A6 belongs to that chat's task register but was decided in this
+    one.**  If both chats put A6 to Garrett under different framings, there are two A6 answers and they
+    need not agree.  Raised as a question rather than an assertion, since this chat cannot see what was
+    asked there.
+- **Lesson.  Check the other chat's record of your own decisions, not only its analysis.**  The scope
+  figure was right and the attribution of the decision was wrong, and only the second kind of error puts
+  words in Garrett's mouth.
