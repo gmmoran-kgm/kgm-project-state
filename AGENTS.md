@@ -330,7 +330,8 @@ lines are printed.  Lower-case terms are never reported.
 Reports activity files that breach the format under "Activity files": a missing
 front matter field, a file name and effort name that do not carry the same
 substantive words, sections out of newest-first order, an `updated:` field that
-does not match the newest section, or a section missing one of its three headings.
+does not match the newest section, a section missing one of its three headings, or a
+chat or session ordinal in a section heading or the `chats:` list.
 It always exits zero and never blocks anything.  It cannot tell whether a section
 is true, whether a label describes what that chat contributed, or whether the
 `chats:` list holds one entry per chat, because nothing in a file identifies which
