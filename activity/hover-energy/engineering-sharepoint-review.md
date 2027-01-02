@@ -547,3 +547,28 @@ heading carries the date the section was written, 1 January 2027, as the format 
 - **Lesson.  Check the other chat's record of your own decisions, not only its analysis.**  The scope
   figure was right and the attribution of the decision was wrong, and only the second kind of error puts
   words in Garrett's mouth.
+- **The Lit Review chat's 273 is right, and this chat's method is what missed it.**  `corrections.md`
+  line 357 carries a fourth blockage entry as prose, item 129 line 147, marked "not in the brief or in
+  the row count."  The table holds 284 rows, confirmed by recount.  **This chat built a parser and
+  counted table rows; that chat read the file.**  The same lesson this chat wrote about their schema
+  claim, turned back on it.
+- **But 273 is not the end of it, and reading to the end of the file shows why.**  A section headed
+  "Other lines the same change touches" names **18 further summary lines outside the row count**: item
+  12 line 66, item 121 line 94, item 114 line 41, item 93 line 27, item 246 lines 32 and 38 to 40, item
+  204 lines 23 to 25 and 27 and 34 to 37, and item 124 lines 28 and 29.
+  - **Two fall away** with the convention, being item 124's, since its parent row is among the 12 cleared
+    at two pages.
+  - **Twelve stand**: item 204's eight, whose parent row sits 22 and 26 pages out, plus items 12, 121,
+    114, and 93.
+  - **Four are unresolved**, item 246's, because that item has two page-only rows, line 24 cleared as
+    adjacent and line 90 standing at three pages, and the text says only "the rows listed."
+  - **So the row scope is 273 and the number of summary lines to edit is 285 to 289.**  A row and a line
+    are not the same unit, and the reports have been counting rows while B3 will edit lines.
+- **Their commit `1a3254f` contradicts their own message.**  Its subject ends "scope is 272" and
+  `ANSWERS.md` line 130 still reads "scope is therefore **272, not 263**."  Their message says 273.
+  Theirs to fix, and it is now at least the fifth revision of this figure.
+- **`corrections.md` also records what was not checked**, including that a blockage statement phrased
+  without the word "blockage" would be missed, which is how the fourth went unfound until this evening.
+- **Lesson, and it is this chat's own.  Counting a table is not reading a file.**  The scope figure has
+  moved 284, 263, 272, 273, and now 285 to 289, and every move came from someone reading further into the
+  same document rather than from new information.
