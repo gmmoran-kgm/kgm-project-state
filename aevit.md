@@ -303,7 +303,7 @@ Updated: 2027-01-01
   by hand.
 
 ## Where the work lives
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 - The project has no repository.  The front matter repositories list is empty, so
   `tools/check_freshness.py` has nothing to check and the section dates are the
@@ -356,10 +356,11 @@ Updated: 2027-01-01
   sit in the AI Stuff project's knowledge as `claude/tooling-knowledge.md`, moved
   there on 28 December 2026.  The nine check names, and the parts of the routine
   specific to the Modal package, stay in the knowledge transfer document.
-- `consulting-board-sweep-config.md` configures the board and the sweep and sits
-  in the AI Stuff project's knowledge, having been moved there on 28 December
-  2026.  Its Downen section implements a fact this project owns, so the section
-  stayed in it.
+- `consulting-board-sweep-config.md` is a record of the board and the sweep and
+  configures nothing.  It sits in the AI Stuff project's knowledge, where it was
+  moved and cut back on 28 December 2026, and it no longer holds a Downen section.
+  The sweep's scheduled task prompt is the only configuration and states the
+  Downen rule in full.
 - The sweep depends on nothing in this project's knowledge.  Its scheduled task,
   `trig_01GXaLLwNmuGbJcDSQRMasEX`, is still bound to this claude.ai project, but
   its prompt was edited on 28 December 2026 to stop reading that document and to
