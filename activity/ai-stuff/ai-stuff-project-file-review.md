@@ -1,0 +1,89 @@
+---
+project: AI Stuff
+effort: AI Stuff project file review
+chats: [external findings verified and the first corrections applied]
+updated: 2027-01-02
+---
+
+# AI Stuff project file review
+
+## 2027-01-02, external findings verified and the first corrections applied
+
+An external read-only review of `ai-stuff.md` was carried out in ChatGPT against
+commit `28fae46` and handed over as eight findings.  This chat verified each
+finding against the sources rather than accepting it, then applied the corrections
+that needed no retention judgment.  The 200-line review trigger itself is the
+second stage and has not been run.
+
+**Done.**
+
+- Established that `ai-stuff.md` was byte-identical to `28fae46` at 431 lines, so
+  every line number in the external review was still valid and no competing edit
+  needed reconciling.  No activity file recorded a project-file review, so no
+  second editing effort was running.
+- Verified Finding 1 by reading the live scheduled task `trig_01GXaLLwNmuGbJcDSQRMasEX`
+  rather than the documentation.  Its prompt states that the prompt is the
+  configuration and instructs a run not to look for
+  `claude/consulting-board-sweep-config.md`.  Found a second error the external
+  review did not name:  lines 366 and 367 claimed the document's Owner section
+  holds the Garrett Downen filter, where the document states that the filter is in
+  the prompt and is not restated there.
+- Verified Finding 2.  Commit `a3e8884` is real, dated 2026-12-28, but two later
+  commits touched `standing-instructions.md` on 2027-01-01, `958c8a7` and
+  `2797f2a`.  The recorded hash was wrong within four days of being written.
+- Verified Finding 3 mechanically.  `GLOSSARY.md` defines PCIe, and
+  `tools/check_terms.py` now reports only LLC and PDF.
+- Verified Finding 4 by reading the board's `sweeplog` collection directly, 13
+  documents.  Found a defect the external review did not name:  `pass-11` is a
+  cleanup summary carrying neither a source nor a window, so the claim that all
+  eleven backfill records each cover one source was wrong for one of them.
+  Confirmed from the live prompt that run records use the date in America/Denver,
+  which no line of the file stated.
+- Verified Finding 8 and split it.  `kgm-agent-rules/chat-instructions.md` does
+  carry the wording, so the repository half was wrong.  The project-documents half
+  was right:  `claude/claude-model-and-effort-guide.md` describes the mechanism and
+  carries no copy.  Compared the account settings field against the file by
+  normalizing both to whitespace-separated words:  1,607 each, no differing block.
+- Established, against Garrett's first answer, that `claude/github-repo-conventions.md`
+  sits in the Hover Energy project and not this one.  `hover-energy.md` lines 107
+  and 240 and `activity/hover-energy/git-github-repository-setup.md` line 45 all say
+  so, and it is not among this project's 19 documents.  Garrett then decided it is
+  to move here, which is recorded as an open question rather than as a location.
+- Applied nineteen replacements to `ai-stuff.md`, each asserted to match exactly
+  once before writing, taking the file from 431 to 484 lines.
+
+**Tried and not kept.**
+
+- Carrying ChatGPT's claim that the deployed `CLAUDE.md` matched the canonical file
+  byte for byte.  `C:\Users\garre\.claude` cannot be reached from a chat session, so
+  that claim could not be confirmed here and was replaced by the verification
+  procedure instead of a result.
+- Correcting the 28 December 2026 dates to their UTC equivalents.  The precedent in
+  `activity/ai-stuff/consulting-board-sweep-ownership.md` leaves dates written
+  before the UTC ground rule as written, and the scheduled task's own `updated_at`
+  of 2026-12-29T01:29Z confirms the prompt edit was 28 December Mountain time.
+- Rewriting the 2026-12-31 model and effort decision as though the repository copy
+  had always existed.  `chat-instructions.md` was added on 2027-01-01, after that
+  decision, so the entry was true when written and is marked as superseded instead.
+- Restating the `GLOSSARY.md` ownership rule inside the new governing-files rule.
+  Naming it by reference keeps one home per fact.
+
+**Where it stands.**
+
+- Stage one is applied and committed.  Stage two, the read of all 484 lines against
+  the test of whether another project needs to know each line, has not been run.  No
+  defect is carried into it:  the one staleness defect found while verifying the
+  findings, the tool list at lines 46 to 49, was corrected in stage one.  What stage
+  two needs is Garrett's judgment on what to retain, which is why it was separated.
+- Finding 6 is recorded in `ai-stuff.md` as a decision.  The matching wording for
+  `AGENTS.md` and `KICKOFF.md` is drafted and awaits Garrett's approval as a
+  separate change to those two documents.  It is not applied.
+- The move of `claude/github-repo-conventions.md` out of the Hover Energy project is
+  Garrett's to make, and `hover-energy.md` lines 107 and 240 will then need
+  correcting by that project.  The recommendation is to delete the `git add -A` line
+  rather than correct it, since `standing-instructions.md` already prohibits it in
+  every repository.
+- Claude Code is barred from writing here by `KICKOFF.md`, so its part in this
+  effort is limited to three reports a chat cannot produce:  `tools\check-sync.ps1`,
+  `tools\check_freshness.py` across every repository, and a read of
+  `C:\Users\garre\.claude` for the open questions about hooks, settings, and skills.

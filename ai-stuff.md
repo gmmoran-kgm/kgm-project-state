@@ -28,7 +28,7 @@ Updated: 2026-12-28
   reaches this one through that project's handoff document.
 
 ## Current state
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 - The use case catalog is complete and classified.  213 entries were reviewed one
   at a time: 134 kept, 79 declined.
@@ -41,12 +41,17 @@ Updated: 2027-01-01
   `standing-instructions.md`, repository level in each `AGENTS.md`, and a thin
   Claude Code layer in each `CLAUDE.md`.  `AGENTS.md` wins on conflict.
 - `standing-instructions.md` carries 15 sections, ordered by the cost of getting
-  the rule wrong.  It last changed at commit a3e8884, is deployed and verified by
-  hash, and it carries a Project state section pointing at `kgm-project-state`.
+  the rule wrong.  It is canonical in `kgm-agent-rules`, is deployed to
+  `C:\Users\garre\.claude\CLAUDE.md`, and carries a Project state section pointing
+  at `kgm-project-state`.  No commit is recorded here;  git establishes the current
+  revision.  The deployed copy is checked against the canonical one by
+  `tools\check-sync.ps1`, which runs from Claude Code or PowerShell and not from a
+  chat session.
 - `kgm-project-state` was created, committed, and pushed on 28 December 2026.  It
   holds the ground rules for state, the shared glossary, six project files, the
-  index generator, the freshness check, and the activity files.  All six project
-  files are filled in, and none is a stub.
+  activity files, and four tools:  the index generator, the freshness check, the
+  terms check, and the activity format check.  All six project files are filled in,
+  and none is a stub.
 - Local AI is not being pursued.  Only 18 of the 134 kept entries are genuinely
   local-viable.
 - The weekly AI landscape research task is ongoing and is run by Claude.  It will
@@ -74,8 +79,10 @@ Updated: 2027-01-01
   terms appearing in two or more project files and absent from `GLOSSARY.md`, with
   a line of context from each file, and it always exits zero.  Its first run
   returned eight candidates, of which five were defined the same day: KGM, MW-AC,
-  MW-DC, O&M, and X2D.  The other three, LLC, PDF, and PCIe, are general rather
-  than domain shorthand and were left undefined.
+  MW-DC, O&M, and X2D.  Of the remaining three, PCIe was defined on 2027-01-01.
+  LLC and PDF stay out as general rather than domain shorthand and are reported at
+  every run by design.  The governing decision is the 2027-01-01 entry under
+  "Decisions made and their dates".
 - The ten cross-project terms were added to `GLOSSARY.md` on 28 December 2026:
   COD, EoR, EPC, ERCOT, FEOC, HVCB, ITC, MPT, OPGW, and SGIA.  The board term lane
   was promoted with them and removed from this file.  Proposal and pass stayed
@@ -106,10 +113,12 @@ Updated: 2027-01-01
   task prompt.  Each run reads the previous run's record, writes one record to
   `sweeplog/run-YYYY-MM-DD` covering all four sources with dates rather than prose,
   and reports any gap between the previous run's coverage and its own.
-- The eleven backfill records `pass-01` to `pass-11` each cover one source and
-  write the window as free text in three different formats.  That is why the
-  November Granola gap was visible only to a person reading logs.  Run records
-  carry `kind: "run"` so that the two shapes are not confused.
+- Of the eleven backfill records `pass-01` to `pass-11`, the first ten each cover
+  one source and write the window as free text in three different formats, and
+  `pass-11` is a cleanup summary carrying neither a source nor a window.  That is
+  why the November Granola gap was visible only to a person reading logs.  Run
+  records carry `kind: "run"` and the backfill records carry no `kind` field, so
+  the two shapes are not confused.
 - Every staged proposal already carried its source, so that half of the metrics
   improvement existed before 28 December 2026 and was not rebuilt.
 - Four sweep improvements are identified and none is built: per-pass counts of
@@ -136,8 +145,14 @@ Updated: 2027-01-01
   the copy that runs.
 
 ## Decisions made and their dates
-Updated: 2027-01-01
+Updated: 2027-01-02
 
+- 2027-01-02.  This project owns the shared governing files and tools in
+  `kgm-project-state`:  `AGENTS.md`, `KICKOFF.md`, `CLAUDE.md`, `GLOSSARY.md`, and
+  everything under `tools/`.  The ownership covers the repository's shared
+  architecture and its maintenance.  Every other project keeps its own project file
+  and its own activity files.  `GLOSSARY.md` was already assigned on 2026-12-28;
+  this decision covers the rest.
 - 2027-01-01.  A session taking up an existing effort reads the newest section of
   the activity file, then applies two mechanical tests.  A file holding one dated
   section is the whole record.  A newest section whose first line declares it
@@ -179,6 +194,14 @@ Updated: 2027-01-01
   knowledge and it appears in two project files.  `tools/check_terms.py` will go on
   reporting LLC and PDF at every run, which is the check working as designed;  the
   decision is recorded here so that the judgment is not made again each time.
+- 2027-01-01.  The claude.ai chat instruction field is under version control as
+  `kgm-agent-rules/chat-instructions.md`, which that repository's `AGENTS.md` names
+  as the canonical source.  It has no deploy target.  The account settings field is
+  applied by hand, so the two can drift and no script detects it;  comparison is by
+  reading the field against the file.  Read on 2027-01-02 they matched word for
+  word, 1,607 words each, with no differing block.  Line breaks and the two-space
+  convention cannot be compared, because the field is delivered to a session
+  reflowed.
 - 2026-12-31.  A chat's section in an activity file is labeled by what that chat
   contributed, never by an ordinal.  `Chat 1`, `Chat 2`, and every other sequence
   number are barred from a section heading and from the `chats:` list, because the
@@ -192,8 +215,10 @@ Updated: 2027-01-01
 - 2026-12-31.  The model and effort flagging rule is adopted at account level
   rather than in this project, because the work that triggers it lives in the
   Hover Energy and consulting projects while this project is scoped to uses of
-  AI additional to theirs.  The wording is kept in account settings;  no copy is
-  held in this repository or in the project documents.
+  AI additional to theirs.  The wording was then held in the account settings field
+  alone.  That changed on 2027-01-01, recorded above.  No copy is held in the
+  project documents;  `claude/claude-model-and-effort-guide.md` describes the
+  mechanism in its section 8 and does not carry the wording.
 - 2026-12-31.  Obsidian is tabled.  Evaluated for the Hover Engineering
   SharePoint indexing effort and rejected there: it is a viewer rather than an
   indexer, a vault over SharePoint-synced files cuts against keeping
@@ -270,7 +295,7 @@ Updated: 2027-01-01
   because a sync client watching `.git` can capture a file mid-write.
 
 ## Open questions
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 - Entry 193, long-horizon tasks running unattended for hours, is the stated
   priority.  It depends on entry 201, verifying an agent's report against the
@@ -281,7 +306,12 @@ Updated: 2027-01-01
 - Entry 69, patent and invention disclosure drafting, is the fourth failing entry.
   It is independent of the repaired cluster and has never been examined.
 - `claude/github-repo-conventions.md` still specifies `git add -A`, which the
-  machine-level file prohibits in every repository.
+  machine-level file prohibits in every repository.  The document sits in the
+  Hover Energy project's knowledge, because the first repositories were set up in
+  that project.  It is to move to this project, which owns machine-wide repository
+  convention.  Only Garrett can move it, since nothing crosses a project boundary
+  on its own, and `hover-energy.md` lines 107 and 240 will then need correcting by
+  that project.
 - The machine-level `CLAUDE.md` carries rules moved up to it on 27 December 2026,
   on the finding that the defect was absence rather than duplication.  Current
   Claude Code guidance, and `/doctor` itself, treat a large instruction file as
@@ -307,24 +337,24 @@ Updated: 2027-01-01
   non-blocking on 1 January 2027, because `KICKOFF.md` now names `AGENTS.md` in its
   routing paragraph, so a session reaches the reading rule by deliberate reading
   either way.
-- `AGENTS.md` and `KICKOFF.md` in `kgm-project-state` have no stated owner.  The
-  ground rules say who writes each project file and who writes `GLOSSARY.md`, and
-  say nothing about the repository's own governing files.  Commit history shows this
-  project writing both.
+- The ownership decision of 2027-01-02 is recorded here and is not yet stated in
+  `AGENTS.md` or `KICKOFF.md`.  Wording for both is drafted and awaits Garrett's
+  approval, as a separate change to those two documents.
 - This file is over four hundred lines, well past the two hundred line review trigger
-  in `AGENTS.md`, and the review that trigger calls for has not been run.  The
+  in `AGENTS.md`, and the review that trigger calls for is only part done.  The
   trigger calls for reading the file for logged progress, not for deleting anything
   still true, and the test applied to every line is whether another project would
   need to know it.  There is evidence the file is not read end to end:  a 2026-12-28
   line stating that one of the six project files was a stub awaiting the Aevit
   project survived until 1 January 2027, four days after `aevit.md` was filled in,
   and was corrected only because a separate effort happened to read that section.
-  Recommended, not decided, that the review run as its own effort rather than inside
-  another, because it is a read of the whole file against that test and should not
-  ride on the tail of unrelated work.
+  The review is running as its own effort, recorded in
+  `activity/ai-stuff/ai-stuff-project-file-review.md`.  Its first stage, the
+  verified factual corrections, was applied on 2027-01-02.  The read of all 484
+  lines against that test is the second stage and has not been done.
 
 ## Where the work lives
-Updated: 2026-12-28
+Updated: 2027-01-02
 
 - `C:\github\kgm-agent-rules` holds the canonical standing instructions and the
   templates and scripts for starting a new repository.
@@ -349,8 +379,17 @@ Updated: 2026-12-28
   `b5cfcb75-d506-460f-a39d-18c1a29d2fa0`.  It is the document of truth for what
   Garrett owes and when.
 - The board's data is laid out as proposed items at `proposals/<id>`, projects at
-  `meta/state`, repeating tasks at `recurring/<id>`, and sweep logs at
-  `sweeplog/pass-NN`.
+  `meta/state`, repeating tasks at `recurring/<id>`, and sweep records in the
+  `sweeplog` collection, which holds two shapes.  The eleven backfill records
+  `pass-01` to `pass-11` carry no `kind` field:  `pass-01` to `pass-10` each cover
+  one source and write the window as free text, and `pass-11` is a cleanup summary
+  carrying neither.  A scheduled run writes `sweeplog/run-YYYY-MM-DD`, carrying
+  `kind: "run"`, one record per run covering all four sources as dates.  That run
+  date is the date in America/Denver, which is the board's convention and not this
+  repository's UTC.
+- A session looking for the most recent run record queries the `sweeplog`
+  collection where `kind` equals `"run"`, ordered by id descending, limited to one.
+  The backfill records are excluded by that filter and are history only.
 - The board's ten lanes are `hover-lde`, `hover-controls`, `hover-partners`,
   `hover-windtunnel`, `hover-us`, `hover-team`, `aevit-eldora`, `aevit-tresrios`,
   `aevit-modal`, and `kgm-admin`.  Display names carry a middle dot, as in
@@ -360,18 +399,26 @@ Updated: 2026-12-28
   over a fourteen-day window, and reading Outlook, Gmail, Granola, and Slack.
 - It replaced `trig_01ExJp6qbWD6MXeusqJhK9tj`, which is paused rather than deleted
   so that its run history survives, and whose connector list could not take Slack.
-- `claude/consulting-board-sweep-config.md` configures the board and the sweep.  It
-  sits in the claude.ai project "Personal - AI Stuff", having moved there from
-  "Work - Aevit" on 28 December 2026.
-- The Owner section of that document holds the Garrett Downen filter.  The section
-  stays in the document, because the scheduled task reads the document at run time.
-  The fact itself is owned by the Aevit project and is recorded in `aevit.md`.
+- `claude/consulting-board-sweep-config.md` is a record of the board, the scheduled
+  tasks, and the backfill coverage, and is not a configuration.  It sits in the
+  claude.ai project "Personal - AI Stuff", having moved there from "Work - Aevit"
+  on 28 December 2026.  A rule written in it takes effect nowhere.
+- The operative configuration is the scheduled task's own prompt, which carries the
+  ownership rule, the ten project ids, the window, the four sources, the staging
+  format, and the ledger.  It is read and edited in the scheduled task itself, in
+  the claude.ai project "Work - Aevit" to which the task is bound.  The task cannot
+  read this project's knowledge, which is why the prompt and not the document is
+  the configuration.  This project owns the board and the sweep as a mechanism;  the
+  binding is technical and does not move ownership.
+- The Garrett Downen filter is stated in full in that prompt.  The fact itself is
+  owned by the Aevit project and is recorded in `aevit.md`, which is the source for
+  the client-specific facts and ownership rules the sweep applies.
 - `claude/aevit-weekly-summary-automation.md` and the four weekly summary tasks
   stay with the Aevit project.  They draft the weekly Emerald update from the Aevit
   mailbox and are client work rather than a cross-project mechanism.
 
 ## What other projects need to know about this one
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 - An activity file is read by the rule in `kgm-project-state/AGENTS.md` under
   "Reading an activity file".  The newest section is the most recent writing and is
@@ -390,6 +437,10 @@ Updated: 2027-01-01
   takes effect only in a session started after the deploy.
 - Which file a new rule belongs in, and whether text alone is enough, is answered
   by `kgm-agent-rules/AGENTS.md` under "Where a new rule goes."
+- The shared governing files and tools in `kgm-project-state` are written only by
+  this project:  `AGENTS.md`, `KICKOFF.md`, `CLAUDE.md`, `GLOSSARY.md`, and
+  everything under `tools/`.  A project that finds one of them wrong reports the
+  finding and leaves the file alone, as it would for another project's state file.
 - The procedure for setting up a new repository is `claude/new-repo-setup.md` in
   this project.
 - Local AI is not being pursued, so no project should assume a locally hosted model
@@ -418,7 +469,7 @@ Updated: 2027-01-01
   the sweep.  The Aevit project owns it and `aevit.md` records it.
 
 ## Terms used only in this project
-Updated: 2026-12-28
+Updated: 2027-01-02
 
 - Entry, or an entry number such as entry 193: one numbered use case in
   `ai-use-cases-200.md`, carried by the same number through the sorted and
@@ -428,4 +479,6 @@ Updated: 2026-12-28
   working, failing, occasional, or not yet attempted.
 - Proposal, or a staged proposal: a candidate commitment the sweep writes to
   `proposals/<id>` for triage.  It is not a task until Garrett approves it.
-- Pass: one run of the task sweep, logged at `sweeplog/pass-NN`.
+- Pass: one of the eleven one-time backfill runs of 24 and 25 November 2026, logged
+  at `sweeplog/pass-NN`.  A scheduled run of the sweep is not a pass and is logged
+  at `sweeplog/run-YYYY-MM-DD`.
