@@ -447,3 +447,36 @@ heading carries the date the section was written, 1 January 2027, as the format 
   merge, the Du thesis caption defect marked as text-only evidence, and both corrections this chat made
   to its own counts, so that chat does not inherit them.  **The Lit Review chat now owns the 6.3 brief
   for Claude Code and then task B3.**
+- **The Lit Review chat's reply, 1 January 2027.  One correction accepted, one disagreement that does
+  not hold, one figure that does not reconcile.**
+- **Item 244: this chat was wrong and the Lit Review chat is right.**  Derived here independently rather
+  than deferred to.  With wind along +x at speed V and the blade at azimuth θ from +x, position
+  R(cos θ, sin θ), rotating counterclockwise at ωR, the relative wind is (V + ωR sin θ, −ωR cos θ).
+  Against the tangential unit vector (−sin θ, cos θ) that gives −(ωR + V sin θ), and against the radial
+  (cos θ, sin θ) it gives V cos θ, so **α = arctan[cos θ/(λ + sin θ)], which is the printed form.**  At
+  θ = 0 the blade sits at (R, 0) moving across the wind, and α = arctan(1/λ) is its maximum, not zero.
+  **The claim that α must be zero at azimuth zero holds only for the origin rotated 90 degrees**, where
+  the blade moves along the wind.  Both forms are one relation under different azimuth origins, and only
+  McLaren's own definition decides.  Item 244 goes into the verify-at-page set.
+- **The 263 scope does not hold on the convention's own wording, and the gap is check-widening.**  Section
+  4b of `mismatch_trace.md` read in full here.  Garrett's convention of commit `23ba6d4` says a condition
+  may be "printed on a neighbouring page."  Measured against the 21 rows: **8 have the condition strictly
+  adjacent, 4 are two pages away, and 8 are three or more pages away, reaching 15 pages on item 84 and 22
+  and 26 pages on item 204.**  A 26-page gap is not a neighbouring page.
+- **One of the 21 is a genuine defect by the convention's own exclusion.**  Item 169, summary line 51:
+  the record puts 0.363 on page 16, and the trace records that the page picture shows no such sentence
+  there, the extracted text holding a hidden copy.  **Page 16 prints neither the value nor the
+  condition**, which the convention's own "what it does not cover" paragraph calls a defect still.  The
+  Lit Review chat set this row aside as the one exception and then did not carry it into the arithmetic.
+- **The scope is therefore 263, 264, 272, or 276 depending on how wide "neighbouring" is read**, and that
+  is a decision for Garrett, framed as what it is: **widening a check so that rows pass is the standing
+  prohibition in this effort**, so it has to be decided knowingly rather than absorbed.
+- **A7's figure of 23 does not reconcile from here.**  If the page-only rows close, 74 R2 rows remain: 15
+  non-narrow, all of them fails (13 value, 2 equation), and 59 narrow.  Their 23 requires 8 narrow rows
+  inside the verification set, and **zero narrow rows are among the 19 escalated.**  The 6.3 sample draws
+  10 from the 56 value fails, of which 13 are R2, so it would catch about two on average.  Their
+  recommendation to hold the 51 is sound on its logic either way; the figure needs naming.
+- **Their "splitting a finding in two is a schema change" is wrong, though their conclusion stands.**
+  Adding a finding to a record's findings array is an ordinary record edit: this chat did exactly that in
+  the SharePoint register today, adding the page 651 finding to the Simatic record.  The convention is
+  still the better answer, but the reason given should not become precedent against a legitimate fix.
