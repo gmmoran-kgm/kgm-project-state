@@ -572,3 +572,34 @@ heading carries the date the section was written, 1 January 2027, as the format 
 - **Lesson, and it is this chat's own.  Counting a table is not reading a file.**  The scope figure has
   moved 284, 263, 272, 273, and now 285 to 289, and every move came from someone reading further into the
   same document rather than from new information.
+- **The A4 question is resolved: Garrett did answer the 34 R3 rows, in the Lit Review chat, as question
+  94 option 3.**  That chat's A4 row was not a misattribution.  This chat could not see the question and
+  was right to ask rather than assert.  Their wording fault is recorded by them: option 3 said "the 34
+  unsupported statements", which reads as the 13 rows typed `Unsupported` rather than the 34 typed R3.
+- **But option 3's own text reads "All 263", and that scope has since been superseded twice.**  The
+  arithmetic, all of it recounted here:
+
+  | Figure | Composition |
+  | ---: | --- |
+  | 284 | table rows in `corrections.md` |
+  | 285 | plus the fourth blockage entry, item 129 line 147, written as prose outside the row count |
+  | 263 | 284 less all 21 page-only rows, the superseded scope that question 94 was framed on |
+  | 273 | 285 less the 12 the narrowed convention clears |
+
+  **273 less 263 is 10, being the 9 page-only rows that turned out not to be cleared plus the fourth
+  blockage entry.**
+- **The fourth blockage entry is approved under neither framing.**  It sat outside the 284 this chat put
+  to Garrett at question 6.1, and outside the 263 their chat put to him at question 94.  **Item 129 line
+  147 therefore has no approval behind it at all**, and it is a Hover blockage statement, not a minor row.
+- **And the two answers conflict on 27 rows.**  Question 6.2 here approved every correction **by category**,
+  which covers the R3 group.  Question 94 option 3 there **gates the 34 R3 rows** for per-item approval, of
+  which 7 are already in the verification pass and 27 are not.  **Whichever he answered later governs, and
+  only Garrett or that chat's timestamps can say which.**  The substantive point for him: he chose category
+  approval at 6.2 expressly to avoid spending decisions row by row, and question 94 option 3 spends 27.
+- **Their point 5 repeats the 273 finding as new, so the messages crossed.**  They have not yet seen the 18
+  dependent summary lines, the 285 to 289 line count, or the `ANSWERS.md` 272 against 273 contradiction.
+- **The verbatim-question practice is adopted by them as standing, recorded in their A4 row.**  They record
+  it as the second coordination failure of the day that cost real time, after the simultaneous A6 and A7
+  records at 18:07.
+- **Lesson.  When a row belongs to another chat's register, ask before concluding it was misrecorded.**
+  This chat came within one message of telling Garrett that his own decision had been invented.
