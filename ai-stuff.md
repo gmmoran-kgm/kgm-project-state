@@ -49,35 +49,25 @@ Updated: 2027-01-02
 - `standing-instructions.md` is canonical in `kgm-agent-rules` and is deployed to
   the machine level.  Git establishes its current revision.  Whether the deployed
   copy matches is established by `tools\check-sync.ps1`, which runs from Claude
-  Code or PowerShell and not from a chat session.  Run on 2027-01-02, it exited 0
-  with "OK: deployed file matches this repository", SHA256
-  `04234ECEE0D63E7114489E946594F52FCD1ABE72E9A8B3A21459AC51F8693736`.  That is a
-  dated result, because the two can separate at any later edit or deploy.
-- Claude Code read `C:\Users\garre\.claude` on 2027-01-02.  `settings.json`
-  carries model `claude-opus-5-6` at effort `xhigh`, the `codex@openai-codex`
-  plugin, and an `autoMode` block of 2 `soft_deny` and 24 `environment` entries.
-  It carries no `permissions` block and no `hooks` key, and no project-level or
-  managed settings file on the machine adds a permission rule.
-- `/doctor` ran in Claude Code on 2027-01-02.  It marked the deployed `CLAUDE.md`
-  "Keep" at an estimated 2,189 tokens per session, found nothing in the guidance
-  files it read to remove, trim, or move, and found no contradictions.  It also
-  recognized that an edit to that file belongs in `kgm-agent-rules`.  At the
-  machine level, then, the three-level architecture does not conflict with the
-  guidance to trim a large instruction file.  The architecture moved rules up to
-  that level on 27 December 2026, on the finding that the defect was absence
-  rather than duplication.
-- The same run found Claude Code at version 2.1.358, the latest, with background
-  updates off, so it goes stale unless `claude update` is run.  It found six
-  denied commands, each a different call, so there is nothing to pre-approve.
+  Code or PowerShell and not from a chat session.  Run on 2027-01-02, it reported
+  a match.  That is a dated result, because the two can separate at any later edit
+  or deploy.
+- `C:\Users\garre\.claude` was read by Claude Code on 2027-01-02.  `settings.json`
+  sets model `claude-opus-5-6` at effort `xhigh` and an `autoMode` block, and it
+  carries no `permissions` block and no `hooks` key.  The full findings are in
+  `activity/ai-stuff/ai-stuff-project-file-review.md`.
+- `/doctor`, run in Claude Code on 2027-01-02, marked the deployed `CLAUDE.md`
+  "Keep" and found no contradictions.  At the machine level, then, the three-level
+  architecture does not conflict with the guidance to trim a large instruction
+  file.  The architecture moved rules up to that level on 27 December 2026, on the
+  finding that the defect was absence rather than duplication.
+- Claude Code was at version 2.1.358 on 2027-01-02, with background updates off,
+  so it goes stale unless `claude update` is run.
 - Garrett has written no hooks of his own, but hooks do run in Claude Code on this
-  machine.  Codex plugin 1.0.6 supplies three: `SessionStart` and `SessionEnd`,
-  which run `session-lifecycle-hook.mjs` with a 5-second timeout, and `Stop`,
-  which runs `stop-review-gate-hook.mjs` with a 900-second timeout.  The `Stop`
-  hook runs a Codex review and can block Claude from stopping.  On 2027-01-02 its
-  review gate was off in four of the five workspaces with saved Codex settings and
-  on in the one named Desktop, where a stop could wait up to 900 seconds.  That
-  comes from the configuration and not from timing data.  Garrett turned it off
-  there later that day.
+  machine.  Codex plugin 1.0.6 supplies three.  Its `Stop` hook runs a Codex
+  review and can block Claude from stopping, for up to 900 seconds, in any
+  workspace where its review gate is on.  The gate has been off in all five saved
+  workspaces since 2027-01-02, when Garrett turned it off in the last one.
 - `kgm-project-state` has held cross-project state since 28 December 2026.  All
   six project files are filled in.  Its contents are listed in its `AGENTS.md`
   under "Structure".
@@ -119,6 +109,10 @@ Updated: 2027-01-02
 ## Decisions made and their dates
 Updated: 2027-01-02
 
+- 2027-01-02.  The setting `"permissions": {"defaultMode": "auto"}`, which
+  `/doctor` proposed for `settings.json`, is declined.  Terminal and VS Code
+  sessions already start in auto mode, so it would change little, and that file
+  has no version control and no sync check.
 - 2027-01-02.  The AI Portability effort, run with ChatGPT to make this work
   usable by any assistant, gets its own repository.  Its creation is delayed until
   other work is complete, and no date is set.  The effort has no activity file
@@ -276,23 +270,12 @@ Updated: 2027-01-02
   Adding it desynchronizes `chat-instructions.md` from the account settings field
   until Garrett pastes it across, so it is held.
 - Whether two long `AGENTS.md` files should be trimmed is not settled.
-  Anthropic's documentation, read 2027-01-02, gives two measures.  The target is
-  under 200 lines per file, because a longer one uses more context and is followed
-  less reliably.  `/status` warns at 40,000 characters per file with a 200K
-  context window, and a separate combined limit exists that the page does not
-  state.  Three files are over the line target and none trips the per-file
-  warning.  `standing-instructions.md`, which is the deployed `CLAUDE.md`,
-  measured 214 lines and 8,756 characters on 2027-01-02, and `/doctor` marked it
-  "Keep".  `kgm-project-state/AGENTS.md` measured 395 lines and 20,137 characters
-  the same day, and the three files that load in that repository total 29,262.
-  `hover-digital-twin/AGENTS.md` measured 579 lines and 31,844 characters in late
-  December 2026.
-- The `/doctor` run did not cover either long `AGENTS.md`, because it was started
-  in `hover-technical-library`.  The file it called "Keep, already lean", at an
-  estimated 786 tokens, is that repository's.  At the ratio it used for
-  `CLAUDE.md`, which is four characters to a token, `kgm-project-state/AGENTS.md`
-  would be about 5,034 tokens and `hover-digital-twin/AGENTS.md` about 7,961.  A
-  run started in each of those two repositories would settle the question.
+  `kgm-project-state/AGENTS.md` is 395 lines, and `hover-digital-twin/AGENTS.md`
+  was 579 in late December 2026.  Anthropic's documentation sets a target of under
+  200 lines per file, because a longer one uses more context and is followed less
+  reliably.  Neither reaches the 40,000-character warning.  The only recorded
+  `/doctor` run was started in `hover-technical-library`, and a run in each of
+  these two repositories would settle the question.
 - Unused plugins and connectors load into every Claude Code session.  Over 50
   sessions from 5 December 2026 to 1 January 2027, `/doctor` found nine plugins
   with no use since install and 14 connectors with no use, adding about 12,000
@@ -313,57 +296,38 @@ Updated: 2027-01-02
   whether a `/plugin` toggle is account-wide.  The disabling is not yet confirmed
   as done.
 - `settings.json` is not under version control and has no deploy or sync check.
-- The `autoMode` environment entries in `settings.json` were written from a
-  `hover-technical-library` session, and the "Source control", "Trusted repo", and
-  "Routine" entries all name that repository.  `settings.json` applies to every
-  repository, so those three are wrong in every other one.  Auto mode uses these
-  entries to decide what proceeds without asking, and nothing detects the fault,
-  for the reason in the entry above.  Found 2027-01-02 and not corrected.
-  Separately, `settings.json` sets two `autoMode` lists, `environment` and
-  `soft_deny`, and `"$defaults"` appears in the file once, so one list replaces
-  its built-in entries instead of adding to them.  Which one is not yet known.
-  Without it, `environment` loses the built-in trust in the working repository,
-  and `soft_deny` loses the built-in rules against destructive actions.
-- `tools/check_freshness.py` can report that nothing is behind when something is.
-  Run from Claude Code on 2027-01-02, it reported no project file behind, while
-  three sections of `hover-energy.md` were dated 2026-12-30 and
-  `hover-technical-library` had 49 commits since then and
-  `hover-engineering-index` had 19.  Two defects produce that.  The script
-  compares commits with the newest section date only, so one edited section hides
-  every older one.  It also gives git a bare date, which git reads as that date at
-  the current time of day, so a file with any section dated today, or dated ahead
-  of the machine clock because dates here are UTC, always counts zero.  Tested on
-  `kgm-project-state` at 03:19 UTC that day, the bare date counted 0 commits and
-  `2027-01-02T00:00:00Z` counted 24.  The fix is its own effort and has not been
-  started.
+- The `autoMode` `environment` list in `settings.json` applies to every repository
+  but was written for `hover-technical-library`.  Its "Source control", "Trusted
+  repo", and "Routine" entries all name that repository, so they are wrong in
+  every other one.  The list also omits `"$defaults"`, so it replaces the built-in
+  trust in the working repository instead of adding to it.  The `soft_deny` list
+  includes `"$defaults"`, so the built-in block rules are intact.  Found
+  2027-01-02 and not corrected.
+- `tools/check_freshness.py` can report that nothing is behind when something is,
+  and it did so for `hover-energy.md` on 2027-01-02.  Two defects produce that.
+  It compares commits with the newest section date only, so one edited section
+  hides every older one.  It also gives git a bare date, which git reads as that
+  date at the current time of day, so a file with a section dated today, or dated
+  ahead of the machine clock because dates here are UTC, always counts zero.  The
+  fix is its own effort and has not been started.
 - The fix to `tools/check_freshness.py` has to settle what each repository's
   commits are compared with.  These are options, and Garrett has not chosen.  The
-  first is every section date, which reports section by section.  The second is
-  the oldest section date, which is often "Purpose" and seldom moves, so it would
-  report commits on most runs.  The third is the project file's own last commit
-  date, which is the only one immune to the date defect as the script stands, but
-  it would have missed this case, because `hover-energy.md` was last committed on
-  2027-01-02 by an edit that left those three sections alone.  Giving git an
-  explicit UTC time removes the date defect from the first two as well.
+  first is every section date.  The second is the oldest section date, which is
+  often "Purpose" and seldom moves, so it would report commits on most runs.  The
+  third is the project file's own last commit date, which any edit resets, so it
+  would have missed `hover-energy.md`.  As the script stands only the third avoids
+  the date defect, and giving git an explicit UTC time removes it from the other
+  two.
 - No guard is enforced yet, as of 31 December 2026.  Garrett approved a change of
   mechanism after a test showed that a failing Claude Code hook permits the action
-  and tells the agent nothing.  That is the default behavior:  the hooks
-  documentation, read 2027-01-02, describes an `onFailure` setting, from version
-  2.1.295, that makes a failing hook block instead.  The approved mechanism
-  stands.  Write protection becomes `permissions.deny` rules, and push protection
-  becomes a git `pre-push` hook.  Canonical definitions in `kgm-agent-rules`,
-  deployed and verified the way the instruction file is, remain the target.  The
-  guards, the deploy tooling, and the deploy are not done.  The effort is in
-  progress and has no activity file yet.
-- `/doctor` proposed adding `"permissions": {"defaultMode": "auto"}` to
-  `settings.json`, which applies to every project.  It was declined in that
-  session and not applied, and Garrett has not ruled on it.  It bears on the
-  guards, because that file has no `permissions` block, no version control, and no
-  sync check.  It would change less than it appears to:  the documentation, read
-  2027-01-02, says a terminal or VS Code session already starts in auto mode from
-  version 2.1.283 when no settings file sets a mode.  It also says auto mode by
-  default allows a push to the working repository without a prompt, so until the
-  guards are deployed a no-push rule is text alone.
+  and tells the agent nothing.  That is the default, which the `onFailure` setting
+  can change from version 2.1.295, and the approved mechanism stands.  Write
+  protection becomes `permissions.deny` rules, and push protection becomes a git
+  `pre-push` hook.  Until they are deployed a no-push rule is text alone, because
+  auto mode by default allows a push to the working repository without a prompt.
+  Canonical definitions in `kgm-agent-rules`, deployed and verified the way the
+  instruction file is, remain the target.  The guards, the deploy tooling, and the
+  deploy are not done.  The effort is in progress and has no activity file yet.
 - Whether subagent definitions are canonical in `kgm-agent-rules` with a deploy, or
   per repository, is undecided.
 - Escalation condition 1, solver assumptions, was decided to move to the repository

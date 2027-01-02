@@ -89,7 +89,7 @@ all of them.
 - `claude-workflow-build-out.md` and `new-chat-kickoff-messages.md`, which
   `claude-code-workflow-build-out.md` names as held in this project, were missing
   from it.  The chat that produced them saved both on 2027-01-02, and they are now
-  in the document list in `ai-stuff.md`, which stands at 508 lines.
+  in the document list in `ai-stuff.md`, which stands at 472 lines.
 - The open question on instruction file size now carries the 200-line target as
   well as the 40,000-character warning.  Anthropic's documentation places that
   warning in `/status`, not in `/doctor` as the entry had said.
@@ -130,9 +130,9 @@ all of them.
   uploaded to the account: `project-board`, `task-sweep`,
   `hover-aero-proposal-check`, `hover-workbook-repo`, `i-have-adhd`, and
   `tiered-delegation`.
-- `"$defaults"` appears once in `settings.json`, at line 18, and the file sets two
-  `autoMode` lists.  The command this chat gave could not tell which list holds
-  it, so a second check was given to Garrett.
+- `"$defaults"` appears once in `settings.json`, at line 18.  Two commands Garrett
+  ran on 2027-01-02 placed it:  the `soft_deny` list contains it, and the
+  `environment` list does not.
 - `/doctor` ran in Claude Code on 2027-01-02, and its report reached this chat
   through the "Claude Code project rules" chat.  The results are in `ai-stuff.md`.
   Three statements were changed before they were recorded.
@@ -148,6 +148,38 @@ all of them.
   asking.  The permission modes page says terminal and VS Code sessions already
   start in auto mode at the installed version, so that holds only where a session
   would otherwise start in another mode.
+- Garrett declined that setting on 2027-01-02.
+- Evidence moved here from `ai-stuff.md`, on Garrett's approval, for the deployed
+  files.  `tools\check-sync.ps1` exited 0 on 2027-01-02 with "OK: deployed file
+  matches this repository", SHA256
+  `04234ECEE0D63E7114489E946594F52FCD1ABE72E9A8B3A21459AC51F8693736`.
+  `settings.json` carries the `codex@openai-codex` plugin and an `autoMode` block
+  of 2 `soft_deny` and 24 `environment` entries, and no project-level or managed
+  settings file on the machine adds a permission rule.
+- The same, for the hooks.  `SessionStart` and `SessionEnd` run
+  `session-lifecycle-hook.mjs` with a 5-second timeout, and `Stop` runs
+  `stop-review-gate-hook.mjs` with a 900-second timeout.  The gate was off in four
+  of five saved workspaces and on in the one named Desktop.  The 900 seconds comes
+  from the configuration and not from timing data.
+- The same, for instruction file size, measured 2027-01-02 except where dated.
+  `standing-instructions.md` is 214 lines and 8,756 characters,
+  `kgm-project-state/AGENTS.md` is 395 lines and 20,137 characters, and
+  `hover-digital-twin/AGENTS.md` was 579 lines and 31,844 characters in late
+  December 2026.  `/doctor` estimated the deployed `CLAUDE.md` at 2,189 tokens per
+  session, which is four characters to a token.  At that ratio the two long
+  `AGENTS.md` files are about 5,034 and 7,961 tokens.  Anthropic's documentation
+  gives the 40,000-character warning per file with a 200K context window, and
+  mentions a combined limit without stating it.  `/doctor` also recognized that an
+  edit to the deployed file belongs in `kgm-agent-rules`, and found six denied
+  commands, each a different call, so nothing to pre-approve.
+- The same, for `tools/check_freshness.py`.  Run from Claude Code on 2027-01-02,
+  it reported no project file behind, while "Current state", "Open questions", and
+  "Where the work lives" in `hover-energy.md` were dated 2026-12-30,
+  `hover-technical-library` had 49 commits since then, and
+  `hover-engineering-index` had 19.  Tested on `kgm-project-state` at 03:19 UTC
+  that day, the bare date counted 0 commits and `2027-01-02T00:00:00Z` counted 24.
+  `hover-energy.md` was last committed that day by an edit that left those three
+  sections alone.
 
 ## 2027-01-02, external findings verified and the first corrections applied
 
