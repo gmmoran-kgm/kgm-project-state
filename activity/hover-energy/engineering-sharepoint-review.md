@@ -364,8 +364,9 @@ heading carries the date the section was written, 1 January 2027, as the format 
   Project document this chat owns, because the Lit Review chat owns the library task register and the
   `hover-technical-library` repository.
 - **The escalated set was revised after the rows were read in full, and the revision was stated rather
-  than quietly applied.**  The accepted recommendation named 22 rows.  Reading all 22 cut it to 19 rows
-  and 18 decisions.
+  than quietly applied.**  The accepted recommendation named 22 rows.  Reading all 22 cut it to 21 rows
+  and 20 decisions.  **Corrected the same day: this was first reported in chat as 19 rows and 18
+  decisions, which was wrong by two.**  22 less item 244 is 21, and merging items 115 and 116 gives 20.
   - **Item 244 left the set because it is settled by the mathematics, not by a reader's judgment.**  The
     summary prints `α = arctan(−cos θ/(λ + sin θ))`.  At azimuth zero the angle of attack must be zero,
     and the printed form gives `arctan[−1/λ]` instead, which is not zero at any finite tip speed ratio.
@@ -421,3 +422,16 @@ heading carries the date the section was written, 1 January 2027, as the format 
   read.  One reversed a first reader, one cleared a summary, one caught an error that would have
   propagated into the solver, and one of the three turned up a defect in the published source that
   neither reader had reported.
+- **Correction, 1 January 2027, same day.**  This chat reported after the three page reads that there was
+  "nothing left with you" on A6 or A7.  **That was wrong.**  Three of the 21 escalated rows were read.
+  **18 rows, covering 17 decisions, were not, and remain open:** the 13 unsupported rows, and the five
+  equation rows on items 54 line 71, 114, 115, 116, and 198.
+- **Recommendation that revises the escalation a second time.**  The 17 should not go to Garrett.
+  Reading them showed that none is a judgment about what a paper supports; each is a check against a
+  page.  Every unsupported row replaces a vague claim with the specific numbers behind it, and the
+  equation rows are convention questions the paper settles.  **Fold all 18 into the verification pass of
+  decision 6.3**, so that pass reads the 10-row sample of value fails and all 18 escalated rows.
+- **Lesson, and it is the same one twice.**  The escalated set was cut from 22 to 21 by reading the rows,
+  and is now recommended down to 3 by reading them again.  **Escalating a row because its category
+  sounds like a judgment is not the same as checking whether it is one.**  The cost of the first framing
+  would have been 20 decisions of Garrett's time where 3 were owed.
