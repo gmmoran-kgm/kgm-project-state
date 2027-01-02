@@ -89,7 +89,7 @@ all of them.
 - `claude-workflow-build-out.md` and `new-chat-kickoff-messages.md`, which
   `claude-code-workflow-build-out.md` names as held in this project, were missing
   from it.  The chat that produced them saved both on 2027-01-02, and they are now
-  in the document list in `ai-stuff.md`, which stands at 415 lines.
+  in the document list in `ai-stuff.md`, which stands at 465 lines.
 - The open question on instruction file size now carries the 200-line target as
   well as the 40,000-character warning.  Anthropic's documentation places that
   warning in `/status`, not in `/doctor` as the entry had said.
@@ -102,8 +102,24 @@ all of them.
   of the hooks chat found no mention of the setting.
 - Not checked:  `hover-digital-twin` and `hover-vawt-aero` for escalation condition 1,
   and `claude/aevit-weekly-summary-automation.md`, because none was reachable here.
-- The three reports asked of Claude Code are still open and are listed in the section
-  below.
+- The three reports asked of Claude Code, listed in the section below, came back
+  on 2027-01-02 and are recorded in `ai-stuff.md`.  They closed the open question
+  on the unread part of `C:\Users\garre\.claude`, and opened two, on the
+  `autoMode` entries and on `tools/check_freshness.py`.  The check-sync hash
+  matches the canonical file as hashed here at `2797f2a`.  The folder's contents
+  rest on the Claude Code report alone, because a chat cannot read it.
+- Two statements in those reports were corrected before they were recorded.  The
+  29,136 characters loaded in this repository was measured before commit `11d4dac`
+  and is now 29,262, and it is not set against the 40,000-character warning, which
+  applies to each file and not to a total.  The zero counts from
+  `tools/check_freshness.py` come from git reading a bare date at the current time
+  of day, so they affect any section dated today and not only one ahead of the
+  clock.  This chat's own freshness runs that day reported zero for the same
+  reason and showed nothing.
+- One disagreement is unresolved.
+  `activity/hover-energy/git-github-repository-setup.md` records on 3 December
+  2026 that the Codex review gate was deliberately left off, and the 2027-01-02
+  report found it on for the workspace named Desktop.
 
 ## 2027-01-02, external findings verified and the first corrections applied
 

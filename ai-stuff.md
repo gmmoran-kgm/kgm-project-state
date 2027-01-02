@@ -49,7 +49,28 @@ Updated: 2027-01-02
 - `standing-instructions.md` is canonical in `kgm-agent-rules` and is deployed to
   the machine level.  Git establishes its current revision.  Whether the deployed
   copy matches is established by `tools\check-sync.ps1`, which runs from Claude
-  Code or PowerShell and not from a chat session.
+  Code or PowerShell and not from a chat session.  Run on 2027-01-02, it exited 0
+  with "OK: deployed file matches this repository", SHA256
+  `04234ECEE0D63E7114489E946594F52FCD1ABE72E9A8B3A21459AC51F8693736`.  That is a
+  dated result, because the two can separate at any later edit or deploy.
+- Claude Code read `C:\Users\garre\.claude` on 2027-01-02.  `settings.json`
+  carries model `claude-opus-5-6` at effort `xhigh`, the `codex@openai-codex`
+  plugin, and an `autoMode` block of 2 `soft_deny` and 24 `environment` entries.
+  It carries no `permissions` block and no `hooks` key, and no project-level or
+  managed settings file on the machine adds a permission rule.
+- The same read found 27 Model Context Protocol (MCP) servers, all from claude.ai
+  connectors or plugins and none added by hand, and no output style.  It found one
+  custom agent, `codex-rescue`, from the Codex plugin, on model sonnet with no
+  effort level and Bash as its only tool, and no agents folder.  It found six
+  custom skills across five plugins uploaded to the account:  `project-board`,
+  `task-sweep`, `hover-aero-proposal-check`, `hover-workbook-repo`, `i-have-adhd`,
+  and `tiered-delegation`.
+- Garrett has written no hooks of his own, but hooks do run in Claude Code on this
+  machine.  Codex plugin 1.0.6 supplies three:  `SessionStart` and `SessionEnd`,
+  which run `session-lifecycle-hook.mjs` with a 5-second timeout, and `Stop`,
+  which runs `stop-review-gate-hook.mjs` with a 900-second timeout.  The `Stop`
+  hook runs a Codex review and can block Claude from stopping.  On 2027-01-02 its
+  review gate was on in one of five saved workspaces, the one named Desktop.
 - `kgm-project-state` has held cross-project state since 28 December 2026.  All
   six project files are filled in.  Its contents are listed in its `AGENTS.md`
   under "Structure".
@@ -253,17 +274,46 @@ Updated: 2027-01-02
   absence rather than duplication.  Anthropic's documentation, read 2027-01-02,
   gives two measures.  The target is under 200 lines per file, because a longer
   one uses more context and is followed less reliably.  `/status` warns at 40,000
-  characters per file with a 200K context window.  `standing-instructions.md`
-  measured 214 lines and 8,756 characters on 2027-01-02, and
+  characters per file with a 200K context window, and a separate combined limit
+  exists that the page does not state.  `standing-instructions.md`, which is the
+  deployed `CLAUDE.md`, measured 214 lines and 8,756 characters on 2027-01-02.
+  `kgm-project-state/AGENTS.md` measured 395 lines and 20,137 characters the same
+  day, and the three files that load in that repository total 29,262.
   `hover-digital-twin/AGENTS.md` measured 579 lines and 31,844 characters in late
-  December 2026, so both are over the line target and neither trips the warning.
-  No run of `/doctor` is recorded.
-- Part of `C:\Users\garre\.claude` is unread: permission lists, configured
-  servers, output styles, custom agents, and the custom skills.  A chat session
-  cannot read that folder, so the report has to come from Claude Code.
-  `settings.json` was corrected on 28 December 2026 and then carried an `autoMode`
-  block and no `hooks` key.
+  December 2026.  `standing-instructions.md` and both `AGENTS.md` files are over
+  the line target, and none trips the per-file warning.  `/doctor` has still not
+  been run.
 - `settings.json` is not under version control and has no deploy or sync check.
+- The `autoMode` environment entries in `settings.json` were written from a
+  `hover-technical-library` session, and the "Source control", "Trusted repo", and
+  "Routine" entries all name that repository.  `settings.json` applies to every
+  repository, so those three are wrong in every other one.  Auto mode uses these
+  entries to decide what proceeds without asking, and nothing detects the fault,
+  for the reason in the entry above.  Found 2027-01-02 and not corrected.  Whether
+  the list includes `"$defaults"` was not reported, and it matters:  with it the
+  entries add to the built-in trust in the working repository, and without it they
+  replace that trust.
+- `tools/check_freshness.py` can report that nothing is behind when something is.
+  Run from Claude Code on 2027-01-02, it reported no project file behind, while
+  three sections of `hover-energy.md` were dated 2026-12-30 and
+  `hover-technical-library` had 49 commits since then and
+  `hover-engineering-index` had 19.  Two defects produce that.  The script
+  compares commits with the newest section date only, so one edited section hides
+  every older one.  It also gives git a bare date, which git reads as that date at
+  the current time of day, so a file with any section dated today, or dated ahead
+  of the machine clock because dates here are UTC, always counts zero.  Tested on
+  `kgm-project-state` at 03:19 UTC that day, the bare date counted 0 commits and
+  `2027-01-02T00:00:00Z` counted 24.  The fix is its own effort and has not been
+  started.
+- The fix to `tools/check_freshness.py` has to settle what each repository's
+  commits are compared with.  These are options, and Garrett has not chosen.  The
+  first is every section date, which reports section by section.  The second is
+  the oldest section date, which is often "Purpose" and seldom moves, so it would
+  report commits on most runs.  The third is the project file's own last commit
+  date, which is the only one immune to the date defect as the script stands, but
+  it would have missed this case, because `hover-energy.md` was last committed on
+  2027-01-02 by an edit that left those three sections alone.  Giving git an
+  explicit UTC time removes the date defect from the first two as well.
 - No guard is enforced yet, as of 31 December 2026.  Garrett approved a change of
   mechanism after a test showed that a failing Claude Code hook permits the action
   and tells the agent nothing.  Write protection becomes `permissions.deny` rules,
