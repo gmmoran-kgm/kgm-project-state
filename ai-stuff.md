@@ -58,6 +58,12 @@ Updated: 2027-01-02
   not use local AI.
 - No evaluation gate has ever run, because the synthetic test material it needs
   does not exist.
+- The four machine-wide rules carried by `claude/github-repo-conventions.md` were
+  checked against `standing-instructions.md` on 2027-01-02.  The canonical filename
+  and issued-document naming rule is there under "File naming and versions".  The
+  push-before-a-Claude-Code-effort rule is chat-side and has an adequate Claude Code
+  form under "Session start", which checks for unpushed work and asks before
+  proceeding.  The other two are recorded under "Open questions".
 - The Aevit tooling knowledge moved here on 28 December 2026 as
   `claude/tooling-knowledge.md`: general technique for memory, laptop files, Word,
   Excel, PDF, connectors, artifacts, scheduled tasks, live documents, and the
@@ -147,6 +153,14 @@ Updated: 2027-01-02
 ## Decisions made and their dates
 Updated: 2027-01-02
 
+- 2027-01-02.  `claude/github-repo-conventions.md` moves from the Hover Energy
+  project to this project, which owns machine-wide repository convention.  The
+  document is mostly Hover workbook practice, and the four machine-wide rules it
+  carries were already recorded elsewhere, so the move records ownership rather
+  than relocating a rule.  Its release routine was corrected the same day to name
+  the file being staged instead of using `git add -A`, which the machine-level file
+  prohibits in every repository.  The Hover Energy project deleted its copy and
+  corrected `hover-energy.md` in commit 40c60cb.
 - 2027-01-02.  This project owns the shared governing files and tools in
   `kgm-project-state`:  `AGENTS.md`, `KICKOFF.md`, `CLAUDE.md`, `GLOSSARY.md`, and
   everything under `tools/`.  The ownership covers the repository's shared
@@ -306,13 +320,16 @@ Updated: 2027-01-02
   done rather than something new to learn.
 - Entry 69, patent and invention disclosure drafting, is the fourth failing entry.
   It is independent of the repaired cluster and has never been examined.
-- `claude/github-repo-conventions.md` still specifies `git add -A`, which the
-  machine-level file prohibits in every repository.  The document sits in the
-  Hover Energy project's knowledge, because the first repositories were set up in
-  that project.  It is to move to this project, which owns machine-wide repository
-  convention.  Only Garrett can move it, since nothing crosses a project boundary
-  on its own, and `hover-energy.md` lines 107 and 240 will then need correcting by
-  that project.
+- Two rules that govern every repository sit outside
+  `kgm-agent-rules/chat-instructions.md` and may belong in it:  that `C:\github`
+  sits outside the sync clients, recorded as a decision here and in
+  `claude/new-repo-setup.md`, and that a chat session committing in a connected
+  folder must request file deletion permission first, recorded only in
+  `kgm-project-state/AGENTS.md` and therefore absent for every other repository.
+  Neither is in `standing-instructions.md`, which is correct, because both are
+  chat-side rather than Claude Code rules.  Adding either desynchronizes
+  `chat-instructions.md` from the account settings field until Garrett pastes it
+  across, so both are held.
 - The machine-level `CLAUDE.md` carries rules moved up to it on 27 December 2026,
   on the finding that the defect was absence rather than duplication.  Current
   Claude Code guidance, and `/doctor` itself, treat a large instruction file as
@@ -348,8 +365,8 @@ Updated: 2027-01-02
   and was corrected only because a separate effort happened to read that section.
   The review is running as its own effort, recorded in
   `activity/ai-stuff/ai-stuff-project-file-review.md`.  Its first stage, the
-  verified factual corrections, was applied on 2027-01-02.  The read of all 484
-  lines against that test is the second stage and has not been done.
+  verified factual corrections, was applied on 2027-01-02.  The read of the whole
+  file against that test is the second stage and has not been done.
 
 ## Where the work lives
 Updated: 2027-01-02
@@ -366,8 +383,10 @@ Updated: 2027-01-02
   `ai-use-cases-downselected.md` for the kept list and the classification,
   `agent-rule-file-consistency-review.md` for the rule file diagnosis,
   `new-repo-setup.md` for the new repository procedure,
-  `claude-model-and-effort-guide.md` for model and effort settings, and
-  `cross-project-state-kickoff.md` for the state repository decisions.
+  `claude-model-and-effort-guide.md` for model and effort settings,
+  `cross-project-state-kickoff.md` for the state repository decisions, and
+  `github-repo-conventions.md` for the Hover repository conventions, which moved
+  here from the Hover Energy project on 2027-01-02.
 - `claude/tooling-knowledge.md` in the claude.ai project "Personal - AI Stuff"
   holds the general tooling technique and the verification routine.
 - The newsletter and Garrett Gazette documents in that project belong to a separate

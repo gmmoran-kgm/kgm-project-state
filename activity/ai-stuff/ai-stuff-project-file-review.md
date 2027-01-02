@@ -51,6 +51,17 @@ second stage and has not been run.
   to move here, which is recorded as an open question rather than as a location.
 - Applied nineteen replacements to `ai-stuff.md`, each asserted to match exactly
   once before writing, taking the file from 431 to 484 lines.
+- Stated the governing-file ownership in `AGENTS.md` under "Ground rules" and in
+  `KICKOFF.md` section 4, as commit `a049b5a`.
+- Moved `claude/github-repo-conventions.md` into this project, written verbatim
+  first and corrected afterward, so the move and the content change have separate
+  records.  Corrected its release routine to name the file being staged, removed
+  the clause in its scenario-db paragraph that claimed a difference no longer
+  present, and noted the amendment in its header.
+- Checked the four machine-wide rules that document carries against
+  `standing-instructions.md`.  One is present, one has an adequate Claude Code
+  form, and two are chat-side candidates now recorded as an open question.  No edit
+  to `standing-instructions.md` was warranted.
 
 **Tried and not kept.**
 
@@ -67,11 +78,21 @@ second stage and has not been run.
   decision, so the entry was true when written and is marked as superseded instead.
 - Restating the `GLOSSARY.md` ownership rule inside the new governing-files rule.
   Naming it by reference keeps one home per fact.
+- Deleting the `git add -A` line from `claude/github-repo-conventions.md`, which was
+  recommended before the document had been read.  That line is the staging and
+  commit step of the release routine, so deleting it would have removed the commit
+  from the routine.  The defect was the `-A`, and the fix was to name the file.
+- Moving the document back to the Hover Energy project, or splitting it.  Both were
+  put as options once it became clear that the document is mostly Hover workbook
+  practice.  Neither was taken:  the general rules it carries are already at machine
+  level, so nothing was misplaced, and reversing would have corrected
+  `hover-energy.md` lines 107 and 240 a third time.
 
 **Where it stands.**
 
-- Stage one is applied and committed.  Stage two, the read of all 484 lines against
-  the test of whether another project needs to know each line, has not been run.  No
+- Stage one is applied and committed.  Stage two, the read of the whole file
+  against the test of whether another project needs to know each line, has not been
+  run.  No
   defect is carried into it:  the one staleness defect found while verifying the
   findings, the tool list at lines 46 to 49, was corrected in stage one.  What stage
   two needs is Garrett's judgment on what to retain, which is why it was separated.
@@ -79,11 +100,11 @@ second stage and has not been run.
   applied:  a bullet in `AGENTS.md` under "Ground rules" and a paragraph in
   `KICKOFF.md` section 4, approved by Garrett on 2027-01-02 as option A of three.
   That open question is closed.
-- The move of `claude/github-repo-conventions.md` out of the Hover Energy project is
-  Garrett's to make, and `hover-energy.md` lines 107 and 240 will then need
-  correcting by that project.  The recommendation is to delete the `git add -A` line
-  rather than correct it, since `standing-instructions.md` already prohibits it in
-  every repository.
+- `claude/github-repo-conventions.md` is in this project, corrected, and recorded
+  as a decision.  The Hover Energy project deleted its copy and corrected
+  `hover-energy.md` in commit `40c60cb`.  Two chat-side rules it carries are held as
+  an open question, because adding either to `chat-instructions.md` desynchronizes
+  that file from the account settings field until Garrett pastes it across.
 - Claude Code is barred from writing here by `KICKOFF.md`, so its part in this
   effort is limited to three reports a chat cannot produce:  `tools\check-sync.ps1`,
   `tools\check_freshness.py` across every repository, and a read of
