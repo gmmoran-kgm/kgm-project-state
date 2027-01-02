@@ -617,3 +617,19 @@ heading carries the date the section was written, 1 January 2027, as the format 
   new information: 284 table rows, 263 on clearing all page-only rows, 272 from this chat parsing the
   table and never reading the prose between tables, 273 once the fourth blockage entry in that prose was
   found, and then the separate line count once the dependent-lines section was read.
+- **The cost of question 6.7 was misstated to Garrett, and the Lit Review chat caught it.**  He was told
+  the verification pass is rendering those pages anyway, so replacing the gate cost nothing.  **Only 7 of
+  the 34 R3 rows are in that pass.**  The other 27 are outside it, B9 was sent at 19:16 and is running so
+  they cannot be added, and part 1 of the pass reaches them only by chance, sampling 10 of 56 value fails
+  of which about 13 are R3.  **So the real trade was a gate over 27 rows against protection over 7**, not
+  free protection.  Put back to him with a third option rather than left standing.
+- **Their caution about the table parser does not reach this chat's figures, verified both ways.**  The
+  Fails table does carry escaped pipes: under a naive split, 47 of the 284 rows come out with 10, 12, or
+  14 columns instead of 8.  **But the figures are unaffected**, because the extractions index from the
+  ends and from the front, not from the middle: item at column 0, type at column 3, record outcome at
+  minus 2, grade at minus 1, while the escaped pipes sit only in the two middle text columns.  Re-run with
+  escaped-pipe protection, every figure is identical: 284 rows; 81 fail, 200 mismatch only, 3 not graded;
+  R1 152, R2 95, R3 34, not traced 3; R3 being 21 fails and 13 mismatch-only; and the same seven types.
+  **Their own parse had the fault; this chat's indexing is what avoided it.**
+- **Lesson.  A caution about method deserves the same check as a caution about a number.**  The right
+  answer was to re-run the parse both ways and compare, not to argue from how the code was written.
