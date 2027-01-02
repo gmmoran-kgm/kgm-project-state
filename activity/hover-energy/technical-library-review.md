@@ -70,6 +70,16 @@ updated: 2027-01-01
   unblocks A9; and `claude/library-control-points-for-controls-chat.md`, task C10.
 - Brought the findings register, the capability register, the handover, and the process record
   current, including the counts in the findings register, which were a library of 248 behind.
+- **A6, A7, and A4 answered, and D2 complete.**  The corrections scope settled at **272** after the
+  SharePoint chat measured the distance from the cited page in all 21 page-only rows and showed the
+  convention did not reach 9 of them.  `ANSWERS.md` amended in `1a3254f`.  D2 closed with all 362
+  `library_answerable` rows resolved across 17 subject reports: **196 resolved, 142 partly, 24 the
+  library does not settle, none unplaced.**  Every count checked here against the register rather
+  than taken from the run's report.
+- **The 23-row verification changed a recommendation within twenty minutes of its being given.**
+  19 records wrong, 3 right, 1 the page cannot settle, and the mismatch trace itself over-called in
+  4 of 23.  This chat had recommended leaving the other 51 alone on the expectation that the second
+  reader was over-calling; the sample showed the opposite and all 51 now go to the page.
 - **Verified the SharePoint chat's four-point report of the same evening, all four at their
   sources**, under a read-only grant on `C:\github\hover-engineering-index`.  **Nothing in it
   needed correcting, which is the first time that has happened in this chat.**  E2's numbers
@@ -101,6 +111,12 @@ updated: 2027-01-01
   represents the inflow the rotor sees.
 - Propagating the wake-ratio finding into synthesis part 06 and task D11.  Proposed twice and
   declined both times.  One line in each of two places was taken instead.
+- **Claiming the page-citation convention cleared all 21 page-only rows.**  Written into
+  `ANSWERS.md` as `23ba6d4` with the wording "a neighbouring page", and amended the same night as
+  `1a3254f` after the other chat measured the gaps, one of them 22 and 26 pages.  Two smaller
+  withdrawals went with it: library item 169 line 51 was named as an exception and then counted as
+  cleared anyway, and "splitting a finding in two is a schema change" was offered as a reason and
+  is simply untrue.  **The conclusion survived all three; the reasoning did not.**
 - **Calling group 3 of the duplicate list an error.**  Item 36 is Zhang, Lien, and Yee at
   Waterloo and item 76 is an MDPI edited volume by other authors, so the two looked unrelated
   on their metadata.  **Item 76 is a book reprinting the Energies special issue that contains
@@ -122,7 +138,10 @@ updated: 2027-01-01
 
 **Where it stands.**
 
-- **16 open tasks, 10 blocked, 6 able to start now**, down from 29 at the start of this
+- **13 open tasks, 3 of them Garrett's**, being A3, A8, and A9.  Task B9, the consolidated
+  verification pass, is written and ready to send: 10 of the 56 value fails, the 19 escalated rows,
+  and all 51 narrow rows, about 70 page renders.  B3 follows it.
+- **Superseded during the session: 16 open tasks, 10 blocked, 6 able to start now**, down from 29 at the start of this
   session.  **Five of the six are Garrett's**, being A3, A6, A7, A8, and A9, and the sixth is
   D2, which is with Claude Code.  **Every task that needs no decision from him is finished.**
 - **A6, A7, and A8 had never been put to him as questions.**  They existed only as task rows,
