@@ -69,6 +69,19 @@ all of them.
 
 **Where it stands.**
 
+- The review is finished, and Garrett closed the effort on 2027-01-02.  Two items
+  it raised are open, and both are in `ai-stuff.md` under "Open questions".
+- Open, the trust list:  Garrett has not chosen who corrects the `autoMode`
+  `environment` list.  The options put to him were the hooks chat, as part of its
+  deploy of `settings.json`, himself now, or leaving it.  The recommendation was
+  the hooks chat, because it already plans to put that file under a deploy and
+  sync check.  The correction is to add `"$defaults"` and to remove or rewrite the
+  three entries that name `hover-technical-library`, leaving `soft_deny` alone.
+  `claude auto-mode config` shows the result.
+- Open, the connectors:  disabling the unused ones in Claude Code is decided and
+  not confirmed as done.  The steps are in the "Claude Code project rules" chat.
+  When it is done, the two entries on plugins and connectors in `ai-stuff.md` can
+  be cut to one.
 - Stage two is applied.  The file remains above 200 lines, and what remains is
   decisions, open items, and locations rather than logged progress.
 - Four further items, 46 to 49, were approved by Garrett and applied afterward,
