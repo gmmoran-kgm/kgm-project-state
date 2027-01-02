@@ -75,9 +75,10 @@ second stage and has not been run.
   defect is carried into it:  the one staleness defect found while verifying the
   findings, the tool list at lines 46 to 49, was corrected in stage one.  What stage
   two needs is Garrett's judgment on what to retain, which is why it was separated.
-- Finding 6 is recorded in `ai-stuff.md` as a decision.  The matching wording for
-  `AGENTS.md` and `KICKOFF.md` is drafted and awaits Garrett's approval as a
-  separate change to those two documents.  It is not applied.
+- Finding 6 is recorded in `ai-stuff.md` as a decision, and the matching wording is
+  applied:  a bullet in `AGENTS.md` under "Ground rules" and a paragraph in
+  `KICKOFF.md` section 4, approved by Garrett on 2027-01-02 as option A of three.
+  That open question is closed.
 - The move of `claude/github-repo-conventions.md` out of the Hover Energy project is
   Garrett's to make, and `hover-energy.md` lines 107 and 240 will then need
   correcting by that project.  The recommendation is to delete the `git add -A` line

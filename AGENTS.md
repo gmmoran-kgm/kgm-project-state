@@ -25,6 +25,14 @@ on where a project stands.
   definition in a block Garrett can paste into an AI Stuff chat, since nothing else
   crosses the project boundary.  The AI Stuff project moves it into
   `GLOSSARY.md` and removes it from the project file, so that the term has one home.
+- **This repository's own governing files are written only by the AI Stuff
+  project.**  `AGENTS.md`, `KICKOFF.md`, `CLAUDE.md`, and everything under
+  `tools/` are the shared architecture of this repository rather than any
+  project's own work, so the project-file rule above would otherwise leave them
+  unowned.  `GLOSSARY.md` is covered by the rule directly above.  A project that
+  finds one of these files wrong reports the finding in its closing message and
+  leaves the file alone, exactly as it would for another project's state file.
+  The AI Stuff project makes the change.
 - A project file points at a repository rather than summarizing its `AGENTS.md`.
   A summary is a second copy of content that changes.
 - Project files are updated at the milestones listed under "When a project file is

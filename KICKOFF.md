@@ -99,6 +99,12 @@ message, rather than adding it to the glossary.  That message gives the term and
 one-line definition in a block Garrett can paste into an AI Stuff chat, because
 nothing else crosses the project boundary.
 
+The repository's own governing files work the same way.  `AGENTS.md`,
+`KICKOFF.md`, `CLAUDE.md`, and everything under `tools/` are written only by the
+AI Stuff project, because they are the shared architecture of this repository
+rather than any project's own work.  A project that finds one of them wrong
+reports the finding in its closing message and leaves the file alone.
+
 Nothing enforces this mechanically, because nothing in a session identifies which
 Claude project it belongs to.  Two things hold it instead:
 

@@ -152,7 +152,8 @@ Updated: 2027-01-02
   everything under `tools/`.  The ownership covers the repository's shared
   architecture and its maintenance.  Every other project keeps its own project file
   and its own activity files.  `GLOSSARY.md` was already assigned on 2026-12-28;
-  this decision covers the rest.
+  this decision covers the rest.  The rule is stated in `AGENTS.md` under "Ground
+  rules" and in `KICKOFF.md` section 4.
 - 2027-01-01.  A session taking up an existing effort reads the newest section of
   the activity file, then applies two mechanical tests.  A file holding one dated
   section is the whole record.  A newest section whose first line declares it
@@ -337,9 +338,6 @@ Updated: 2027-01-02
   non-blocking on 1 January 2027, because `KICKOFF.md` now names `AGENTS.md` in its
   routing paragraph, so a session reaches the reading rule by deliberate reading
   either way.
-- The ownership decision of 2027-01-02 is recorded here and is not yet stated in
-  `AGENTS.md` or `KICKOFF.md`.  Wording for both is drafted and awaits Garrett's
-  approval, as a separate change to those two documents.
 - This file is over four hundred lines, well past the two hundred line review trigger
   in `AGENTS.md`, and the review that trigger calls for is only part done.  The
   trigger calls for reading the file for logged progress, not for deleting anything
