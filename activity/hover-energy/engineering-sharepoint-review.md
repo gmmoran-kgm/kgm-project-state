@@ -390,3 +390,34 @@ heading carries the date the section was written, 1 January 2027, as the format 
 - **Lesson.  A decision framed as N choices is usually a handful.**  A6 read as 284 decisions and was
   three, plus 18 judgments.  Reading the judgment rows in full then removed one of them outright.  The
   cost of framing it the other way would have been hours of Garrett's time on rows that needed none.
+- **A7 decided by Garrett, 1 January 2027: 7.1a, records and prose corrected together, with the binding
+  rule that every record correction comes from the mirror page and never from the proposed prose.**
+- **The three judgment rows read at the page, 1 January 2027, at his direction.**  He also set the rule
+  for item 3: a hedged text value against a curve reading of 97 plus or minus 1 should pass.
+  - **Item 3 passes.**  Page 111 of the Du thesis states the torque peak occurs at "almost the same"
+    angle, "about θ = 96°".  The text hedges twice and the curve band spans 96 to 98, so the two agree.
+    **The counts stand at 59 pass and 3 fail for the first run, and 184 pass and 66 fail across all
+    250.**  The correction is still made under 6.1a, because it records 96 as the text value and 97 as
+    the curve reading.
+  - **Item 126: the correction is right, the line is deleted.**  Page 8 prints the design factor as U
+    with subscript p, introduced by "Based on the comprehensive peak gust data."  There is no misprint.
+    The first reader was wrong and the second was right.  **The decisive evidence is the sentence, not
+    the glyph**, since a subscript is exactly what optical recognition gets wrong.
+  - **Item 79: the correction is right, and this was the one that could have reached the aero
+    repository.**  The present prose keys the lift decay to `t_DS·Vrel/c` reaching 1.  Equation A10 on
+    page 81 makes that one of the two triggers for the **jump to** CL,max, while equation A11 on page 82
+    keys the decay to `θ − θ_αmax`, so it begins when the angle of attack peaks and starts to fall.
+    Anyone implementing the MIT dynamic stall model from the present line would start the decay at the
+    wrong point in the cycle.  Two other lines in the same summary, citing the same pages, already
+    stated it correctly, so the file contradicted itself.
+- **Item 3 turned up a defect in the thesis that the corrections list did not catch.**  Figure 4.10's
+  caption reads "λ = 0.4 and λ = 0.8", but page 111's text discusses λ = 2 for the same figure, gives a
+  peak of 13.6 N·m against 1.33 N·m at λ = 0.4, and runs on into Figure 4.11, whose caption states λ = 2
+  explicitly.  **Panel (b) is λ = 2 and the caption is wrong.**  Strongly indicated from the extracted
+  text, not verified against the page image.  **It matters beyond item 3:** the reader measured panel
+  (b) against a λ = 2 statement, so the comparison behind item 3 is valid only because the caption is
+  wrong.  Belongs in the record of source defects, not in the corrections list.
+- **Lesson.  Checking a disagreement between two readers is worth more than it looks.**  Three rows were
+  read.  One reversed a first reader, one cleared a summary, one caught an error that would have
+  propagated into the solver, and one of the three turned up a defect in the published source that
+  neither reader had reported.
