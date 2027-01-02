@@ -171,8 +171,9 @@ Updated: 2027-01-02
   reporting LLC and PDF at every run, which is the check working as designed;  the
   decision is recorded here so that the judgment is not made again each time.
 - 2027-01-01.  The claude.ai chat instruction field is under version control as
-  `kgm-agent-rules/chat-instructions.md`, which that repository's `AGENTS.md`
-  names as the canonical source.  It has no deploy target.  The account settings
+  `kgm-agent-rules/claude-instructions.md`, renamed from `chat-instructions.md`
+  on 2027-01-02, which that repository's `AGENTS.md` names as the canonical
+  source.  It has no deploy target.  The account settings
   field is applied by hand, so the two can drift and no script detects it.
   Comparison is by reading the field against the file, and line breaks and the
   two-space convention cannot be compared, because the field is delivered to a
@@ -189,7 +190,7 @@ Updated: 2027-01-02
 - 2026-12-31.  The model and effort flagging rule is adopted at account level
   rather than in this project, because the work that triggers it lives in the
   Hover Energy and consulting projects while this project is scoped to uses of AI
-  additional to theirs.  The wording is in `kgm-agent-rules/chat-instructions.md`.
+  additional to theirs.  The wording is in `kgm-agent-rules/claude-instructions.md`.
   `claude/claude-model-and-effort-guide.md` describes the mechanism in its section
   8 and does not carry the wording.
 - 2026-12-31.  Obsidian is tabled.  Evaluated for the Hover Engineering
@@ -276,13 +277,13 @@ Updated: 2027-01-02
 - Entry 69, patent and invention disclosure drafting, is the fourth failing entry.
   It is independent of the repaired cluster and has never been examined.
 - One rule that governs every repository is missing from
-  `kgm-agent-rules/chat-instructions.md` and may belong in it: a chat session
+  `kgm-agent-rules/claude-instructions.md` and may belong in it: a chat session
   committing in a connected folder must request file deletion permission first.
   It is recorded in `kgm-project-state/AGENTS.md` and `KICKOFF.md`, which cover
   this repository only, and in section 9 of `claude/github-repo-conventions.md`,
   which covers the Hover repositories.  It is not in `standing-instructions.md`,
   which is correct, because it is a chat-side rule rather than a Claude Code one.
-  Adding it desynchronizes `chat-instructions.md` from the account settings field
+  Adding it desynchronizes `claude-instructions.md` from the account settings field
   until Garrett pastes it across, so it is held.
 - Whether two long `AGENTS.md` files should be trimmed is not settled.
   `kgm-project-state/AGENTS.md` is 395 lines, and `hover-digital-twin/AGENTS.md`
