@@ -86,10 +86,10 @@ all of them.
   connectors, model, and project binding are unchanged.
 - The Aevit project corrected its description of the sweep document in commit
   `48a97ad`.
-- One fault outside `ai-stuff.md` is open.  `claude-code-workflow-build-out.md`
-  names `claude-workflow-build-out.md` and `new-chat-kickoff-messages.md` as held
-  in this project, and neither is there.  Garrett decided that the chat that
-  produced them saves both here.
+- `claude-workflow-build-out.md` and `new-chat-kickoff-messages.md`, which
+  `claude-code-workflow-build-out.md` names as held in this project, were missing
+  from it.  The chat that produced them saved both on 2027-01-02, and they are now
+  in the document list in `ai-stuff.md`, which stands at 411 lines.
 - Not checked:  `hover-digital-twin` and `hover-vawt-aero` for escalation condition 1,
   and `claude/aevit-weekly-summary-automation.md`, because none was reachable here.
 - The three reports asked of Claude Code are still open and are listed in the section

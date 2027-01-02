@@ -308,7 +308,9 @@ Updated: 2027-01-02
   `claude-model-and-effort-guide.md` for model and effort settings,
   `cross-project-state-kickoff.md` for the state repository decisions,
   `tooling-knowledge.md` for the general tooling technique and the verification
-  routine, and `ai-experiments-handoff.md`, `hover-ai-code-handoff.md`, and
+  routine, `claude-workflow-build-out.md` for the December 2026 workflow plan and
+  its corrections, `new-chat-kickoff-messages.md` for the six spin-off chat
+  messages, and `ai-experiments-handoff.md`, `hover-ai-code-handoff.md`, and
   `homelab-ai-handoff.md` for the December 2026 handoff records.
 - The newsletter and Garrett Gazette documents in that project belong to a separate
   effort.
