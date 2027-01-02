@@ -480,3 +480,28 @@ heading carries the date the section was written, 1 January 2027, as the format 
   Adding a finding to a record's findings array is an ordinary record edit: this chat did exactly that in
   the SharePoint register today, adding the page 651 finding to the Simatic record.  The convention is
   still the better answer, but the reason given should not become precedent against a legitimate fix.
+- **Question 6.6 decided by Garrett, 1 January 2027: 272.**  "Neighbouring" is read as within two pages.
+  **Twelve of the 21 page-only rows close under the convention (8 adjacent, 4 at two pages) and nine
+  stand as corrections** (the 8 far-condition rows and item 169 line 51).  Scope is 284 less 12 = 272.
+- **The Lit Review chat's execution claim is also wrong, and the validator proves it.**  Read here:
+  `phase3_validate.py` checks the quote and the value against the cited page under C7, and checks the
+  statement only under C6, which requires a `convention` field when the statement names solidity, tip
+  speed ratio, power coefficient, or pitch.  **Nothing in the validator tests whether a statement's
+  condition is printed on the cited page.**  So the fix for the 8 far-condition rows is to correct the
+  **statement**, leaving page, quote, and value untouched: C7 still passes because the value and quote
+  are on the cited page, and C6 still passes while the convention field stays filled.  That chat assumed
+  the only fix was moving the page field, which is what would have broken C7.
+- **Item 169 line 51 is fixable by moving its page, and it exposes a hole in the validator.**  The record
+  puts 0.363 on page 16, where the printed page shows no such sentence but the extracted text holds a
+  hidden copy, **so C7 passes today on a record that is wrong.**  The sentence carrying 0.363 and 0.372
+  is printed on page 15.  Moving finding 68 to page 15 puts the quote and the value on a page that
+  actually prints them.
+- **All nine rows are therefore fixable, none requires breaking the validator, and none is a schema
+  change.**
+- **ANSWERS.md commit `23ba6d4` is now wrong and belongs to the Lit Review chat to fix.**  It states that
+  the convention "closes the 21 page-only register defects" and "the matching 21 summary corrections."
+  Under Garrett's 272 it closes twelve of each.  **Its wording should also be tightened from
+  "neighbouring page" to within two pages**, so the reach cannot be stretched later.
+- **Lesson.  A constraint asserted from a tool's behavior is worth reading the tool for.**  The claim that
+  the 21 could not be corrected without breaking the validator rested on one fix route.  The validator
+  does not check the field that is actually wrong, so a second route was open the whole time.
