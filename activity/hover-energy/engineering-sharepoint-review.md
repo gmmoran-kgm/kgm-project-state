@@ -357,3 +357,36 @@ heading carries the date the section was written, 1 January 2027, as the format 
 - **Lesson.  A structural finding can subsume a list.**  B set out to find gaps and the most useful
   thing it found was a requirement the document sets for itself and does not meet.  Closing
   VAWT-QA-005 would do more than deciding any single item inside section 21.
+- **A6 decided by Garrett, 1 January 2027.**  He was given three numbered questions with a
+  recommendation on each and answered "Go with your recommendations for all."  **All 284 corrections are
+  made, approved by category rather than row by row, with a 10-row sample of the value fails verified at
+  the page before anything is applied.**  Recorded in `claude/A6-A7-decision-and-judgment-rows.md`, a
+  Project document this chat owns, because the Lit Review chat owns the library task register and the
+  `hover-technical-library` repository.
+- **The escalated set was revised after the rows were read in full, and the revision was stated rather
+  than quietly applied.**  The accepted recommendation named 22 rows.  Reading all 22 cut it to 19 rows
+  and 18 decisions.
+  - **Item 244 left the set because it is settled by the mathematics, not by a reader's judgment.**  The
+    summary prints `α = arctan(−cos θ/(λ + sin θ))`.  At azimuth zero the angle of attack must be zero,
+    and the printed form gives `arctan[−1/λ]` instead, which is not zero at any finite tip speed ratio.
+    The proposed form gives zero.  **Wrong under every azimuth convention**, so no page reading decides
+    it.
+  - Items 115 and 116 merged into one decision: identical prose, identical line, identical fix, on the
+    two copies of a duplicated paper, governed by the published-copy-governs rule of task C3.
+- **Three of the 19 genuinely need Garrett or a look at the page.**  Item 126 is a reversal, where the
+  two readers disagree about which symbol page 8 prints.  Item 3 changes the pass and fail counts, 96
+  printed against 97 read from the curve.  Item 79 rewrites a dynamic stall model description and could
+  reach the aero repository.
+- **Two of the 13 unsupported rows bear on the HE4.5 directly.**  Items 24 and 70 both record that peak
+  power coefficient rises to solidity 0.3 before falling, where the present prose says only that higher
+  solidity lowers the peak.  The HE4.5 sits at chord-to-radius 0.313, so the corrected reading is the
+  more favorable one and it is the one the papers support.
+- **A7 put to him the same day, not yet decided.**  95 R2 rows across 57 items.  Recommendation 7.1a,
+  correct records and prose together, because the Lit Review chat rebuilds its synthesis from the
+  records and not from the prose, so a wrong record keeps propagating.  **The binding rule carries the
+  whole risk: every record correction comes from the mirror page, never from the proposed prose, and the
+  validator passes unchanged.  Editing a quote so that it matches a value is the same error as widening
+  a check to make something pass.**
+- **Lesson.  A decision framed as N choices is usually a handful.**  A6 read as 284 decisions and was
+  three, plus 18 judgments.  Reading the judgment rows in full then removed one of them outright.  The
+  cost of framing it the other way would have been hours of Garrett's time on rows that needed none.
