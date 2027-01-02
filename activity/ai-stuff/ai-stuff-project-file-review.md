@@ -1,11 +1,93 @@
 ---
 project: AI Stuff
 effort: AI Stuff project file review
-chats: [external findings verified and the first corrections applied]
+chats: [external findings verified and the first corrections applied, full read against the cross-project test]
 updated: 2027-01-02
 ---
 
 # AI Stuff project file review
+
+## 2027-01-02, full read against the cross-project test
+
+Stage two of the effort, which is the 200-line review trigger itself.  Every line of
+`ai-stuff.md` was read against the test in `AGENTS.md`, whether another project would
+need to know it.  Changes were put to Garrett as numbered proposals, and he approved
+all of them.
+
+**Done.**
+
+- Applied forty numbered changes, taking `ai-stuff.md` from 501 to 416 lines.  The
+  read was made at commit `a049b5a`, at 482 lines.  The stage one chat committed to
+  the same file twice while this chat ran, so the approved text was rebased onto
+  `ccd800e` before it was written.
+- Corrected the sweep coverage gaps, which the file understated.  Coverage is
+  recorded and continuous from 16 December 2026, from `sweeplog/run-2026-12-30` and
+  `sweeplog/run-2027-01-01`.  Before that, one set of windows was never read and
+  another was read by sweeps that left no record.
+- Corrected the account of automatic movement on the board by reading the live page.
+  It runs three movements rather than one, and all of them run when the page is
+  opened.  Repeating tasks appear the same way:  the task due Thursday 24 December
+  was created on Monday 28 December.
+- Removed a false statement that the sweep document and the sweep prompt carry the
+  same rules twice.  The document was cut back to a record on 28 December 2026.
+- Corrected a superseded decision.  The file said the other projects' activity
+  sections would keep their chat ordinals, and commit `7c996e4` records that Garrett
+  authorized the sweep later the same day.  No ordinal remains in any activity file.
+- Corrected two open questions.  The instruction file size had been measured and the
+  result never carried over, and it was measured again here:  `standing-instructions.md`
+  is 8,756 characters at `2797f2a`, against a 40,000-character warning.  The decided
+  mechanism for guards is no longer a Claude Code hook.
+- Corrected two smaller statements:  `check_activity.py` applies five rules rather
+  than four, and the Fit column also holds Agent and ChatGPT.
+- Replaced the restated activity file rules, ownership rule, and glossary procedure
+  with pointers to `AGENTS.md`, keeping each decision's date and reason.
+- Recorded Garrett's decision that the AI Portability effort gets its own repository,
+  created once other work is complete.
+- Checked every reference.  The sweep, its paused predecessor, and the four Aevit
+  weekly tasks exist as stated.  The weekly AI landscape task is
+  `trig_01JSyAn3JnMNKRa3HFDB26G8`, and the 5 April 2027 recheck is
+  `trig_01FNwLAG7d4NuCz4vnAWcMem`.  Every `kgm-agent-rules` reference holds at
+  `2797f2a`.
+- Moved one piece of evidence out of `ai-stuff.md` with the closed question that held
+  it:  the file was not being read end to end, because a line calling one project file
+  a stub survived four days after that file was filled in, and was corrected only
+  because a separate effort happened to read that section.
+
+**Tried and not kept.**
+
+- Proposal 41, which restated where `claude/github-repo-conventions.md` sits.  Commit
+  `ccd800e` closed that question while the proposal was awaiting approval.
+- Copying the coverage windows from the 30 December run record.  That record counts
+  logged passes only, so it reports Granola from 17 to 24 November and Slack from
+  18 November to 2 December as gaps.  `claude/consulting-board-sweep-config.md`
+  records both as read, and board tasks staged from meetings of 20, 23, and
+  24 November agree with it.
+- Recording the hooks effort from a partial reading of its chat.  That chat is still
+  in progress and writes its own record.
+- Removing the sweep improvement list as unbuilt work.  It exists nowhere else, and
+  `aevit.md` relies on one clause of it, so it moved to "Open questions" intact.
+
+**Where it stands.**
+
+- Stage two is applied.  The file remains above 200 lines, and what remains is
+  decisions, open items, and locations rather than logged progress.
+- Three further items are put to Garrett and none is applied.  Item 46 is the
+  "Current state" entry on the four machine-wide rules, which is a dated result.
+  Item 47 is two inaccurate references in the open question on two chat-side rules.
+  Item 48 is `git push origin master` in `claude/github-repo-conventions.md`
+  section 7, for a repository renamed to `main` on 27 December 2026.
+- Six faults were found outside `ai-stuff.md` and left alone.  The sweep's live prompt
+  still states the two superseded coverage gaps.  `AGENTS.md` under "Verification"
+  omits the fifth rule of `check_activity.py`.  `CLAUDE.md` says a chat session cannot
+  run `check_freshness.py`, and it can.  `claude/consulting-board-sweep-config.md`
+  describes `sweeplog` as holding pass records only.  `claude-code-workflow-build-out.md`
+  names two documents as held in this project, and neither is there.  `aevit.md`
+  lines 359 to 362 describe the sweep document as it stood before 28 December 2026,
+  which is the Aevit project's to correct.
+- Not checked:  `hover-digital-twin` and `hover-vawt-aero` for escalation condition 1,
+  and `claude/aevit-weekly-summary-automation.md`, because none was reachable here.
+- The three reports asked of Claude Code are still open and are listed in the section
+  below.
 
 ## 2027-01-02, external findings verified and the first corrections applied
 
