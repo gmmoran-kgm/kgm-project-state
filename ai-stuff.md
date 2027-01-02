@@ -58,19 +58,14 @@ Updated: 2027-01-02
   plugin, and an `autoMode` block of 2 `soft_deny` and 24 `environment` entries.
   It carries no `permissions` block and no `hooks` key, and no project-level or
   managed settings file on the machine adds a permission rule.
-- The same read found 27 Model Context Protocol (MCP) servers, all from claude.ai
-  connectors or plugins and none added by hand, and no output style.  It found one
-  custom agent, `codex-rescue`, from the Codex plugin, on model sonnet with no
-  effort level and Bash as its only tool, and no agents folder.  It found six
-  custom skills across five plugins uploaded to the account:  `project-board`,
-  `task-sweep`, `hover-aero-proposal-check`, `hover-workbook-repo`, `i-have-adhd`,
-  and `tiered-delegation`.
 - Garrett has written no hooks of his own, but hooks do run in Claude Code on this
-  machine.  Codex plugin 1.0.6 supplies three:  `SessionStart` and `SessionEnd`,
+  machine.  Codex plugin 1.0.6 supplies three: `SessionStart` and `SessionEnd`,
   which run `session-lifecycle-hook.mjs` with a 5-second timeout, and `Stop`,
   which runs `stop-review-gate-hook.mjs` with a 900-second timeout.  The `Stop`
   hook runs a Codex review and can block Claude from stopping.  On 2027-01-02 its
   review gate was on in one of five saved workspaces, the one named Desktop.
+  Garrett decided that day to turn it off there, and that is not yet confirmed as
+  done.
 - `kgm-project-state` has held cross-project state since 28 December 2026.  All
   six project files are filled in.  Its contents are listed in its `AGENTS.md`
   under "Structure".
@@ -316,11 +311,14 @@ Updated: 2027-01-02
   explicit UTC time removes the date defect from the first two as well.
 - No guard is enforced yet, as of 31 December 2026.  Garrett approved a change of
   mechanism after a test showed that a failing Claude Code hook permits the action
-  and tells the agent nothing.  Write protection becomes `permissions.deny` rules,
-  and push protection becomes a git `pre-push` hook.  Canonical definitions in
-  `kgm-agent-rules`, deployed and verified the way the instruction file is, remain
-  the target.  The guards, the deploy tooling, and the deploy are not done.  The
-  effort is in progress and has no activity file yet.
+  and tells the agent nothing.  That is the default behavior:  the hooks
+  documentation, read 2027-01-02, describes an `onFailure` setting, from version
+  2.1.295, that makes a failing hook block instead.  The approved mechanism
+  stands.  Write protection becomes `permissions.deny` rules, and push protection
+  becomes a git `pre-push` hook.  Canonical definitions in `kgm-agent-rules`,
+  deployed and verified the way the instruction file is, remain the target.  The
+  guards, the deploy tooling, and the deploy are not done.  The effort is in
+  progress and has no activity file yet.
 - Whether subagent definitions are canonical in `kgm-agent-rules` with a deploy, or
   per repository, is undecided.
 - Escalation condition 1, solver assumptions, was decided to move to the repository
