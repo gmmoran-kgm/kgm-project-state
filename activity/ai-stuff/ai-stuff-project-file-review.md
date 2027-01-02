@@ -80,12 +80,16 @@ all of them.
   rather than `master`.  `AGENTS.md`, `CLAUDE.md`, and
   `claude/consulting-board-sweep-config.md` were each corrected on one stale
   statement.
-- Three faults outside `ai-stuff.md` are left alone.  The sweep's live prompt
-  still states the two superseded coverage gaps, and changing it was barred in
-  this stage.  `claude-code-workflow-build-out.md` names two documents as held in
-  this project, and neither is there.  `aevit.md` lines 359 to 362 describe the
-  sweep document as it stood before 28 December 2026, which is the Aevit project's
-  to correct.
+- The bar on the sweep's live prompt was lifted by Garrett for one sentence.  On
+  2027-01-02 the two superseded coverage gaps in it were replaced with the windows
+  that `ai-stuff.md` states.  The prompt was read back in full, and its schedule,
+  connectors, model, and project binding are unchanged.
+- The Aevit project corrected its description of the sweep document in commit
+  `48a97ad`.
+- One fault outside `ai-stuff.md` is open.  `claude-code-workflow-build-out.md`
+  names `claude-workflow-build-out.md` and `new-chat-kickoff-messages.md` as held
+  in this project, and neither is there.  Garrett decided that the chat that
+  produced them saves both here.
 - Not checked:  `hover-digital-twin` and `hover-vawt-aero` for escalation condition 1,
   and `claude/aevit-weekly-summary-automation.md`, because none was reachable here.
 - The three reports asked of Claude Code are still open and are listed in the section
