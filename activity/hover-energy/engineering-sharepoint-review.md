@@ -505,3 +505,24 @@ heading carries the date the section was written, 1 January 2027, as the format 
 - **Lesson.  A constraint asserted from a tool's behavior is worth reading the tool for.**  The claim that
   the 21 could not be corrected without breaking the validator rested on one fix route.  The validator
   does not check the field that is actually wrong, so a second route was open the whole time.
+- **The duplicate-finding defect class swept in the SharePoint register, 1 January 2027.  Nothing found,
+  and the sweep carries a correction to how that class can be found at all.**
+  - **Exact test: zero.**  Across 1,758 records outside folder 32, no two findings share a full statement
+    and unit with differing values, on one page or across pages.
+  - **Looser tests produced only false positives.**  Same page, same unit, values within 5 percent: 1,165
+    pairs, falling to 122 after excluding identifier units, and to 261 subject-keyed groups.  Every one
+    inspected was a legitimate parameter pair whose distinguishing condition sits in the statement's tail:
+    different Reynolds numbers, different controller cycle times, different connector sizes, different
+    measuring distances.
+  - **Why the class shows in the library register and not here.**  The SharePoint corpus is equipment
+    manuals and parameter tables, where near-equal values under near-identical statements are normal and
+    correct.  The library corpus is papers, where a quantity usually appears once, so a second value for
+    it is a genuine signal.
+  - **Their claim that the class "needs no page renders, only a comparison of findings inside each record"
+    is wrong as a query.**  Library item 12's own pair reads "0.117 at 0.01 percent turbulence intensity"
+    against "0.1163 for the same point": the statements differ, so no statement comparison finds it.  **A
+    reader noticing the phrase "for the same point" found it.**  Run as a query in the library register it
+    will return what it returned here.
+- **Lesson.  A negative result is worth as much as a positive one when it is stated with its reach.**  The
+  sweep found nothing, and the useful output was learning why the detector cannot work and which corpus
+  the class belongs to.
