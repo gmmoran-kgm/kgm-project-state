@@ -250,10 +250,14 @@ Updated: 2027-01-02
 - Whether the three-level instruction architecture conflicts with the guidance to
   trim a large instruction file is not closed.  The architecture moved rules up to
   the machine level on 27 December 2026, on the finding that the defect was
-  absence rather than duplication.  `/doctor` flags a file over 40,000 characters.
-  `standing-instructions.md` measured 8,756 on 2027-01-02, and
-  `hover-digital-twin/AGENTS.md` measured 31,844 in late December 2026, so neither
-  trips it.  No run of `/doctor` is recorded.
+  absence rather than duplication.  Anthropic's documentation, read 2027-01-02,
+  gives two measures.  The target is under 200 lines per file, because a longer
+  one uses more context and is followed less reliably.  `/status` warns at 40,000
+  characters per file with a 200K context window.  `standing-instructions.md`
+  measured 214 lines and 8,756 characters on 2027-01-02, and
+  `hover-digital-twin/AGENTS.md` measured 579 lines and 31,844 characters in late
+  December 2026, so both are over the line target and neither trips the warning.
+  No run of `/doctor` is recorded.
 - Part of `C:\Users\garre\.claude` is unread: permission lists, configured
   servers, output styles, custom agents, and the custom skills.  A chat session
   cannot read that folder, so the report has to come from Claude Code.

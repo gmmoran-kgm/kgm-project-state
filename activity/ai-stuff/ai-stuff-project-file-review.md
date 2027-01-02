@@ -89,7 +89,17 @@ all of them.
 - `claude-workflow-build-out.md` and `new-chat-kickoff-messages.md`, which
   `claude-code-workflow-build-out.md` names as held in this project, were missing
   from it.  The chat that produced them saved both on 2027-01-02, and they are now
-  in the document list in `ai-stuff.md`, which stands at 411 lines.
+  in the document list in `ai-stuff.md`, which stands at 415 lines.
+- The open question on instruction file size now carries the 200-line target as
+  well as the 40,000-character warning.  Anthropic's documentation places that
+  warning in `/status`, not in `/doctor` as the entry had said.
+- The hook advice in `claude-workflow-build-out.md` now carries a dated caution,
+  because its advice to let a failing hook pass is wrong for a hook that guards a
+  boundary.
+- Found while checking, and not applied to any decision:  the hooks documentation
+  describes an `onFailure` setting, from version 2.1.295, that makes a failing
+  hook block the action.  The installed version is recorded as 2.1.353.  A search
+  of the hooks chat found no mention of the setting.
 - Not checked:  `hover-digital-twin` and `hover-vawt-aero` for escalation condition 1,
   and `claude/aevit-weekly-summary-automation.md`, because none was reachable here.
 - The three reports asked of Claude Code are still open and are listed in the section
