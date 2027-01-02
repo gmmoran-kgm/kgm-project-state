@@ -76,8 +76,8 @@ Updated: 2027-01-02
   hook runs a Codex review and can block Claude from stopping.  On 2027-01-02 its
   review gate was off in four of the five workspaces with saved Codex settings and
   on in the one named Desktop, where a stop could wait up to 900 seconds.  That
-  comes from the configuration and not from timing data.  Garrett decided that day
-  to turn it off there, and that is not yet confirmed as done.
+  comes from the configuration and not from timing data.  Garrett turned it off
+  there later that day.
 - `kgm-project-state` has held cross-project state since 28 December 2026.  All
   six project files are filled in.  Its contents are listed in its `AGENTS.md`
   under "Structure".
@@ -287,12 +287,12 @@ Updated: 2027-01-02
   the same day, and the three files that load in that repository total 29,262.
   `hover-digital-twin/AGENTS.md` measured 579 lines and 31,844 characters in late
   December 2026.
-- The `/doctor` run does not appear to have covered either long `AGENTS.md`.  The
-  one it called "Keep, already lean" was estimated at 786 tokens.  At the ratio it
-  used for `CLAUDE.md`, which is four characters to a token, that is a file of
-  about 3,144 characters, while `kgm-project-state/AGENTS.md` would be about 5,034
-  tokens and `hover-digital-twin/AGENTS.md` about 7,961.  A run started in each of
-  those two repositories would settle the question.
+- The `/doctor` run did not cover either long `AGENTS.md`, because it was started
+  in `hover-technical-library`.  The file it called "Keep, already lean", at an
+  estimated 786 tokens, is that repository's.  At the ratio it used for
+  `CLAUDE.md`, which is four characters to a token, `kgm-project-state/AGENTS.md`
+  would be about 5,034 tokens and `hover-digital-twin/AGENTS.md` about 7,961.  A
+  run started in each of those two repositories would settle the question.
 - Unused plugins and connectors load into every Claude Code session.  Over 50
   sessions from 5 December 2026 to 1 January 2027, `/doctor` found nine plugins
   with no use since install and 14 connectors with no use, adding about 12,000
@@ -308,19 +308,22 @@ Updated: 2027-01-02
   `hover-workbook-repo` and marked them "Keep".  The sweep does not depend on the
   `gm-project-board` plugin:  its task lists no enabled plugin and its prompt
   names no plugin skill.  Garrett decided on 2027-01-02 to disable the unused
-  connectors in Claude Code, which the report scopes to the project, and to leave
-  the plugins alone until it is known whether a `/plugin` toggle is account-wide.
-  The disabling is not yet confirmed as done.
+  connectors in Claude Code, which the report scopes to the project it ran in,
+  `hover-technical-library`, and to leave the plugins alone until it is known
+  whether a `/plugin` toggle is account-wide.  The disabling is not yet confirmed
+  as done.
 - `settings.json` is not under version control and has no deploy or sync check.
 - The `autoMode` environment entries in `settings.json` were written from a
   `hover-technical-library` session, and the "Source control", "Trusted repo", and
   "Routine" entries all name that repository.  `settings.json` applies to every
   repository, so those three are wrong in every other one.  Auto mode uses these
   entries to decide what proceeds without asking, and nothing detects the fault,
-  for the reason in the entry above.  Found 2027-01-02 and not corrected.  Whether
-  the list includes `"$defaults"` was not reported, and it matters:  with it the
-  entries add to the built-in trust in the working repository, and without it they
-  replace that trust.
+  for the reason in the entry above.  Found 2027-01-02 and not corrected.
+  Separately, `settings.json` sets two `autoMode` lists, `environment` and
+  `soft_deny`, and `"$defaults"` appears in the file once, so one list replaces
+  its built-in entries instead of adding to them.  Which one is not yet known.
+  Without it, `environment` loses the built-in trust in the working repository,
+  and `soft_deny` loses the built-in rules against destructive actions.
 - `tools/check_freshness.py` can report that nothing is behind when something is.
   Run from Claude Code on 2027-01-02, it reported no project file behind, while
   three sections of `hover-energy.md` were dated 2026-12-30 and

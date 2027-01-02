@@ -89,7 +89,7 @@ all of them.
 - `claude-workflow-build-out.md` and `new-chat-kickoff-messages.md`, which
   `claude-code-workflow-build-out.md` names as held in this project, were missing
   from it.  The chat that produced them saved both on 2027-01-02, and they are now
-  in the document list in `ai-stuff.md`, which stands at 505 lines.
+  in the document list in `ai-stuff.md`, which stands at 508 lines.
 - The open question on instruction file size now carries the 200-line target as
   well as the 40,000-character warning.  Anthropic's documentation places that
   warning in `/status`, not in `/doctor` as the entry had said.
@@ -98,9 +98,9 @@ all of them.
   boundary.
 - The hooks documentation describes an `onFailure` setting, from version 2.1.295,
   that makes a failing hook block the action.  The installed version is 2.1.358,
-  and a search of the hooks chat found no mention of the setting.  Garrett decided
-  to tell that chat and to keep the approved mechanism.  The guard entry in
-  `ai-stuff.md` now says so.
+  and a search of the hooks chat found no mention of the setting.  Garrett told
+  that chat and kept the approved mechanism.  The guard entry in `ai-stuff.md` now
+  says so.
 - Not checked:  `hover-digital-twin` and `hover-vawt-aero` for escalation condition 1,
   and `claude/aevit-weekly-summary-automation.md`, because none was reachable here.
 - The three reports asked of Claude Code, listed in the section below, came back
@@ -119,8 +119,8 @@ all of them.
   reason and showed nothing.
 - `activity/hover-energy/git-github-repository-setup.md` records on 3 December
   2026 that the Codex review gate was deliberately left off, and the 2027-01-02
-  report found it on for the workspace named Desktop.  Garrett decided to turn it
-  off there, which he does from Claude Code.  It is not yet confirmed as done.
+  report found it on for the workspace named Desktop.  Garrett turned it off there
+  on 2027-01-02.
 - The inventory in the Claude Code report was moved here from `ai-stuff.md`,
   because no other project needs it.  On 2027-01-02 it listed 27 Model Context
   Protocol (MCP) servers, all from claude.ai connectors or plugins and none added
@@ -130,16 +130,17 @@ all of them.
   uploaded to the account: `project-board`, `task-sweep`,
   `hover-aero-proposal-check`, `hover-workbook-repo`, `i-have-adhd`, and
   `tiered-delegation`.
-- Not yet known is whether the `autoMode` environment list includes `"$defaults"`.
-  Garrett has the command that settles it.
+- `"$defaults"` appears once in `settings.json`, at line 18, and the file sets two
+  `autoMode` lists.  The command this chat gave could not tell which list holds
+  it, so a second check was given to Garrett.
 - `/doctor` ran in Claude Code on 2027-01-02, and its report reached this chat
   through the "Claude Code project rules" chat.  The results are in `ai-stuff.md`.
   Three statements were changed before they were recorded.
 - The report was offered as closing the instruction file question.  It closes it
   for the machine-level file only.  The `AGENTS.md` it measured, at an estimated
-  786 tokens, is too small to be either of the two long ones.  It fits
-  `hover-technical-library/AGENTS.md`, which was 3,127 characters on 28 December
-  2026, but the repository the run was started in is not stated.
+  786 tokens, is too small to be either of the two long ones.  Garrett confirmed
+  that the run was started in `hover-technical-library`, whose `AGENTS.md` was
+  3,127 characters on 28 December 2026.
 - The sweep was said to run on the `gm-project-board` plugin and to read two Gmail
   accounts.  The scheduled task itself lists no enabled plugin, names no plugin
   skill, and has one Gmail connector, for `garrett@aevitsolutions.com`.
